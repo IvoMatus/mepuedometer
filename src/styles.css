@@ -1,0 +1,14 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-espuma: #f3f8f8;
+  --color-mar: #0b2f3a;
+  --color-apta: #0f7552;
+  --color-no-apta: #c0271d;
+  --color-aviso: #ffd45c;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-mar);
+  outline-offset: 3px;
+}

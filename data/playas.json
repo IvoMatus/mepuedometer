@@ -1,0 +1,1035 @@
+[
+ {
+  "numero": "C.P. RBO. Ord. N° 12250/1099",
+  "capitania": "Algarrobo",
+  "fecha": "2026-11-16",
+  "desde": "2026-12-15",
+  "hasta": "2027-03-15",
+  "region": "Valparaíso",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20261116/20261116155856/122501099161126c_p_algarrobo.pdf",
+  "playas": [
+   {
+    "id": "algarrobo-las-cadenas",
+    "nombre": "Las Cadenas",
+    "comuna": "Algarrobo",
+    "apta": true,
+    "salvavidas": 1
+   },
+   {
+    "id": "algarrobo-el-pejerrey",
+    "nombre": "El Pejerrey",
+    "comuna": "Algarrobo",
+    "apta": true,
+    "salvavidas": 2
+   },
+   {
+    "id": "algarrobo-el-yachting",
+    "nombre": "El Yachting",
+    "comuna": "Algarrobo",
+    "apta": true,
+    "salvavidas": 2
+   },
+   {
+    "id": "algarrobo-canelo",
+    "nombre": "Canelo",
+    "comuna": "Algarrobo",
+    "apta": true,
+    "salvavidas": 2
+   },
+   {
+    "id": "algarrobo-canelillo",
+    "nombre": "Canelillo",
+    "comuna": "Algarrobo",
+    "apta": true,
+    "salvavidas": 1
+   },
+   {
+    "id": "algarrobo-algarrobo-norte",
+    "nombre": "Algarrobo Norte",
+    "comuna": "Algarrobo",
+    "apta": false,
+    "salvavidas": 3
+   },
+   {
+    "id": "algarrobo-los-tubos",
+    "nombre": "Los Tubos",
+    "comuna": "Algarrobo",
+    "apta": false,
+    "salvavidas": 1
+   },
+   {
+    "id": "algarrobo-tunquen",
+    "nombre": "Tunquén",
+    "comuna": "Algarrobo",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "algarrobo-sector-el-yeco",
+    "nombre": "Sector El Yeco",
+    "comuna": "Algarrobo",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "algarrobo-internacional",
+    "nombre": "Internacional",
+    "comuna": "Algarrobo",
+    "apta": false,
+    "salvavidas": 1
+   },
+   {
+    "id": "algarrobo-pena-blanca",
+    "nombre": "Peña Blanca",
+    "comuna": "Algarrobo",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "algarrobo-la-cruz",
+    "nombre": "La Cruz",
+    "comuna": "Algarrobo",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "algarrobo-la-cueva",
+    "nombre": "La Cueva",
+    "comuna": "Algarrobo",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "algarrobo-los-curas",
+    "nombre": "Los Curas",
+    "comuna": "Algarrobo",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "algarrobo-los-palos",
+    "nombre": "Los Palos",
+    "comuna": "Algarrobo",
+    "apta": false,
+    "salvavidas": 1
+   },
+   {
+    "id": "algarrobo-mirasol",
+    "nombre": "Mirasol",
+    "comuna": "Algarrobo",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "algarrobo-la-cuca",
+    "nombre": "La Cuca",
+    "comuna": "Algarrobo",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "algarrobo-san-pedro",
+    "nombre": "San Pedro",
+    "comuna": "Algarrobo",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "el-quisco-los-corsarios",
+    "nombre": "Los Corsarios",
+    "comuna": "El Quisco",
+    "apta": true,
+    "salvavidas": 4
+   },
+   {
+    "id": "el-quisco-punta-de-tralca",
+    "nombre": "Punta de Tralca",
+    "comuna": "El Quisco",
+    "apta": true,
+    "salvavidas": 4
+   },
+   {
+    "id": "el-quisco-el-batro",
+    "nombre": "El Batro",
+    "comuna": "El Quisco",
+    "apta": false,
+    "salvavidas": 1
+   },
+   {
+    "id": "el-quisco-estero-cordoba",
+    "nombre": "Estero Córdoba",
+    "comuna": "El Quisco",
+    "apta": false,
+    "salvavidas": 1
+   },
+   {
+    "id": "el-quisco-hanga-roa",
+    "nombre": "Hanga Roa",
+    "comuna": "El Quisco",
+    "apta": false,
+    "salvavidas": 2
+   },
+   {
+    "id": "el-quisco-los-clarines",
+    "nombre": "Los Clarines",
+    "comuna": "El Quisco",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "el-quisco-las-conchitas",
+    "nombre": "Las Conchitas",
+    "comuna": "El Quisco",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "el-quisco-poza-azul",
+    "nombre": "Poza Azul",
+    "comuna": "El Quisco",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "el-quisco-isla-negra",
+    "nombre": "Isla Negra",
+    "comuna": "El Quisco",
+    "apta": false,
+    "salvavidas": 1
+   },
+   {
+    "id": "el-quisco-banco-central",
+    "nombre": "Banco Central",
+    "comuna": "El Quisco",
+    "apta": false,
+    "salvavidas": 2
+   },
+   {
+    "id": "el-tabo-las-cruces-chica",
+    "nombre": "Las Cruces Chica",
+    "comuna": "El Tabo",
+    "apta": true,
+    "salvavidas": 1
+   },
+   {
+    "id": "el-tabo-la-castilla",
+    "nombre": "La Castilla",
+    "comuna": "El Tabo",
+    "apta": false,
+    "salvavidas": 1
+   },
+   {
+    "id": "el-tabo-siete-reales",
+    "nombre": "Siete Reales",
+    "comuna": "El Tabo",
+    "apta": false,
+    "salvavidas": 1
+   },
+   {
+    "id": "el-tabo-chepica-a",
+    "nombre": "Chépica (A)",
+    "comuna": "El Tabo",
+    "apta": false,
+    "salvavidas": 3
+   },
+   {
+    "id": "el-tabo-chepica-b",
+    "nombre": "Chépica (B)",
+    "comuna": "El Tabo",
+    "apta": false,
+    "salvavidas": 3
+   },
+   {
+    "id": "el-tabo-las-gaviotas",
+    "nombre": "Las Gaviotas",
+    "comuna": "El Tabo",
+    "apta": false,
+    "salvavidas": 1
+   },
+   {
+    "id": "el-tabo-el-tabito",
+    "nombre": "El Tabito",
+    "comuna": "El Tabo",
+    "apta": false,
+    "salvavidas": 1
+   },
+   {
+    "id": "el-tabo-las-cruces-grande",
+    "nombre": "Las Cruces Grande",
+    "comuna": "El Tabo",
+    "apta": false,
+    "salvavidas": 1
+   },
+   {
+    "id": "el-tabo-el-caleuche",
+    "nombre": "El Caleuche",
+    "comuna": "El Tabo",
+    "apta": false,
+    "salvavidas": 1
+   },
+   {
+    "id": "el-tabo-piedras-negras",
+    "nombre": "Piedras Negras",
+    "comuna": "El Tabo",
+    "apta": false,
+    "salvavidas": 1
+   },
+   {
+    "id": "el-tabo-playa-blancas",
+    "nombre": "Playa Blancas",
+    "comuna": "El Tabo",
+    "apta": false,
+    "salvavidas": 1
+   },
+   {
+    "id": "el-tabo-san-carlos",
+    "nombre": "San Carlos",
+    "comuna": "El Tabo",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "el-tabo-consistorial",
+    "nombre": "Consistorial",
+    "comuna": "El Tabo",
+    "apta": false,
+    "salvavidas": 1
+   },
+   {
+    "id": "el-tabo-el-meliche",
+    "nombre": "El Meliche",
+    "comuna": "El Tabo",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "el-tabo-los-muertos",
+    "nombre": "Los Muertos",
+    "comuna": "El Tabo",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "el-tabo-punta-lacho",
+    "nombre": "Punta Lacho",
+    "comuna": "El Tabo",
+    "apta": false,
+    "salvavidas": 0
+   }
+  ]
+ },
+ {
+  "numero": "C.P.S.A. Ord. N° 12.250/8",
+  "capitania": "San Antonio",
+  "fecha": "2026-12-04",
+  "desde": "2026-12-15",
+  "hasta": "2027-03-15",
+  "region": "Valparaíso",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20261207/20261207145831/122508041226c_p_sno.pdf",
+  "playas": [
+   {
+    "id": "cartagena-playa-chica",
+    "nombre": "Playa Chica",
+    "comuna": "Cartagena",
+    "apta": true,
+    "salvavidas": 3
+   },
+   {
+    "id": "cartagena-costa-azul",
+    "nombre": "Costa Azul",
+    "comuna": "Cartagena",
+    "apta": false,
+    "salvavidas": 3
+   },
+   {
+    "id": "cartagena-san-sebastian",
+    "nombre": "San Sebastián",
+    "comuna": "Cartagena",
+    "apta": false,
+    "salvavidas": 4
+   },
+   {
+    "id": "cartagena-ensueno",
+    "nombre": "Ensueño",
+    "comuna": "Cartagena",
+    "apta": false,
+    "salvavidas": 3
+   },
+   {
+    "id": "cartagena-playa-grande",
+    "nombre": "Playa Grande",
+    "comuna": "Cartagena",
+    "apta": false,
+    "salvavidas": 3
+   },
+   {
+    "id": "san-antonio-pacheco-altamirano",
+    "nombre": "Pacheco Altamirano",
+    "comuna": "San Antonio",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "santo-domingo-marbella",
+    "nombre": "Marbella",
+    "comuna": "Santo Domingo",
+    "apta": false,
+    "salvavidas": 3
+   },
+   {
+    "id": "santo-domingo-los-enamorados",
+    "nombre": "Los Enamorados",
+    "comuna": "Santo Domingo",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "santo-domingo-playa-principal",
+    "nombre": "Playa Principal",
+    "comuna": "Santo Domingo",
+    "apta": false,
+    "salvavidas": 12
+   },
+   {
+    "id": "santo-domingo-santa-maria-del-mar",
+    "nombre": "Santa María del Mar",
+    "comuna": "Santo Domingo",
+    "apta": false,
+    "salvavidas": 3
+   },
+   {
+    "id": "santo-domingo-las-brisas",
+    "nombre": "Las Brisas",
+    "comuna": "Santo Domingo",
+    "apta": false,
+    "salvavidas": 2
+   },
+   {
+    "id": "santo-domingo-las-salinas",
+    "nombre": "Las Salinas",
+    "comuna": "Santo Domingo",
+    "apta": false,
+    "salvavidas": 2
+   }
+  ]
+ },
+ {
+  "numero": "C.P.(V.) Ord. N° 12250/13",
+  "capitania": "Valparaíso",
+  "fecha": "2026-12-15",
+  "desde": "2026-12-15",
+  "hasta": "2027-03-15",
+  "region": "Valparaíso",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20261215/20261215132905/resolucionestival.pdf",
+  "playas": [
+   {
+    "id": "concon-amarilla",
+    "nombre": "Amarilla",
+    "comuna": "Concón",
+    "apta": true,
+    "salvavidas": 5
+   },
+   {
+    "id": "concon-los-lilenes",
+    "nombre": "Los Lilenes",
+    "comuna": "Concón",
+    "apta": true,
+    "salvavidas": 2
+   },
+   {
+    "id": "concon-la-boca",
+    "nombre": "La Boca",
+    "comuna": "Concón",
+    "apta": false,
+    "salvavidas": 2
+   },
+   {
+    "id": "concon-negra",
+    "nombre": "Negra",
+    "comuna": "Concón",
+    "apta": false,
+    "salvavidas": 2
+   },
+   {
+    "id": "concon-higuerillas",
+    "nombre": "Higuerillas",
+    "comuna": "Concón",
+    "apta": false,
+    "salvavidas": 2
+   },
+   {
+    "id": "concon-las-bahamas",
+    "nombre": "Las Bahamas",
+    "comuna": "Concón",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "vina-del-mar-caleta-abarca",
+    "nombre": "Caleta Abarca",
+    "comuna": "Viña del Mar",
+    "apta": true,
+    "salvavidas": 3
+   },
+   {
+    "id": "vina-del-mar-las-salinas",
+    "nombre": "Las Salinas",
+    "comuna": "Viña del Mar",
+    "apta": true,
+    "salvavidas": 4
+   },
+   {
+    "id": "vina-del-mar-cochoa",
+    "nombre": "Cochoa",
+    "comuna": "Viña del Mar",
+    "apta": false,
+    "salvavidas": 2
+   },
+   {
+    "id": "vina-del-mar-renaca-sector-0",
+    "nombre": "Reñaca (sector 0)",
+    "comuna": "Viña del Mar",
+    "apta": false,
+    "salvavidas": 1
+   },
+   {
+    "id": "vina-del-mar-renaca-sector-1",
+    "nombre": "Reñaca (sector 1)",
+    "comuna": "Viña del Mar",
+    "apta": false,
+    "salvavidas": 3
+   },
+   {
+    "id": "vina-del-mar-renaca-sector-2",
+    "nombre": "Reñaca (sector 2)",
+    "comuna": "Viña del Mar",
+    "apta": false,
+    "salvavidas": 3
+   },
+   {
+    "id": "vina-del-mar-renaca-sector-3",
+    "nombre": "Reñaca (sector 3)",
+    "comuna": "Viña del Mar",
+    "apta": false,
+    "salvavidas": 3
+   },
+   {
+    "id": "vina-del-mar-renaca-sector-4",
+    "nombre": "Reñaca (sector 4)",
+    "comuna": "Viña del Mar",
+    "apta": false,
+    "salvavidas": 3
+   },
+   {
+    "id": "vina-del-mar-renaca-sector-5",
+    "nombre": "Reñaca (sector 5)",
+    "comuna": "Viña del Mar",
+    "apta": false,
+    "salvavidas": 3
+   },
+   {
+    "id": "vina-del-mar-arturo-prat-del-deporte",
+    "nombre": "Arturo Prat / Del Deporte",
+    "comuna": "Viña del Mar",
+    "apta": false,
+    "salvavidas": 4
+   },
+   {
+    "id": "vina-del-mar-los-canones",
+    "nombre": "Los Cañones",
+    "comuna": "Viña del Mar",
+    "apta": false,
+    "salvavidas": 3
+   },
+   {
+    "id": "vina-del-mar-los-marineros",
+    "nombre": "Los Marineros",
+    "comuna": "Viña del Mar",
+    "apta": false,
+    "salvavidas": 3
+   },
+   {
+    "id": "vina-del-mar-blanca",
+    "nombre": "Blanca",
+    "comuna": "Viña del Mar",
+    "apta": false,
+    "salvavidas": 3
+   },
+   {
+    "id": "vina-del-mar-el-sol",
+    "nombre": "El Sol",
+    "comuna": "Viña del Mar",
+    "apta": false,
+    "salvavidas": 3
+   },
+   {
+    "id": "vina-del-mar-acapulco",
+    "nombre": "Acapulco",
+    "comuna": "Viña del Mar",
+    "apta": false,
+    "salvavidas": 3
+   },
+   {
+    "id": "vina-del-mar-casino",
+    "nombre": "Casino",
+    "comuna": "Viña del Mar",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "vina-del-mar-el-encanto",
+    "nombre": "El Encanto",
+    "comuna": "Viña del Mar",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "valparaiso-torpederas",
+    "nombre": "Torpederas",
+    "comuna": "Valparaíso",
+    "apta": true,
+    "salvavidas": 2
+   },
+   {
+    "id": "valparaiso-portales",
+    "nombre": "Portales",
+    "comuna": "Valparaíso",
+    "apta": false,
+    "salvavidas": 4
+   },
+   {
+    "id": "valparaiso-laguna-verde-sector-sur",
+    "nombre": "Laguna Verde (sector sur)",
+    "comuna": "Valparaíso",
+    "apta": false,
+    "salvavidas": 3
+   },
+   {
+    "id": "valparaiso-laguna-verde-sector-norte",
+    "nombre": "Laguna Verde (sector norte)",
+    "comuna": "Valparaíso",
+    "apta": false,
+    "salvavidas": 1
+   },
+   {
+    "id": "valparaiso-playa-chica-laguna-verde",
+    "nombre": "Playa Chica (Laguna Verde)",
+    "comuna": "Valparaíso",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "valparaiso-las-docas",
+    "nombre": "Las Docas",
+    "comuna": "Valparaíso",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "valparaiso-carvallo",
+    "nombre": "Carvallo",
+    "comuna": "Valparaíso",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "valparaiso-san-mateo",
+    "nombre": "San Mateo",
+    "comuna": "Valparaíso",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "valparaiso-placeres",
+    "nombre": "Placeres",
+    "comuna": "Valparaíso",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "casablanca-grande-quintay-sector-sur",
+    "nombre": "Grande Quintay (sector sur)",
+    "comuna": "Casablanca",
+    "apta": false,
+    "salvavidas": 2
+   },
+   {
+    "id": "casablanca-grande-quintay-sector-sur-centro",
+    "nombre": "Grande Quintay (sector sur-centro)",
+    "comuna": "Casablanca",
+    "apta": false,
+    "salvavidas": 2
+   }
+  ]
+ },
+ {
+  "numero": "C.P. COQ. Ord. N° 12.000/1656",
+  "capitania": "Coquimbo",
+  "fecha": "2026-12-17",
+  "desde": "2026-12-15",
+  "hasta": "2027-03-15",
+  "region": "Coquimbo",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20261218/20261218093058/res_playa2026pdf.pdf",
+  "playas": [
+   {
+    "id": "coquimbo-la-herradura",
+    "nombre": "La Herradura",
+    "comuna": "Coquimbo",
+    "apta": true,
+    "salvavidas": 9
+   },
+   {
+    "id": "coquimbo-la-herradura-chica",
+    "nombre": "La Herradura Chica",
+    "comuna": "Coquimbo",
+    "apta": true,
+    "salvavidas": 2
+   },
+   {
+    "id": "coquimbo-penuelas",
+    "nombre": "Peñuelas",
+    "comuna": "Coquimbo",
+    "apta": true,
+    "salvavidas": 25
+   },
+   {
+    "id": "coquimbo-totoralillo-centro-playa-chica",
+    "nombre": "Totoralillo Centro Playa Chica",
+    "comuna": "Coquimbo",
+    "apta": false,
+    "salvavidas": 3
+   },
+   {
+    "id": "coquimbo-totoralillo-centro-playa-grande",
+    "nombre": "Totoralillo Centro Playa Grande",
+    "comuna": "Coquimbo",
+    "apta": false,
+    "salvavidas": 6
+   },
+   {
+    "id": "coquimbo-las-tacas",
+    "nombre": "Las Tacas",
+    "comuna": "Coquimbo",
+    "apta": false,
+    "salvavidas": 4
+   },
+   {
+    "id": "coquimbo-el-condor",
+    "nombre": "El Cóndor",
+    "comuna": "Coquimbo",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "coquimbo-changa",
+    "nombre": "Changa",
+    "comuna": "Coquimbo",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "la-serena-4-esquinas",
+    "nombre": "4 Esquinas",
+    "comuna": "La Serena",
+    "apta": false,
+    "salvavidas": 4
+   },
+   {
+    "id": "la-serena-blanca",
+    "nombre": "Blanca",
+    "comuna": "La Serena",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "la-serena-caleta-san-pedro",
+    "nombre": "Caleta San Pedro",
+    "comuna": "La Serena",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "la-serena-canto-del-agua",
+    "nombre": "Canto del Agua",
+    "comuna": "La Serena",
+    "apta": false,
+    "salvavidas": 4
+   },
+   {
+    "id": "la-serena-el-faro",
+    "nombre": "El Faro",
+    "comuna": "La Serena",
+    "apta": false,
+    "salvavidas": 5
+   },
+   {
+    "id": "la-serena-el-pescador",
+    "nombre": "El Pescador",
+    "comuna": "La Serena",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "la-serena-la-barca",
+    "nombre": "La Barca",
+    "comuna": "La Serena",
+    "apta": false,
+    "salvavidas": 5
+   },
+   {
+    "id": "la-serena-la-marina",
+    "nombre": "La Marina",
+    "comuna": "La Serena",
+    "apta": false,
+    "salvavidas": 5
+   },
+   {
+    "id": "la-serena-las-gaviotas",
+    "nombre": "Las Gaviotas",
+    "comuna": "La Serena",
+    "apta": false,
+    "salvavidas": 4
+   },
+   {
+    "id": "la-serena-los-corsarios",
+    "nombre": "Los Corsarios",
+    "comuna": "La Serena",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "la-serena-los-fuertes",
+    "nombre": "Los Fuertes",
+    "comuna": "La Serena",
+    "apta": false,
+    "salvavidas": 4
+   },
+   {
+    "id": "la-serena-mansa",
+    "nombre": "Mansa",
+    "comuna": "La Serena",
+    "apta": false,
+    "salvavidas": 4
+   },
+   {
+    "id": "la-serena-punta-teatinos",
+    "nombre": "Punta Teatinos",
+    "comuna": "La Serena",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "la-higuera-caleta-chungungo",
+    "nombre": "Caleta Chungungo",
+    "comuna": "La Higuera",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "la-higuera-caleta-hornos",
+    "nombre": "Caleta Hornos",
+    "comuna": "La Higuera",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "la-higuera-caleta-punta-choros",
+    "nombre": "Caleta Punta Choros",
+    "comuna": "La Higuera",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "la-higuera-caleta-totoralillo-norte",
+    "nombre": "Caleta Totoralillo Norte",
+    "comuna": "La Higuera",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "la-higuera-el-temblador",
+    "nombre": "El Temblador",
+    "comuna": "La Higuera",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "la-higuera-isla-dama",
+    "nombre": "Isla Dama",
+    "comuna": "La Higuera",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "la-higuera-la-despensa",
+    "nombre": "La Despensa",
+    "comuna": "La Higuera",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "la-higuera-las-barrancas",
+    "nombre": "Las Barrancas",
+    "comuna": "La Higuera",
+    "apta": false,
+    "salvavidas": 0
+   }
+  ]
+ },
+ {
+  "numero": "C.P. TOY. Ord. N° 12250/1134",
+  "capitania": "Tongoy",
+  "fecha": "2026-12-23",
+  "desde": "2026-12-23",
+  "hasta": "2027-03-15",
+  "region": "Coquimbo",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20260921/20260921162659/cp_toy_ordn122501134defecha23dic2026establececlasificaciondeplayasdelajurisdicciondelacapitanadepuertodetongoy.pdf",
+  "playas": [
+   {
+    "id": "coquimbo-rosa-agustina-guanaqueros-beach-resort",
+    "nombre": "Rosa Agustina Guanaqueros Beach Resort",
+    "comuna": "Coquimbo",
+    "apta": true,
+    "salvavidas": 2
+   },
+   {
+    "id": "coquimbo-delegacion-municipal-de-guanaqueros",
+    "nombre": "Delegación Municipal de Guanaqueros",
+    "comuna": "Coquimbo",
+    "apta": true,
+    "salvavidas": 4
+   },
+   {
+    "id": "coquimbo-playa-puerto-velero",
+    "nombre": "Playa Puerto Velero",
+    "comuna": "Coquimbo",
+    "apta": true,
+    "salvavidas": 10
+   },
+   {
+    "id": "coquimbo-playa-grande-de-tongoy-sector-norte",
+    "nombre": "Playa Grande de Tongoy (sector norte)",
+    "comuna": "Coquimbo",
+    "apta": true,
+    "salvavidas": 12
+   },
+   {
+    "id": "coquimbo-camping-conrad",
+    "nombre": "Camping Conrad",
+    "comuna": "Coquimbo",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "coquimbo-camping-el-oasis",
+    "nombre": "Camping El Oasis",
+    "comuna": "Coquimbo",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "coquimbo-camping-bahia-club",
+    "nombre": "Camping Bahía Club",
+    "comuna": "Coquimbo",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "coquimbo-camping-tongoy",
+    "nombre": "Camping Tongoy",
+    "comuna": "Coquimbo",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "coquimbo-playa-blanca",
+    "nombre": "Playa Blanca",
+    "comuna": "Coquimbo",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "coquimbo-playa-socos-sur",
+    "nombre": "Playa Socos Sur",
+    "comuna": "Coquimbo",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "coquimbo-camping-ripipal",
+    "nombre": "Camping Ripipal",
+    "comuna": "Coquimbo",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "coquimbo-complejo-dunas-de-morrillos",
+    "nombre": "Complejo Dunas de Morrillos",
+    "comuna": "Coquimbo",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "coquimbo-puerto-aldea",
+    "nombre": "Puerto Aldea",
+    "comuna": "Coquimbo",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "coquimbo-camping-morrillos",
+    "nombre": "Camping Morrillos",
+    "comuna": "Coquimbo",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "coquimbo-camping-ovalle",
+    "nombre": "Camping Ovalle",
+    "comuna": "Coquimbo",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "coquimbo-lagunillas",
+    "nombre": "Lagunillas",
+    "comuna": "Coquimbo",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "coquimbo-camping-guanaqueros",
+    "nombre": "Camping Guanaqueros",
+    "comuna": "Coquimbo",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "coquimbo-playa-grande-de-tongoy-sector-sur",
+    "nombre": "Playa Grande de Tongoy (sector sur)",
+    "comuna": "Coquimbo",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "ovalle-caleta-talquilla",
+    "nombre": "Caleta Talquilla",
+    "comuna": "Ovalle",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "ovalle-playa-desembocadura-rio-limari",
+    "nombre": "Playa Desembocadura Río Limarí",
+    "comuna": "Ovalle",
+    "apta": false,
+    "salvavidas": null
+   }
+  ]
+ }
+]
