@@ -1,6 +1,58 @@
 {
- "actualizado": "2026-12-26T21:48:33+00:00",
+ "actualizado": "2026-12-26T21:54:19+00:00",
  "items": [
+  {
+   "titulo": "Desde Arica hasta el Biobío: extienden alerta preventiva por marejadas anormales hasta este domingo 27",
+   "medio": "Radio Pauta 100.5",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOHBMcXA0MWJvd3F4OGloMXl2cmdjUTFXMlpGdGYycWpkUFhad3hTRnVYcUxnTHBGWDFwclUwM2t2SHdhSDJGQ3BKNGtOX3UxWEFZUmxJYkFuamV3TEp0ODBUQlFPVU9GVkRvZHg4b2xlT1VSTXJ2UkdqbW9KY1BuUkhDTWk5NHFlWXZiWW1admRTbFJvWE5HZG8zOTNLdVVrTjNBdU9VZDhHYWJMTE1yX3A0aHR3alh2QzcyUGN2bUc1WTVNWWp2QnRMYU5zY0x3QjNmU1lISzhHYnJoVUlwX01aZw?oc=5",
+   "fecha": "2026-12-26T21:10:41+00:00",
+   "comuna": "Arica",
+   "region": "Arica y Parinacota",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Detectan nuevamente fragata portuguesa en playa Porma y se mantiene prohibición de baño en Teodoro Schmidt",
+   "medio": "Loncoche Informado",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYTJtdEcwMlVpLVl4cUFzaGl2WVkyUy1EQkFGR25PTTdPREJtWW9lSzdrUFNuSlhhLUtXQzVJcFVta01YYVkyVWVsdkk1NUp4YkJyWGhPMm1uT2xfMHdmTGtxNGVUTXpzZlJDV01hc2hPSzRkSnJJTHVLVjNfTjRXdWpRa0VScVVVWTR0WkE0elg5X1nSAZMBQVVfeXFMUGEybXRHMDJVaS1ZeHFBc2hpdllZMlMtREJBRkduT003T0RCbVlvZUs3a1BTbkpYYS1LV0M1SXBVbWtNWGFZMlVlbHZJNTVKeGJCclhoTzJtbk9sXzB3ZkxrcTRlVE16c2ZSQ1dNYXNoT0s0ZEpySUx1S1YzX040V3VqUWtFUnFVVVk0dFpBNHpYOV9Z?oc=5",
+   "fecha": "2026-12-26T18:17:47+00:00",
+   "comuna": "Teodoro Schmidt",
+   "region": "La Araucanía",
+   "playas": [
+    "teodoro-schmidt-porma"
+   ],
+   "cierre": true
+  },
+  {
+   "titulo": "Fragata portuguesa: ocho comunas del Biobío con prohibición de baño",
+   "medio": "Canal 9 Bío Bío Televisión",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNkh4QW16b1ZXbm4xWjk4a3BreUpSMkIyT0d5dXoyOG1RaEN1c2lxazdBNzFLOTBHOGMyVVN2UVRza0p5cEsyX1JUbmJ2blpYMDBsOXNVRVp4RG9IeDZYc01rTVZVX2habDZCby1aRG9kWnFWQ3NnZVRQTXZYb19XYUJtaE9iWW9pTlA2YVN4bzJZU3pHZ0ZNZlhFT0JSLWZkRTdDclB5eWUxRENvekE?oc=5",
+   "fecha": "2026-12-26T17:06:54+00:00",
+   "comuna": null,
+   "region": "Biobío",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "Municipalidad de Pichilemu confirma fallecimiento de una persona en playa Cáhuil durante Navidad",
+   "medio": "musicaynoticias.cl",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNWVNTR09GN1RpUTFQaXhUb0JIeE91M3pjdlptT1dBNDktakYyUFNQa0tqcUNRN05fbGlQRjg3OW5VaHNYUGhZQ0N3MzRTRVh3NzYyVWEwMzQzMEU4dWJqLWJONUZ4Z1lwNUU5SnRMX2tMU25lRXJEYkZXaF9EcmYxMzZBcmEtNTE3eU5HLTBwbkxJdnlsYjNGcGhJVUM1MXlLYjgtRk0wZ3JDTElkb3BtQTdrb05KWlJSYWJaMHA0bzl2dXBkTm5waF9SVlotRjg4Ny1BREE5Smk1aTNFWWxUZ1M2WGtOakd6VGlOaG5lN0gwUWZFWHJVUEY3SHF2a2VKUnNrdUtOemg?oc=5",
+   "fecha": "2026-12-26T16:35:47+00:00",
+   "comuna": "Pichilemu",
+   "region": "O'Higgins",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Prohíben el baño en 17 playas del Biobío por presencia de fragata portuguesa",
+   "medio": "Radio Maray",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNGQtYkVOc2lYMEpZRUFib1BocVZZck9aandLNzliNEhJLW9SUG9yXzFIWDJIU2w0QU1xUC1PSzQ5VUhPWFB5cGNsTTlqRnJpX2psaDRLNVZxRkE4TzZXY1hJWHpHSEtDVThTQ21Oa2xWTFNhQmN0bHBiZ1FwZExNWVlLRGFyenpyWkRnRDItUW13M1NFTjVmVWpUQVpkZHFMOG43R09IX2JNeU1pZjY0d080U1o?oc=5",
+   "fecha": "2026-12-26T14:14:33+00:00",
+   "comuna": null,
+   "region": "Biobío",
+   "playas": [],
+   "cierre": true
+  },
   {
    "titulo": "En Coquimbo, gratis y en La Serena, $2.600 al día: El dispar costo de estacionar en las playas chilenas",
    "medio": "Mi Radio",
@@ -18,6 +70,26 @@
    "fecha": "2026-12-26T13:43:31+00:00",
    "comuna": "La Serena",
    "region": "Coquimbo",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "VIRAL | Modo tropical: Captan a bañistas disfrutando de las playas de Arica e Iquique en plena noche",
+   "medio": "Chilevisión",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRThqcUcwLWJERXNZUXNGNlp2QnBZRmMzd01kS2hqaG9TTDhpaHZlel9idDJLZXBfMkJMVDJEM2ZHZTh1ZWF6YU5SZHAtT2NmcFV4R2NrWkFya241MHJqamxtd0ZQSHowdTZ0clYzcU1zd1dzUmtKOUJ5OWVHYXZ1dFZseUY1S1ctcnpjZWhnMUl5ZDlpSTVPTUJNaUNDQVh0R0xObmROeWdrVWhNQVdyY1ItNTJmaGVoWWNneGZobmIwT2xVQk1tZFlQNnBLV05qOHJqNVNKaw?oc=5",
+   "fecha": "2026-12-26T13:39:15+00:00",
+   "comuna": "Arica",
+   "region": "Arica y Parinacota",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "VIRAL | Modo tropical: Captan a bañistas disfrutando de las playas de Arica e Iquique en plena noche",
+   "medio": "Chilevisión",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRThqcUcwLWJERXNZUXNGNlp2QnBZRmMzd01kS2hqaG9TTDhpaHZlel9idDJLZXBfMkJMVDJEM2ZHZTh1ZWF6YU5SZHAtT2NmcFV4R2NrWkFya241MHJqamxtd0ZQSHowdTZ0clYzcU1zd1dzUmtKOUJ5OWVHYXZ1dFZseUY1S1ctcnpjZWhnMUl5ZDlpSTVPTUJNaUNDQVh0R0xObmROeWdrVWhNQVdyY1ItNTJmaGVoWWNneGZobmIwT2xVQk1tZFlQNnBLV05qOHJqNVNKaw?oc=5",
+   "fecha": "2026-12-26T13:39:15+00:00",
+   "comuna": "Iquique",
+   "region": "Tarapacá",
    "playas": [],
    "cierre": false
   },
@@ -42,6 +114,94 @@
    "cierre": false
   },
   {
+   "titulo": "Prohíben el baño en siete playas del Biobío por presencia de fragata portuguesa",
+   "medio": "Puranoticia",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcmJqaWRvZFNSdUZrN20wRXl3WHk3N1hQUmlsS3M4TlVNSWpFR2dHZnkzSmJSVnkyWnZrdk9OX2lEWXBUYnIwa29rTU9KbkdqaEJDeldYazdsWWNlQ0RrMU53bHRKd3RwalVIU2hXR0VZTVJJaHZ0Z053R2dvV2tPWnpWWktoUnhHY2ZQVFpTaWZSRW1KajFhYjJTZ2VkbUxSTkV1bUJ2NA?oc=5",
+   "fecha": "2026-12-26T11:30:00+00:00",
+   "comuna": null,
+   "region": "Biobío",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "Caldera: Rescatan a dos menores por peligro de inmersión en el sector de playa El Morro",
+   "medio": "Medio digital El Zorro Nortino",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbF8zT2tlN0FXbFdOampTR1NTbUpLVFVPX2FkVnlVZ2lHek45aEVNWE5ncTZtbTVhenh1bWFtNWw5TGI2UlhXREYwcy1OZXBTOEN0ZjUxSEVOdEZBMnNkUnh2a0s3eGI2S1duR3Eya2xzLTFXMzBTNWYtQzUwNnQxUTFYWEhfeERxTi1scmp1ZFNBVVRxVXc4cGEwTjVlMXZUelF3YVBLaXBzU08zTzVPZWMyTjVvVVJFZHpzbUxhWXg0WTZLcDdZ?oc=5",
+   "fecha": "2026-12-26T02:59:59+00:00",
+   "comuna": "Caldera",
+   "region": "Atacama",
+   "playas": [
+    "caldera-el-morro"
+   ],
+   "cierre": false
+  },
+  {
+   "titulo": "Cierran playas de seis comunas del Biobío por presencia de fragata portuguesa: revisa cuáles tienen prohibición de baño",
+   "medio": "Sabes.cl",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcHFpMlBiRW5yY1dyN0ZrN19qbnEwTjJfbDItd0lKQnNIUmstYnF0bnl3TDNlTmpMMkF0VlhXWkExbUhBaXZNLTg3TjJjazRJeGQzS2JielFnLTRsak11OG9qT0ZEcjdHYnZXZWxzS2ZIX0p2c2xsdWcyTEpzVTdkbHdTRk9LQmpRZ3JQOUxINGdDVDNqbVJZUlhHQ3drQTYxZll6V2pwRG0zWENocURkaThzalhqdHVVMUtrYnZIcElYVjEzNV9YNzh3TjB1ZS1Bc1FIeEwtcFFzLVlNV0pIQg?oc=5",
+   "fecha": "2026-12-26T01:33:23+00:00",
+   "comuna": null,
+   "region": "Biobío",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "Fallece una persona en playa de Cáhuil en Pichilemu",
+   "medio": "El Marino",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ1pFVlNvelNha0U4dmZURUFiRTlzUmdGVW56QUFvbGh3QWdudWNpVEVCWmxJYXpPVEFQRFNQZVlvMW9teWx5OVFudTBKRmVvdGFRaGs4bm5YRjhVNEM2cEVuS2Rid2x1Z3pLOFhVWGxYTFlZaU1yVG8zMlU2TzR4NnhoOGxaMlRORWYwaDExNEY4QlV3cmpUcg?oc=5",
+   "fecha": "2026-12-26T00:23:51+00:00",
+   "comuna": "Pichilemu",
+   "region": "O'Higgins",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Fragata portuguesa: decretan prohibición de baño en 17 playas de seis comunas del Biobío",
+   "medio": "Cooperativa",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSkdhS0phbUxycGxRUER3bkYzSmVSNDQycllKVm9IeE16YjJGM3g2a3h4dURUWFBfQmxqb0hNaTJJcGhLV3hnUHRtYXRZMnM1T3p5cG9kX1Q1eHFHcERKWTVPQkEwdkFBRXNaalZkeTRvSU5VdTJITTFpRVpfRUpVUnV0SXJyMmVuc0JIaEpyNlhHUnUtVXVRVDVEek9ZNHR5NkFmb0dhXzZSeEpoTFBzWW0zZjZqcVRMNXkxanE2NHVFZy1sU0l0LVBQUmFYNkhBVmlqdEVFb3NrTU1PcWJKV2ZRQ0TSAYwBQVVfeXFMUGJ0VzlaWkxJcHhnSVVoMFhTaDlhTTFYWnVYQ1hqTjFsMUpSNGhBWldTdEdQQ1VRSmNrQzJzUVA4cnlMQ1RyWHF2RXhzX0dIM2NHQktkM200QzM4ZGt3ZnJsREVNcWlyMmdZSXM3ZVRBM2Y2RVE1aktYU1MtVDJ5dEJoTnVuYjg1REVtcUc?oc=5",
+   "fecha": "2026-12-25T23:27:00+00:00",
+   "comuna": null,
+   "region": "Biobío",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "Bomberos rescata a dos menores en peligro de inmersión en la playa El Morro de Caldera",
+   "medio": "Atacama Noticias",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaXZXWGstalZQb3l4ZjI3dkY2TU5Qb2tkNk40alFEdmlBUHNVZVdEd0lGNXdOSmd3eDZiWk5TOENRWlU5Z0htTGV6WFV0Y2lUNUFLSGZFSWhIMlMwVVBFNElVYUNKZ0xPLTlSTkVDT1FSSzdIUUdZMVZRS2c5NldpbDRjMExYbmpKTlZKcDRUNW9kY1VzTnFxSURkTzhZUk9LWGVYWU5IaUFSbV9JT05iNFZnaEtIX3p0NjByUTE3S2NZT1gyYk96ZQ?oc=5",
+   "fecha": "2026-12-25T22:28:39+00:00",
+   "comuna": "Caldera",
+   "region": "Atacama",
+   "playas": [
+    "caldera-el-morro"
+   ],
+   "cierre": false
+  },
+  {
+   "titulo": "Rescatan a dos menores en playa El Morro de Caldera",
+   "medio": "Radio Atacama",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYVFTQ200WXAwM0lHZnE0TjV0SGdkb1Y2Nm1IR2RXby1SUGkwc3B3dVN6cTZHdVB2S2xuVHBoQkxOVG80LUtQV1ZyMGRBXzJBQWZwRmpMOXZfcHRublJ5T0ZkMlRldmw0N0h3SGRzaUF3bnp0Q2Q1aG1WeXgtSTJLQWFZTnVFbkF6X2RGdGdFN2t2N0VIbXc?oc=5",
+   "fecha": "2026-12-25T22:15:00+00:00",
+   "comuna": "Caldera",
+   "region": "Atacama",
+   "playas": [
+    "caldera-el-morro"
+   ],
+   "cierre": false
+  },
+  {
+   "titulo": "Fragata portuguesa: Playa Blanca en Coronel permanecerá cerrada",
+   "medio": "Canal 9 Bío Bío Televisión",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa3pwYWw2VXBSM3d3c3FlMEVlTHpDczZvaTZJeURzR2pSRGRHQjFNb0wyb0kxMjEtQ0ZsMENEb1JUTVZGY25xeVNnSEhSR21lQjkwYlM0UFNsNThHNEFoaTVsbDhJcUpaUl94cm1BWXktdHVUM1ZXZ3J2X0JXeTM3c294R3VMWFd2X3paaF8tX013MEtLZVVndHJtSVlhelpNaWlVX0pWVlo?oc=5",
+   "fecha": "2026-12-25T20:52:06+00:00",
+   "comuna": "Coronel",
+   "region": "Biobío",
+   "playas": [
+    "coronel-playa-blanca-norte"
+   ],
+   "cierre": true
+  },
+  {
    "titulo": "Armada desplegó operativo de búsqueda por bañista desaparecido en playa de La Serena",
    "medio": "Cooperativa",
    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdVVQRXFFTUZydjJrcC1POS05dXpyVkpDY19qRk9YcS1vYnVmMUNzNWxVbHlJRmt5VzZocG5wT2w2TU5raE9qOVRtSFRBTmRZckt2RDFhcFR6a3pMcTY5cy1nU0Q1Vm5XQXJ1MUd4QUxwb05Sa2hxTDFITU9FeEI2a3RUWjcxQWtpNXVUalRXUkpLemt1MG5XZmFiTDV3dnFFR1NaczFNRUhEUTV4SVloY3paYTFJYVNkQ0xKdVAzZUptdVBUS0kwRVBFXzJRazZKM3ExZUM0RGNRNExUamZHWGVJZmJra1lwMEE?oc=5",
@@ -50,6 +210,130 @@
    "region": "Coquimbo",
    "playas": [],
    "cierre": false
+  },
+  {
+   "titulo": "Biobío suma 19 playas con prohibición de baño por fragata portuguesa: revisa los nuevos sectores afectados",
+   "medio": "Radio Pauta 100.5",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQWl5YmlKZHBfbktrQ1pmSWZBZl9kQ3VENi1oZjQ1SDZyUkJWMEI3dDU3NG5IZ0hUNk9Xa0k1ZzY3QnVpdTFLSEJOLTUyZWRYUDJGTzdmbTVhd1M4UjJVRmN6V042VHNGYll2YzFKQzhyM3ZHb1A2eFZKUlNvcTFTUENsenBTak1TR1BmUnNxNXlBUXFmUXJobUE1WG9iejVsRW1CWHFaaGZmVVdRM0k4Wk1CNlBuLVExSVRoanR4RUtjYVpueVUwamFwWlc4LWhQSDJrNktyemdLbG5jVmxlcG9iZ1h6ekRW?oc=5",
+   "fecha": "2026-12-25T18:00:38+00:00",
+   "comuna": null,
+   "region": "Biobío",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "Más de 300 fragatas portuguesas en Dichato: las siete playas del Biobío que sumaron prohibición de baño",
+   "medio": "DUPLOS.CL",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaVBGc1g0aFNiRWw4T2Q1alBEYW5YemVQRnI4d1RPWXFrQnJVOUM4R182LWYwYm9Ebjh6YkRvdFpBTTBKU0tRZ3FKWDRqQWFqRERyNnRGSWoySGdfUTFUazd3M1J5S05ZRnl1Q0ZSRVpEalZ6RHBrUThaZTNUZ0R0YWlDbGdaeUFDV0pGbHlDaGNubXpMNnl3ZVY5M2NHdlB2OXVVc2M4MkNhdm1JRmlxTUtHaENuRy1aLXdDQ0dxZ0E2QQ?oc=5",
+   "fecha": "2026-12-25T17:49:00+00:00",
+   "comuna": null,
+   "region": "Biobío",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "Fragata portuguesa en el Biobío: amplían prohibición de baño a Tomé, Hualpén, Arauco, Lebu, Tirúa y Coronel",
+   "medio": "Diario Concepción",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcWE1ZGRQdTIyNXp4Uk9zUk5oMXZTcG5sNnk1bXRZWmJfaVBuWGk3Y2FUWGJJOGNfRXJZcFJibVkyZHo3aVViaGVrTmJKQUdqTjBfS3p6eWpKNDA1WVpiWmJyY2hYSjUwbnZ2TEVVNk5vZVlBVGJ1Q2paQW9yZ0tjeE56X3lnVjRiOFhjOVBpdnpGTEYtSnY3N3lTQkpHSG5SWnl6Ti1CMmEwR0xvazZkSmVDbnBXNnlQYV9MSdIBxAFBVV95cUxQUC1XY2VyTHQ4UklwOGJWTXZsRnV6dXhWUHN5TDNtd2N0eFhEdGplSWZ6U0RoTEFmdU9CS1NJRUp4TnFhUkdxS0FVTE83eUJqVFUyQW5hRjFJS1FiRGFQdjhCRzV2Uk1FVllkQlNBb3p5ZVlqSjk4NTR0dWJmNWRMN0poVnNoX3Q4cVU2WEFXSWNmdWViN1ByODNqWlpNZkdKTzFTdTRUWVZGOVRyMjZDTnRKdnFubkpDeHpEbzA4bFAwMWF0?oc=5",
+   "fecha": "2026-12-25T17:05:17+00:00",
+   "comuna": "Arauco",
+   "region": "Biobío",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "Fragata portuguesa en el Biobío: amplían prohibición de baño a Tomé, Hualpén, Arauco, Lebu, Tirúa y Coronel",
+   "medio": "Diario Concepción",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcWE1ZGRQdTIyNXp4Uk9zUk5oMXZTcG5sNnk1bXRZWmJfaVBuWGk3Y2FUWGJJOGNfRXJZcFJibVkyZHo3aVViaGVrTmJKQUdqTjBfS3p6eWpKNDA1WVpiWmJyY2hYSjUwbnZ2TEVVNk5vZVlBVGJ1Q2paQW9yZ0tjeE56X3lnVjRiOFhjOVBpdnpGTEYtSnY3N3lTQkpHSG5SWnl6Ti1CMmEwR0xvazZkSmVDbnBXNnlQYV9MSdIBxAFBVV95cUxQUC1XY2VyTHQ4UklwOGJWTXZsRnV6dXhWUHN5TDNtd2N0eFhEdGplSWZ6U0RoTEFmdU9CS1NJRUp4TnFhUkdxS0FVTE83eUJqVFUyQW5hRjFJS1FiRGFQdjhCRzV2Uk1FVllkQlNBb3p5ZVlqSjk4NTR0dWJmNWRMN0poVnNoX3Q4cVU2WEFXSWNmdWViN1ByODNqWlpNZkdKTzFTdTRUWVZGOVRyMjZDTnRKdnFubkpDeHpEbzA4bFAwMWF0?oc=5",
+   "fecha": "2026-12-25T17:05:17+00:00",
+   "comuna": "Coronel",
+   "region": "Biobío",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "Fragata portuguesa en el Biobío: amplían prohibición de baño a Tomé, Hualpén, Arauco, Lebu, Tirúa y Coronel",
+   "medio": "Diario Concepción",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcWE1ZGRQdTIyNXp4Uk9zUk5oMXZTcG5sNnk1bXRZWmJfaVBuWGk3Y2FUWGJJOGNfRXJZcFJibVkyZHo3aVViaGVrTmJKQUdqTjBfS3p6eWpKNDA1WVpiWmJyY2hYSjUwbnZ2TEVVNk5vZVlBVGJ1Q2paQW9yZ0tjeE56X3lnVjRiOFhjOVBpdnpGTEYtSnY3N3lTQkpHSG5SWnl6Ti1CMmEwR0xvazZkSmVDbnBXNnlQYV9MSdIBxAFBVV95cUxQUC1XY2VyTHQ4UklwOGJWTXZsRnV6dXhWUHN5TDNtd2N0eFhEdGplSWZ6U0RoTEFmdU9CS1NJRUp4TnFhUkdxS0FVTE83eUJqVFUyQW5hRjFJS1FiRGFQdjhCRzV2Uk1FVllkQlNBb3p5ZVlqSjk4NTR0dWJmNWRMN0poVnNoX3Q4cVU2WEFXSWNmdWViN1ByODNqWlpNZkdKTzFTdTRUWVZGOVRyMjZDTnRKdnFubkpDeHpEbzA4bFAwMWF0?oc=5",
+   "fecha": "2026-12-25T17:05:17+00:00",
+   "comuna": "Lebu",
+   "region": "Biobío",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "Fragata portuguesa en el Biobío: amplían prohibición de baño a Tomé, Hualpén, Arauco, Lebu, Tirúa y Coronel",
+   "medio": "Diario Concepción",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcWE1ZGRQdTIyNXp4Uk9zUk5oMXZTcG5sNnk1bXRZWmJfaVBuWGk3Y2FUWGJJOGNfRXJZcFJibVkyZHo3aVViaGVrTmJKQUdqTjBfS3p6eWpKNDA1WVpiWmJyY2hYSjUwbnZ2TEVVNk5vZVlBVGJ1Q2paQW9yZ0tjeE56X3lnVjRiOFhjOVBpdnpGTEYtSnY3N3lTQkpHSG5SWnl6Ti1CMmEwR0xvazZkSmVDbnBXNnlQYV9MSdIBxAFBVV95cUxQUC1XY2VyTHQ4UklwOGJWTXZsRnV6dXhWUHN5TDNtd2N0eFhEdGplSWZ6U0RoTEFmdU9CS1NJRUp4TnFhUkdxS0FVTE83eUJqVFUyQW5hRjFJS1FiRGFQdjhCRzV2Uk1FVllkQlNBb3p5ZVlqSjk4NTR0dWJmNWRMN0poVnNoX3Q4cVU2WEFXSWNmdWViN1ByODNqWlpNZkdKTzFTdTRUWVZGOVRyMjZDTnRKdnFubkpDeHpEbzA4bFAwMWF0?oc=5",
+   "fecha": "2026-12-25T17:05:17+00:00",
+   "comuna": "Tirúa",
+   "region": "Biobío",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "Fragata portuguesa en el Biobío: amplían prohibición de baño a Tomé, Hualpén, Arauco, Lebu, Tirúa y Coronel",
+   "medio": "Diario Concepción",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcWE1ZGRQdTIyNXp4Uk9zUk5oMXZTcG5sNnk1bXRZWmJfaVBuWGk3Y2FUWGJJOGNfRXJZcFJibVkyZHo3aVViaGVrTmJKQUdqTjBfS3p6eWpKNDA1WVpiWmJyY2hYSjUwbnZ2TEVVNk5vZVlBVGJ1Q2paQW9yZ0tjeE56X3lnVjRiOFhjOVBpdnpGTEYtSnY3N3lTQkpHSG5SWnl6Ti1CMmEwR0xvazZkSmVDbnBXNnlQYV9MSdIBxAFBVV95cUxQUC1XY2VyTHQ4UklwOGJWTXZsRnV6dXhWUHN5TDNtd2N0eFhEdGplSWZ6U0RoTEFmdU9CS1NJRUp4TnFhUkdxS0FVTE83eUJqVFUyQW5hRjFJS1FiRGFQdjhCRzV2Uk1FVllkQlNBb3p5ZVlqSjk4NTR0dWJmNWRMN0poVnNoX3Q4cVU2WEFXSWNmdWViN1ByODNqWlpNZkdKTzFTdTRUWVZGOVRyMjZDTnRKdnFubkpDeHpEbzA4bFAwMWF0?oc=5",
+   "fecha": "2026-12-25T17:05:17+00:00",
+   "comuna": null,
+   "region": "Biobío",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "ALERTA EN TOLTÉN POR MASIVA PRESENCIA DE FRAGATAS PORTUGUESAS EN RÍO QUEULE Y PLAYA DE ISLA LOS PINOS",
+   "medio": "Araucanía Noticias Temuco",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUS0zU0pKU3pSdEF5RFJidnA1WjhRa1dPS1JnNEdiSU5TaU1paTc3UjJ3X0xkUUVLQlhfaVBLSWNac2Y1R3cyZEZsTXhFQ0VYRDBQNG5pZHhqOHlsNW5YSGJUa1hWWlBpM28xZDExb2c2MkV2VW5RTTZUSW9aUktJSmZtQk5JNEZVTzgycVYydXlHc1JWSmd3cG9GQ1ptbFBHSkp1ZHptWElMNGtyYVhtcE5aSkJYRDlBb00wWFNjUFhZcUM5Z1pwRHhDWFFUQVpNX1B6cTB6VUlDSWotcHNV?oc=5",
+   "fecha": "2026-12-25T16:35:34+00:00",
+   "comuna": "Toltén",
+   "region": "La Araucanía",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "Prohíben el baño en siete playas del Biobío por presencia de fragata portuguesa: revisa cuáles son",
+   "medio": "Radio Agricultura",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMWI5eWEyUE85QzZBdEhqSVB3c1pyMjJoR0pKTWRzRWNHRXptcHRFOVRRZlgyZEt0ZTVfbkt4eFFfTlZhcS1hYUdac2JMaDU4Z2hOLTVmRWltczFwUmNQSktoYlBrei1XMDZHbG9jOUFLQU51MTVDZVNZVW00NUViMWl4OWFyS0dSeWFlaXJQNlhFaXd5czBhSjZwaWRaRXpnUXVlVXp1eXQ5MHZNMUE?oc=5",
+   "fecha": "2026-12-25T15:18:35+00:00",
+   "comuna": null,
+   "region": "Biobío",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "Prohíben el baño en playa San Pedro de Pelluhue por Fragata Portuguesa",
+   "medio": "Diario El Centro",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONENMaU5fcFhiQXdzYVNIVWROWGwwR0NaTko5MkVFWTBvTGhhc0ZDRkJGZGJYVmtLREY1M2VOWFBqQ0lfRXhlbDFaaGszUmZ1MHdTM2NKSlpkTHIzN2dKamdydXJkT3NaUnFxeVkteXBUTklJaWRUekJubjZwT2lMTld1QTkwTDZWV2RuaERoengwNVdfSVItcGNlTnpFWjlfSXNHRWltRTVPYWVRVjBScjlB?oc=5",
+   "fecha": "2026-12-25T13:10:17+00:00",
+   "comuna": "Pelluhue",
+   "region": "Maule",
+   "playas": [
+    "pelluhue-san-pedro"
+   ],
+   "cierre": true
+  },
+  {
+   "titulo": "Seremi de Salud prohibió el baño en playa San Pedro de Pelluhue por Fragata Portuguesa",
+   "medio": "Diario Talca",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaWpzZHo4ZFQyZGxIWjdZNjNkWmtGT2lFM2lzLTZ3N3FQdHZpZzRmMWJNZ2MwMEN4c1V6enNTb25EWGljelRsQjFNNnkzMzFrZEU3WlN6aGtQaWdjOFVEUDk4UFBZbi1rR3ZybmpXaEgtLTNtdGZvdjRBM0dwYWRyUU5OZ1VBSG9uOUphMmQ5WWVuQ2V0N2Z1WXRiNDM1N2VGTHdJdmRrdXU2ejk1WUE?oc=5",
+   "fecha": "2026-12-25T09:05:33+00:00",
+   "comuna": "Pelluhue",
+   "region": "Maule",
+   "playas": [
+    "pelluhue-san-pedro"
+   ],
+   "cierre": true
+  },
+  {
+   "titulo": "Declaran cierre de siete playas del Biobío por presencia de fragata portuguesa",
+   "medio": "La Tribuna",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQR3FyaVZyc2d5S0dZN3F5aHdYcHY1WlVtOU0zcmVlM0V4SUJOVlZOVjZpT3JwbzdiR2xscmg5TS1lQVhoVlp3cG9GRzM2VGlaa3hOdVlGR1VmQ3BZQWpVTFJOMjhJVnNWZVhKeGVLMnpjQW1KSWMwUWp6cXN6RU5ISmZfNW9XZF95Yk1VdS1PZ0VmSU1IMW42dXBfbnJESXFtRk95VW02emZuSHlhaEQ1c0N2WFBKb3dPd3Zod2hTRXJWZFnSAcsBQVVfeXFMUGZhMlBrWDlwS0FTdXRTQ2pEYllneU02QW53UXZLVUFMZ2lHM05OV0RLOGg4S3g3a21DVFJjVDhsSnVjZXlSTEFhUFVUUjJlU3drcVNwQmt5M1Y2bE1ITFhsWW9FRWtmd3RxaHM1LWhzRFRGa1RGNThQRWtPQnRFSWV5SEdDSTlfRjBaQVBKTTFsVy1mMGJYRjNJdXpGLWRMeGQtLWhNZU1KQVNqdGYyTUhTWkpUQ29DdlRmeTgzbzFkdnhWLXFfbHVyNzA?oc=5",
+   "fecha": "2026-12-25T01:30:29+00:00",
+   "comuna": null,
+   "region": "Biobío",
+   "playas": [],
+   "cierre": true
   },
   {
    "titulo": "Menor se encuentra desaparecido tras ingresar a playa de La Serena: otras tres personas fueron rescatadas",
@@ -112,12 +396,240 @@
    "cierre": true
   },
   {
+   "titulo": "Prohíben baño y más actividades en playa del Maule por fragata portuguesa: Reportan 180 ejemplares en la zona",
+   "medio": "Región del Maule",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUzNmOU44Tk5EOEQ3Q1JxVzgwN2lqTWFpNGFfRVRmRTBXb3NvTDlRQ25PWVlGZ2hVem5SNlBNV3NVT3lFY0E4TzRPaUJOZ3lyUEllUEh6aTNiVkNEaW5QTmlFZC1mTm9zRDNsOTBSWFBBRGRJcUh0MVU4VHR2WmJNcHBId0FfekZSSllqdHkxQWRxQnQzV1BiNmdaNUlHTGkzdklBc0NCWkthaUh2U3RnT0plSTluSWo0RTBha2ZTNGd1Zw?oc=5",
+   "fecha": "2026-12-24T16:45:49+00:00",
+   "comuna": null,
+   "region": "Maule",
+   "playas": [],
+   "cierre": true
+  },
+  {
    "titulo": "¿Qué playas de Viña del Mar están habilitadas para el baño? El llamado por seguridad y el número de emergencia 137",
    "medio": "El Martutino",
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNR0VKQkJPMVRGV1drQkRvTmRLRWJuSl9Xc2F4eW13TTA2Rm1Wa2l3TDhjbFRta1BHLVVGMU9FOWkyX29zX1RLRFhRYk1jdFBWNXl6WXlrU0RnTzVMUnZ2WTFwam80TlVWNWt5OVdhZ3dWOHZQRTlGLWl0R3N6cVNHV0V6R3RXR1VEUXpkVmlZc0Ytd2JOdmJjVHc4Rks3N3A5Sm8yLTNhQ05jN2s3VHYxd2RJQ0lUR1JRa09TMUZZeENnY0JoMUllSF80YnZrRVV1RFFvV21wX05YVmFNd0NfNFVTcWFrN25pOXpVbzNn?oc=5",
    "fecha": "2026-12-24T16:17:40+00:00",
    "comuna": "Viña del Mar",
    "region": "Valparaíso",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Activan operativo en Valdivia por vertimiento de aceite en playa Collico",
+   "medio": "Diario de Valdivia",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZjhPaTJZdl84R0lXSmk5MUNFdVlxaVNRT3B3bVJETU1YVUZvYlpVVEN3SDU4OF9DWTVvRXBjNERqa0YtQTJSYTFnaFVEOXRQNm43emtvVVhkbFBRX2R3SUNJWnZWckN5LUQzZWh0YnQyRlR0ZEFzUnpBaG1VZWlpRE9fSWlxUGZIOUpmejVSRW9JVmp2SUI4NWZMbk5KUmIyRVNGeUpfSkRUdkw3ZzJ4cFVDaGd1TDB3eERqX1hUZzRPVncxY0pQTWRmWm1WX2JYVjU0MA?oc=5",
+   "fecha": "2026-12-24T16:00:01+00:00",
+   "comuna": "Valdivia",
+   "region": "Los Ríos",
+   "playas": [
+    "valdivia-collico"
+   ],
+   "cierre": false
+  },
+  {
+   "titulo": "Seremi de Salud prohíbe el baño en playa San Pedro de Pelluhue por Fragata Portuguesa",
+   "medio": "G5noticias",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTmdkb1dWSFFDdHdXcnJOR0Y0anI0NEhLR1pVRF9ySXY1Rld6R093UXRjV2lLZ0tMdnY2Wkw1UGRUNnhIMWxPY3ZCSFhFX3RzWHFYQkstTlZmWTdFU1dVZ1pNMjREXzYwTjB6WDJEb3BrRklCY1REMmNPZllRNmM5SDNJb1RkRWxILVpuUVNadVRGWndSV3BrYzYtbEZiX2pLU1B6QWJJSDRlT0diOS1lOV9XbTlVQWZNVDBn?oc=5",
+   "fecha": "2026-12-24T15:07:34+00:00",
+   "comuna": "Pelluhue",
+   "region": "Maule",
+   "playas": [
+    "pelluhue-san-pedro"
+   ],
+   "cierre": true
+  },
+  {
+   "titulo": "Prohíben el baño en playa San Pedro de Pelluhue tras hallazgo de fragata portuguesa",
+   "medio": "musicaynoticias.cl",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPR3BYUmx6RVhmZzFyWFUzNWFtMml1XzVvOEt5TTB3VjRiOVhQUkxwMVZka1FPU3lDUWtobWlfOFpMWVd1cUhyb2pqd0tkZERUU0wxMVE4Z0ZGSVIzUzZuUC1SYzlkTFZGd0lzajlBTzYzWGc2V3ZmdFZJTkxTQS1xMS1vMXJETW5mcHdWVWtPOHhaLW9QSWpzeUtNU2JxNXczdU1oUWpMYjFVUm5xcUlQZUtuQncyVXdKTThtWmtEOUV4aURuNnZ6aUF0cWJSYWZ5cXhSTHFweklmcWktTWVQWk02bE1JT0R0OVE1RGZ3NnppUQ?oc=5",
+   "fecha": "2026-12-24T14:57:36+00:00",
+   "comuna": "Pelluhue",
+   "region": "Maule",
+   "playas": [
+    "pelluhue-san-pedro"
+   ],
+   "cierre": true
+  },
+  {
+   "titulo": "Playa Porma, en Teodoro Schmidt, se prepara para recibir visitantes como playa solanera",
+   "medio": "TemucoDiario.cl",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObmUyWDVYUmVaT1E2WXlaVDBvczNOUlNoVVFhdFR4NzlUemR3amdkSkdRS3pYc0JxWTRFamNBaFJuWUFmWHcweUJ2MVRsSlRaSHlxbVAzVEhPczB1eVFRWmFEaVFLTWlmTlh2YlRkZnZiN3J0M2tGVkJ5NXVJbEtfUmtOMTk3SlQ5TzdQRm5jMG1wb1hSQUdYNW1kWlZzRkNoRG1DR1NSTE1oVmxqM01PWU1UY19NY3Vvc1haWGZB?oc=5",
+   "fecha": "2026-12-24T11:33:12+00:00",
+   "comuna": "Teodoro Schmidt",
+   "region": "La Araucanía",
+   "playas": [
+    "teodoro-schmidt-porma"
+   ],
+   "cierre": false
+  },
+  {
+   "titulo": "Playa de noche: antofagastinos aprovechan nula radiación para refrescarse en Balneario Municipal de Antofagasta",
+   "medio": "SoyChile.cl",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOM2xJRW9GalNZdDBLc1VUZk1WZFN0UElUR09JamI3QjlqX0lyaHg5QjYyWGtEVHVKMi1pb3FBblRDT2Nfa0tNNTE4d09LWnh0Z09GWjFyWnFFUW93Q0ZZMWFSVno1LTdYdTdTbUtiNEJhNldZdk9fOWVIend2SmVsVmI2MTVDd0t1OG1Xdw?oc=5",
+   "fecha": "2026-12-23T21:12:42+00:00",
+   "comuna": "Antofagasta",
+   "region": "Antofagasta",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Presencia de fragata portuguesa deja su primer afectado en Los Ríos: niño de 10 años sufrió reacción alérgica en Niebla",
+   "medio": "ADN Radio",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSWpDV25FWVFVWXFnOGw5c0dsQ2lDU1lRUGs1dFFhYVItY1FuUzhFbUFWWTNBSWVJWjNoeDBZbzBZdFQ1NlF1ZmRtaTNfRVo4R0JEeGZlOEozb1p1bUhoeWF3ZUJ5UnZqeDJnYWZudG1ON2VhRHduNDZqZ0MxQ2FSQ0lXSXMtRFZ4VElBank1enZ3eW1Kd0J6QkI5bzF2a1kwXzMwOW5yd3pyVkl3em1FNkZ0SzYzM0xjWVVzNVJ5SDdOaUdnQ1V4c1dEU0RSc2lBeVVJaFJaTXo2VUlaRE1SS0otckxoR3hMS2fSAf4BQVVfeXFMUFVmSy1hSXhBZnMtakNsdDh6Mmx2MTg2b1ctZFFibGFrRnNKdldRdGE3cUVhc0VfeEFLX2YtazY3OFZpcWdxX29nMVptTzAyMzhJTmpKV2hGQ3E0SlBZWVdPYlJyZHRaWWxyNXRKQjUxdE9GSUtPNHF6ekF1WjM2S0taNnZGVDVCZmJpcHlFbzl4VmJDbmVRWkFZeWJTRk1QRjhvRS1WYVNfY05JTnB0YkdnT21BWWdIZXlrRHI2d3VaU0xOTE1nbFJnYml1MjlZa0pDUmdJYmsySkE4QXE5OFItQzJ5N1NtUnl2VUZqOFJPV2RmVG1ocG9VUTlKZWc?oc=5",
+   "fecha": "2026-12-23T19:57:06+00:00",
+   "comuna": "Valdivia",
+   "region": "Los Ríos",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "Refuerzan restricción en 10 playas de Los Ríos tras primera atención por fragata portuguesa en Valdivia",
+   "medio": "Diario de Valdivia",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQbjNoLWNxTk9VdFFzb0JZVkdISVNDZ08xMWJoUEtlcWt4ajhmVTRVYXZNY2YzX21ZeGVRQjNfaTg5dEtiaElDV3VmNVpEelFqYlFMcmcxVVhBX2xCdDUyamdXRGFZLU5zTXBJaWk1bUhwRmcyNzR0ak1qb3pmX0txMzlBRDJoRGoyWjdLZGRVRGJxTWlnUTJWQXc0U2VZcXF5d1o2enViSEdSbnNQQ3c2Y3V5MzhESnBybTRSM21XRmd5LTVzdUNmZkJ2LXBVejhRVlROWHFrSGQ0SDBScHdlbWMzbG1XQXlnWEZfdWkyWjZrMDZo?oc=5",
+   "fecha": "2026-12-23T17:18:00+00:00",
+   "comuna": "Valdivia",
+   "region": "Los Ríos",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "Refuerzan restricción en 10 playas de Los Ríos tras primera atención por fragata portuguesa en Valdivia",
+   "medio": "Diario de Valdivia",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQbjNoLWNxTk9VdFFzb0JZVkdISVNDZ08xMWJoUEtlcWt4ajhmVTRVYXZNY2YzX21ZeGVRQjNfaTg5dEtiaElDV3VmNVpEelFqYlFMcmcxVVhBX2xCdDUyamdXRGFZLU5zTXBJaWk1bUhwRmcyNzR0ak1qb3pmX0txMzlBRDJoRGoyWjdLZGRVRGJxTWlnUTJWQXc0U2VZcXF5d1o2enViSEdSbnNQQ3c2Y3V5MzhESnBybTRSM21XRmd5LTVzdUNmZkJ2LXBVejhRVlROWHFrSGQ0SDBScHdlbWMzbG1XQXlnWEZfdWkyWjZrMDZo?oc=5",
+   "fecha": "2026-12-23T17:18:00+00:00",
+   "comuna": null,
+   "region": "Los Ríos",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "Playas de Valdivia y Mehuín: prohíben el baño en 10 por fragata portuguesa; revisa cuáles",
+   "medio": "El Naveghable",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNXZQR2F3MjNnQVptZTgyWXE2ZF84LVZlVG5vNDlBQ0lzSVVvU1E4eW5CZjBOWk9jYTBBaHV4bUIxTmJYOGFPN2JfZWpLYVlVVzFOck5CcnFqcHM1N2VTSmFuOXY3VUFfWFF6YTdyQWE0YUlWSnowc3JCU0NIZzEwUTcxSXRFdWtJenVmSW5vVHoyMkY1akpuZnFYY19wYTJGZ05MLXdua0xZRU85bGxFV2ZDMTYzc0hYQnBldERXQWs2VnRmckx3?oc=5",
+   "fecha": "2026-12-23T12:07:27+00:00",
+   "comuna": "Mariquina",
+   "region": "Los Ríos",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "Playas de Valdivia y Mehuín: prohíben el baño en 10 por fragata portuguesa; revisa cuáles",
+   "medio": "El Naveghable",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNXZQR2F3MjNnQVptZTgyWXE2ZF84LVZlVG5vNDlBQ0lzSVVvU1E4eW5CZjBOWk9jYTBBaHV4bUIxTmJYOGFPN2JfZWpLYVlVVzFOck5CcnFqcHM1N2VTSmFuOXY3VUFfWFF6YTdyQWE0YUlWSnowc3JCU0NIZzEwUTcxSXRFdWtJenVmSW5vVHoyMkY1akpuZnFYY19wYTJGZ05MLXdua0xZRU85bGxFV2ZDMTYzc0hYQnBldERXQWs2VnRmckx3?oc=5",
+   "fecha": "2026-12-23T12:07:27+00:00",
+   "comuna": "Valdivia",
+   "region": "Los Ríos",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "Cientos de animales marinos son encontrados muertos en playas de Toltén",
+   "medio": "Araucanía Diario",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOak5PUzgxRHZDeTR3SkxJb0ZHUms0SFY5YTZLZHZpUlMxSzkyU3B0LUZJTEh4WTJYRW1nbGF6STdLRDFSWFI1dXJUU0tFanVjNUJnakpwcFFhc0I1S0MzeEZVUjBxeHJ0dUMtaG1zenBPdXJsWE9URWlNeW1ja3poMFNwY1ZvNHJxRDVtbjZxV29xalZaNHRVdVpKZ2JCell3SmJidXktUFdueU1jNkpzOHRhTjI?oc=5",
+   "fecha": "2026-12-23T10:50:00+00:00",
+   "comuna": "Toltén",
+   "region": "La Araucanía",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Del río Mapocho al río San José: la contaminación que amenaza las playas de Arica cada verano",
+   "medio": "El Vacanudo",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMXdkV2NmN0RUZ05CSWJSaUdJUWJOS0xfYkhGN3pmVldsbXJFVW5KcVNIUExCcExScmNqbkhZUnQ5aml5NWR6WG01Q3VycXRvNnFObFN1RVlDY1lMOW9RLVhqZkVfUDYwUHBzSURIbjM1eVRReUQwaElmVnNUMUdtT1o5Tjk4ZFNnMERFMWRrRkxjcHdzbEsxNVNCQ01RMGtDYmdYdXFJcWdPVnBub2kweEtmOVprZTZXbktsVmFoRTc3WW9v?oc=5",
+   "fecha": "2026-12-23T03:10:19+00:00",
+   "comuna": "Arica",
+   "region": "Arica y Parinacota",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "Lobos marinos, pingüinos y otras aves aparecen muertos en una playa de Toltén",
+   "medio": "Cooperativa",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPaVlRdGNzUHhab3pVZGpsUTJxQXJ0UE15TE5wa3pzRFVxaTF2ZWRyc1JjNDRITERYQjJpVjZZLUMxSGxPSER1MjNoQmdfOGN4RVlzLVBsRzYzWG5EYXcxX3pVQW1Ja0p5S0V3LWhjak9scmM5akFWcWFpcHhpelZzU1VpVE9yX3pIXzlqWWxEeHFoZlVTbmNaZ0pzelNHTWR1YjdNc3J2WllUdzNSckZrXzF2bG1WcW04RTRhYjdmODNXaERWVjFZZ2FiM2V6d2xld2lZZnh3ejFvQXBUbjFxMWt4SHVZZjAxY0hZbdIBjAFBVV95cUxOUUhQbWJUY25uWWVGSTZRQ0gzM3FwZ2ZoOFpFZXBYeERPZk5Idml1QmlBcmhVLVlKTUZWNlo5UTlWOUozTGg1NkY5UWpFT2tld1l2V2wzLWRadmtydGFKNjQ1QjUwTW15OTMyWGRwbnZwTXJWREdWRHVyZHl1aEd0dHdhSTljZjdTdUpQdA?oc=5",
+   "fecha": "2026-12-23T02:19:00+00:00",
+   "comuna": "Toltén",
+   "region": "La Araucanía",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Prohíben el baño en diez playas de Los Ríos por presencia de fragata portuguesa",
+   "medio": "RioenLinea",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ1hvMUdVbzBSVXdIdG1mWFhDLTZIenNZVGlJRlBvRnhtcE9iMEJxMEdGWkxnLTViNkFQMnBWWUpuUURFdk14em5FUzhjdTUxRktXX2R2R1h1cXBtVV8zSnRDOFhkTFVtcHpZcm4zYURVX1hHUmIweHZxbXVuZWQzbmtGVTd6SzlaT3I3NTU2aGF0QzhOY0piV0hJSjZ6Uk5VX2ZFVmlLZWZfQQ?oc=5",
+   "fecha": "2026-12-23T01:27:00+00:00",
+   "comuna": null,
+   "region": "Los Ríos",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "Decretan prohibición de baño y actividades recreacionales en 10 playas de Los Ríos por presencia de fragata portuguesa",
+   "medio": "Informa Al Minuto",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZ1NwVkVfcERBdXZKa0Nrano0OUlGUnNpM3VUcHBxb05XeUJDeDdVQ1c3SjRraktFWk5YSGFhdXpIMWg1OVJ1a0lvbm5lSWlXSXliNUlXVUdrQjRlZVg2VW5VaDZpRk1ZMUQ2SGJvem5aYzlHQ1h4ZzRLVnNjQWctU3ZKV2Q3aFF0MTUza21HQWN5dDlEUnB1VW1qV05HXzJMSVZvTHZBYk1SSnpzdE16SWYwQmhqcmMzSThzR1F6RFFRT3FYT1JyQXhTTnlfSTcwUWdCODAyX0Y4UmVrVTc4?oc=5",
+   "fecha": "2026-12-23T00:57:11+00:00",
+   "comuna": null,
+   "region": "Los Ríos",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "Hallan 241 ejemplares de fauna marina muertos en playas de Toltén",
+   "medio": "SoyChile.cl",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOWEwSTlnbDBTc25OX2lUNUdiQjcyTEdFT0xtczBLdjM5ZmZXdi13MURUbF85T1o2LXF4WWtaX3F4YU9XcUt0dGFUNmY0YkVmZVExcy0waGI3SGk2MElZYWxxSGhyWjZDamo1b3dZT05QNmhuNDQ1NGZlNTlNQVA4Qy1JTmZEYTBWOEUzc0ExQWFNU2NzenAwandZNFl2Rko1ZVRvVw?oc=5",
+   "fecha": "2026-12-22T22:02:29+00:00",
+   "comuna": "Toltén",
+   "region": "La Araucanía",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Autoridad Sanitaria decreta prohibición de baño y actividades recreacionales en 10 playas por presencia de fragata portuguesa en Mehuin y Valdivia – Pauta Los Ríos",
+   "medio": "Pauta Los Ríos",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPYWhBU3RPYTMyRl81UFR5VEFfZnpIcGNfUHBWRGpJOTM4OE5qb1VYY194cGJ0Z3ZEWUxFN3RsOG9iVU96Wko2MzFja0NPaTBCd1MyZWFfVTMwVHBxR0duYlhaT21uRFBXMDlNRWV5MzNhN2p2ME0zd1dnVjM1YmNrbW1mQ3h6TGk5bUNKTjl5Q1BiazJ2Z3Nla21leVgxbFVtS0pYSXRDLVg4Tk4yc0FpYTV6QVk2dDBrMkNzd3VOemliWlZPUFE5NDhETy1CS2NIamhidWlfRWVjbmlySHczYmVXdXZnS3R5QTlrVUJxamtiVDVuak56SW1EZ0pQaktM?oc=5",
+   "fecha": "2026-12-22T22:00:40+00:00",
+   "comuna": "Valdivia",
+   "region": "Los Ríos",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "Los Lagos mantiene 16 playas con prohibición temporal de baño y actividades recreativas por fragata portuguesa",
+   "medio": "SoyChile.cl",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMUJ2blozcU9tNWpKMkU5TjgyNGpaZE9rck8ySVplSE40emoxTXpsT1I5UFQ1Wms2aFRqZG1NVlM3dFg5Z0hWYmdRYXpDQjQ1WFhIbVlZOUs2Y2tnWVRjVXBybU5YNk1GTFJRR01fbUtQMGdXQUdQZ1BkMHNkdVZIemRRSzlRVjJ6YzhRblR0LWZjRW1uaXRiczV5ZUxWZw?oc=5",
+   "fecha": "2026-12-22T20:02:18+00:00",
+   "comuna": null,
+   "region": "Los Lagos",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "Chaitén, Futaleufú y Palena sin playas aptas para el baño este verano",
+   "medio": "Periódico El Insular",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUHNuUGlvVzV6TlF2Rmpla1RpR0lpUG9paVJXRm5ocTUtTE1UeVVqNV92RWlsZUNGZFFQQU1DUmJXdXNtZ1Y2UGtiaVBHWjd1c0szZ1hIekhyNUdId1pubnZVRnROYklldG9uNGxnTFVQRFZJc3VwdEM1c2FoMVpHSkZQR1dxMFRQc1BGSkdtZDNpMTFv?oc=5",
+   "fecha": "2026-12-22T19:41:47+00:00",
+   "comuna": "Chaitén",
+   "region": "Los Lagos",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Chaitén, Futaleufú y Palena sin playas aptas para el baño este verano",
+   "medio": "Periódico El Insular",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUHNuUGlvVzV6TlF2Rmpla1RpR0lpUG9paVJXRm5ocTUtTE1UeVVqNV92RWlsZUNGZFFQQU1DUmJXdXNtZ1Y2UGtiaVBHWjd1c0szZ1hIekhyNUdId1pubnZVRnROYklldG9uNGxnTFVQRFZJc3VwdEM1c2FoMVpHSkZQR1dxMFRQc1BGSkdtZDNpMTFv?oc=5",
+   "fecha": "2026-12-22T19:41:47+00:00",
+   "comuna": "Futaleufú",
+   "region": "Los Lagos",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Chaitén, Futaleufú y Palena sin playas aptas para el baño este verano",
+   "medio": "Periódico El Insular",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUHNuUGlvVzV6TlF2Rmpla1RpR0lpUG9paVJXRm5ocTUtTE1UeVVqNV92RWlsZUNGZFFQQU1DUmJXdXNtZ1Y2UGtiaVBHWjd1c0szZ1hIekhyNUdId1pubnZVRnROYklldG9uNGxnTFVQRFZJc3VwdEM1c2FoMVpHSkZQR1dxMFRQc1BGSkdtZDNpMTFv?oc=5",
+   "fecha": "2026-12-22T19:41:47+00:00",
+   "comuna": "Palena",
+   "region": "Los Lagos",
    "playas": [],
    "cierre": false
   },
@@ -134,6 +646,16 @@
    "cierre": false
   },
   {
+   "titulo": "Encuentran más de 200 animales muertos en playas de Toltén en cinco días",
+   "medio": "El Periodista",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQVI2SkRuTnc1X1hCazdzQkF2aFdmTTZQaUlCX2p2X01xSE9vYURTUFN1d01zMnlvcjZ2ODlDaC00MFRFbXRhTHhxeDl4bjVxQlJQZHJWVnA4OGZ4aDRUa1ByNVJlTmhUbDcycWFZWE94LUN0VFBEYV9ObmtjTk1pb3VncERnN2ZoUXAxdlZqbjFKM1UwZkhhVTdJYjd5MXBfQzlFdU14dVNzLVJNN3c?oc=5",
+   "fecha": "2026-12-22T19:06:04+00:00",
+   "comuna": "Toltén",
+   "region": "La Araucanía",
+   "playas": [],
+   "cierre": false
+  },
+  {
    "titulo": "Año Nuevo en Viña del Mar: Realizarán ensayo del espectáculo de fuegos artificiales en playa Los Marineros",
    "medio": "Meganoticias",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUnp0MEhKa0VsQ2RsWEpSYURoMWY3ZnhtUEU5b0xuMHFiSHRadlB4bGgxSlZmX1p2MzBtMjg1RDdOSEdPM3NDVzg4dmdITVpJWHdkWmtZOUVEUmNGYWxUSEdrRXdJTElYenQwSGF0Z1hsOTZHYWVRWl9haDc2SmEzNnhINHdieHJIY2dUbEZTTjJCWVdRUjMtczJUUkxDRWlTUzhzZF9UazlWbUpiN1BDLUpsWEh5NWJHUHFr0gHAAUFVX3lxTE95dHZwT2tHaS1pSjhhQk9qSEZDWnVZdzl3M21YZG96eDlZUmRuTXdLSWt4UE9SSFBFWDlLTHFQd0RScVZ0OTlpbDA4b202NUcyRkVBXy0zbzROcklsd1hSaGhQSkg1VzVDckcxVG11LXlONWVyV1poR0FlQVp6NkFKNk02RDZ4dzF4dVlQZ1FzMXNSS3p4elBBeWZvX1I0VlVQaEF1SVJ2WHpXR0NiMWxlOFk5RzJURWxzYXJPaW1MWg?oc=5",
@@ -143,6 +665,26 @@
    "playas": [
     "vina-del-mar-los-marineros"
    ],
+   "cierre": false
+  },
+  {
+   "titulo": "Toltén: confirman 241 animales marinos muertos en playas de la comuna",
+   "medio": "NDS - Noticias del Sur",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcVJfV3ZsQ19CNC16M1FwM1BUZnFSaDQtT1o2VHJlU3F2bkxTSVQxeXhGd3kxTmVSRGFlU0RzZlVyRzduekt5bmZwOW11NVROTU9OUk5BMGdJdFU3UDVyRmxUZUJuWm1fNUJyYXNDbWJZUTRmdVZHVHJIWlJZV0lBa0V5ZTdxUUc4ZWp6eVhqNzlZWUxpU0F2RlFjd9IBmwFBVV95cUxQcVJfV3ZsQ19CNC16M1FwM1BUZnFSaDQtT1o2VHJlU3F2bkxTSVQxeXhGd3kxTmVSRGFlU0RzZlVyRzduekt5bmZwOW11NVROTU9OUk5BMGdJdFU3UDVyRmxUZUJuWm1fNUJyYXNDbWJZUTRmdVZHVHJIWlJZV0lBa0V5ZTdxUUc4ZWp6eVhqNzlZWUxpU0F2RlFjdw?oc=5",
+   "fecha": "2026-12-22T18:25:10+00:00",
+   "comuna": "Toltén",
+   "region": "La Araucanía",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Finaliza limpieza de playas en Toltén tras varazón de fauna marina",
+   "medio": "Temuco Televisión",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPejk0U0Uza1lKc3lidmxZTW85Zzh0a0tRYmo1UjdYY1dNbk5rVWtNXzNmZERfdVBiRnlLb3JleDdLRjFRTWp5TkZ2NTdGZ2U2bWhrUjBMTUo0cUZ2VklnQ2RSVGhkTnJTUjF2RGRsMVpLU0JCbWN5MGFRUFh2OS04LXBRRFFsajBIQUhlRjdDVXR4UF9pLW92VVY0eS1zdnh4VnNGSG85LUdsX3RPNlM4?oc=5",
+   "fecha": "2026-12-22T18:22:30+00:00",
+   "comuna": "Toltén",
+   "region": "La Araucanía",
+   "playas": [],
    "cierre": false
   },
   {
@@ -166,6 +708,26 @@
    "cierre": true
   },
   {
+   "titulo": "ano-nuevo-pet-friendly-mascotas-chile-3-villarrica-playa-volcan",
+   "medio": "Chile es TUYO",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQX1ZENWo3amQyUTltcWFTWVZ4YTFxaUtFaHZ6YUdMTDQ0THdETjhoT2dmMzJ4aW1lQVNuSWlRMVVOcFc2Wl9ncXp2ZS1sbWJXVVNSMDFOVUNnOTN1aHNmSTNvNkhJV0c0RHNUR3FvdE9tWW5PRU5wam9naUhFcHp4cUxzdl9vbHA3X18zSkpPczVuUUZiTVBTQVVnWFJBOU5XQlAwaVhFUzhtVVVPSXY4VnByakI4OXMxd3Z0bnhDUlUtSWhGVUt4dmRCejZLcDByT0g5bGxSMDVUMVVpQXNkTXlJdU9RTEFkc1U5UjNWbFB3SVFYdmRZ?oc=5",
+   "fecha": "2026-12-22T14:49:22+00:00",
+   "comuna": "Villarrica",
+   "region": "La Araucanía",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Varamiento en Toltén: cerca de un centenar de pingüinos, lobos marinos y aves aparecen muertos en playas",
+   "medio": "Central Noticia",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUnFKb1d1RXNSdTJTWWkzR3Z3blIxRDh0RGtiaXNqaVZOaGFIb3BROWpwZXkyU2dUZWJqM1JUbjJsS1pNc1lJM0dpZXdpTWxVQXRoU0dVdWRqVmF5QXAtRzdDVVBGZ0Q2OW9zeWFvMDVubi1QQ1hzV2ZfNWFMdDdHekQwek8?oc=5",
+   "fecha": "2026-12-22T13:16:02+00:00",
+   "comuna": "Toltén",
+   "region": "La Araucanía",
+   "playas": [],
+   "cierre": false
+  },
+  {
    "titulo": "Guanaqueros: playa, qué hacer y cómo llegar desde La Serena | Verano 2027",
    "medio": "DUPLOS.CL",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX0JETzlrWVVGZDRuVEFoLWdoYUJoTVJfQm43QXROSm1ra1Bud2FneFNNdVVYQ21sN1dnQ24xYjJuc0dZczNUeGxxN3NwcFRKaWlvYkhDeXFseEZPN3FhM2dJTnl0MWRuN2d0MFB1RTFaa3V1ZnRRRHNvazFPWkJ0UHdmUnJvZDd0dElONHdEMlVIaG50SWVIeXlxY1c1NGlzeW1oRVJ2Um9Va3dPdkd6UVhaY0M1aFBWT0E?oc=5",
@@ -186,6 +748,16 @@
    "cierre": false
   },
   {
+   "titulo": "Siete playas de La Araucanía mantienen prohibición de baño por presencia de fragata portuguesa",
+   "medio": "Loncoche Informado",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVEFqb0VHZ3RyOXkxNVRzTndaMGlQZ0FQN3d5N2R6MUVRMmRFVHJUVENESUhsUjlUYU4zS1lub2VZcVk4b3JzcG9RQ1EzdkJBc2ZVTWNFaVpiXzFlWkRoYnZybFE2SXFaNHRUc044Wk9WM2VjSTRwWDhBYnplZUhGQlliMzlKdEZPLU5Hd09VWE95Z9IBkgFBVV95cUxOVEFqb0VHZ3RyOXkxNVRzTndaMGlQZ0FQN3d5N2R6MUVRMmRFVHJUVENESUhsUjlUYU4zS1lub2VZcVk4b3JzcG9RQ1EzdkJBc2ZVTWNFaVpiXzFlWkRoYnZybFE2SXFaNHRUc044Wk9WM2VjSTRwWDhBYnplZUhGQlliMzlKdEZPLU5Hd09VWE95Zw?oc=5",
+   "fecha": "2026-12-22T12:32:07+00:00",
+   "comuna": null,
+   "region": "La Araucanía",
+   "playas": [],
+   "cierre": true
+  },
+  {
    "titulo": "¡Alerta por marejadas anormales en Navidad! Playas de La Serena y Coquimbo no estarán aptas para el baño",
    "medio": "Mi Radio",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWktmdUVRcTJ5Q2N1U3VmdXFmbEI1U1R5VGVGQkZlZGJKeC1SVmRqOHIzbzlCSk5KeV9SdDllMmIyZGFWTUtMUlFaTEdjbzM0STBpZWk3X0lRM0ZQN2FNcjhJcWREODFqRndzcGpuQ2NOc2hPWlJWQUcwRWlrSjBqelVSWXZUaTh1OEhmUGR4QmNjSmphVnB0aXB6T3g3Wnd4WmJCX2VfbWVOeUV5Y0FuSHc5MERBS1JmRG1fNWp2VnpIVVZxN2c3YVZydXhFWFBvdHI3cUxn?oc=5",
@@ -204,6 +776,46 @@
    "region": "Coquimbo",
    "playas": [],
    "cierre": true
+  },
+  {
+   "titulo": "Preocupación en playas de Toltén: registran varamiento de cerca de un centenar de animales marinos muertos",
+   "medio": "ADN Radio",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNHNsS2M0UFJ4al9GVGczQVkweUVwdFdZSlFUTUxPM0RhQUgxU0NKY1NScmdTOEktZWQ1amhhRDdxaTJ6ZS1hdkphOW5ZWV93UTBuRUtQR3NGdzR4eGpDcUZRRWtUZTNvR2FGdnRjXzJsSjNZalJyTXRtRFg5cDIwWGEwcmpLZzhGUTgzSm1oQmJTRTJsVlV6VG5fRk1JUlZqazR1ZDdmUFpYT1pNUjZIRXhjZE5ZaHg1clpQbzAxTEE5SkVRRzFnVzFjOFRfNDN6NmtHNEZwX0XSAewBQVVfeXFMT3JFRXFnMmRpUWVxZmxaeW96ZGZ0Nm1UR1drZmtZVXA3cDB0NHp2Mmp2TGJtQjROaDFCeC1DOFQwMS03a0lwX0I5U3hMTHRoLWwxT1dHSkc0UkR1eU53M1p5TW5BN0NoM1hmbmpxMmtlRXBaSUxFU3FDUUdmVHVacFdSRmhXR1NwalZqQ2RrWEVkeElpM1pMaDdIMnZuck5COURQeXVBVmEteEppdmYxN1NueFMxbEc0R1NEdEdGMDlTMXlyTWpHZkgtcW1kQzNOVFN4el82Q0VDYTE4NVpLZm9YclpCYTB4Vzh5bjk?oc=5",
+   "fecha": "2026-12-22T10:24:28+00:00",
+   "comuna": "Toltén",
+   "region": "La Araucanía",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Cerca de un centenar de aves, pingüinos y lobos marinos muertos aparecen en playas de Toltén",
+   "medio": "24horas",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeVVVbnFZbDMyMXlIZ09Wa3lVV29ycWpsS1RWZlBsYzU3RWdBSDY5X0MtajQ4VUdGbEN6MUR2TnZIRGl3ekQ5cUplZlVQQm4xbXlMOVNLN2Q4ZUd0d3RYQWFHNElpMExFeVkwLWk4OG1KSEpxNFVPLWlxaS1lN0gwWVJYakFtQ1hvVEx2aDdoam56emczVkg3NUVYRzdScFZ6bzBHZ1RHVnZvaUNCZGstb9IBtgFBVV95cUxPUW1iOElOTTFLVTU1cG9iVFgxbl9yVnhqaEtCVzRwMEtkWUhDYkJkS2tnWnlrMFhNZkVOczllVDhhMWpWWHZIcThWVUVjdFhMTV81QWxVX2NmUUxXYk9kdVZtaTFWLWM3NkZHa2Fjd01nNVBSSW1GM0t6UDhqN2toR0N2b0tvN1NCQkVQZS1WZ0hvMW50c0NOS0RpeU02dElMancza2xlbzlsWFRyYzBfMGVZMENCZw?oc=5",
+   "fecha": "2026-12-22T08:50:00+00:00",
+   "comuna": "Toltén",
+   "region": "La Araucanía",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Emiten aviso de marejadas anormales entre Arica y el Golfo de Arauco: revisa cuándo comienzan y sus horas peak",
+   "medio": "24horas",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVk5hV0U4b3lHRklUSS1QOEEzV1BTQVh5aUpKTm9mb3NUaUlOSXA1TjZzbDBRTko5UHk3V0J3V3lLUG9JeDVvejFPd28xcHJac2ExOUlCMEZuVFRMNFZwVko5cUxDZWlLeTVyVXdOMjNKbi0tbGg0a0dTa2VkbE5tOWZFZ3BWN01pWlR4RHFNbTJNVWw3Wm1sVlV5aHBCMHV1SDk4djNpVWZXTXZZcEHSAbMBQVVfeXFMT2xzV2pPc2QzcWpYUDlIeENyRGFyR2J0OWM5ZnZjMXlSZVBlbE9qak1LRXYtWHQ4ME10RTNFT2Y4cTM0anUycWpGQUtOOTB3ZHhwTWhHRXIyaVA5eDRkQUZXdlpvZy15Y3NsTWNwcVRFeUJ0bzd6MWdWSHRMdnJkSlBYS3hZQ25uUUVsQ2E0WEZwQnl0ZVV5b3R0Y3JqTVNiRG1aT1FrMWxiRWVkLW1XQ3hCVlU?oc=5",
+   "fecha": "2026-12-22T03:33:00+00:00",
+   "comuna": "Arauco",
+   "region": "Biobío",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Emiten aviso de marejadas anormales entre Arica y el Golfo de Arauco: revisa cuándo comienzan y sus horas peak",
+   "medio": "24horas",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVk5hV0U4b3lHRklUSS1QOEEzV1BTQVh5aUpKTm9mb3NUaUlOSXA1TjZzbDBRTko5UHk3V0J3V3lLUG9JeDVvejFPd28xcHJac2ExOUlCMEZuVFRMNFZwVko5cUxDZWlLeTVyVXdOMjNKbi0tbGg0a0dTa2VkbE5tOWZFZ3BWN01pWlR4RHFNbTJNVWw3Wm1sVlV5aHBCMHV1SDk4djNpVWZXTXZZcEHSAbMBQVVfeXFMT2xzV2pPc2QzcWpYUDlIeENyRGFyR2J0OWM5ZnZjMXlSZVBlbE9qak1LRXYtWHQ4ME10RTNFT2Y4cTM0anUycWpGQUtOOTB3ZHhwTWhHRXIyaVA5eDRkQUZXdlpvZy15Y3NsTWNwcVRFeUJ0bzd6MWdWSHRMdnJkSlBYS3hZQ25uUUVsQ2E0WEZwQnl0ZVV5b3R0Y3JqTVNiRG1aT1FrMWxiRWVkLW1XQ3hCVlU?oc=5",
+   "fecha": "2026-12-22T03:33:00+00:00",
+   "comuna": "Arica",
+   "region": "Arica y Parinacota",
+   "playas": [],
+   "cierre": false
   },
   {
    "titulo": "Cuatro playas de La Serena quedan con prohibición temporal de baño por fragata portuguesa",
@@ -214,6 +826,16 @@
    "region": "Coquimbo",
    "playas": [],
    "cierre": true
+  },
+  {
+   "titulo": "PINGÜINOS, AVES Y LOBOS MARINOS MUERTOS APARECEN VARADOS EN PLAYAS DE TOLTÉN",
+   "medio": "Araucanía Noticias Temuco",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcWVwRlpiNG9ESDdTTlltYjhzeHVlTWZkVHJWTi1TazgtakVOdF9Ob0xOTWVXUmVzaWQySE5JNWRSZk9ob1hCLWQ2bUc4OHZ0MU52aE9mT2FPN0xXMi1ZRDFOWWdISngydUxScGt4aG5rclFZZ0J1V090SlF3M3ZUZFd3dHBUVmdsY2YzaV8xSEw0TER3R21QeTVpZnFWZVlfUktPWkxzcUVUaXRoV3dTLXQxaFJNQUpBZ1hqTg?oc=5",
+   "fecha": "2026-12-21T21:58:57+00:00",
+   "comuna": "Toltén",
+   "region": "La Araucanía",
+   "playas": [],
+   "cierre": false
   },
   {
    "titulo": "Detectan 87 fragatas portuguesas y prohíben el baño en cuatro playas de La Serena",
@@ -258,6 +880,36 @@
    "cierre": false
   },
   {
+   "titulo": "VIDEO | Reportan tromba marina en playa La Puntilla de Tirúa",
+   "medio": "Diario Concepción",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONHNtcV9fd3l3MmxpS1ZfeksxYldWMWhXTHhPdkpfX1FlSWhWbnROVENGYUFieGZYM0RBcEFlclZNd3NNWFhtUzJGc1FDckNfS1I2d1hHcEp3NUE4aXJGbDJLWDJFTk83VnRPUzlLMlJmdVIzU0doR2VOV2NFRUplLXFIQTlTd1JuUFhrU3F6SllWZ9IBmgFBVV95cUxQNFZTeVVzcHlCbTJiYU9lajJvSS1menJNRkIzQTUtSW1pTTN4ODJiQUxXN25IN3FnOGNna1c4RExMNlc0bnZjbktUeGZESi1PcnJEcGhiYlc1RzkxaGhhelVmUnYyclVEdEktWWlMRnhFRGxwMzBLOHlEcWkyXzVXbzN2bDNpLURuRXdsc0lXdVkyV0szaHVULXpn?oc=5",
+   "fecha": "2026-12-21T14:55:43+00:00",
+   "comuna": "Tirúa",
+   "region": "Biobío",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Tromba marina frente a playa La Puntilla de Tirúa en el Bío Bío",
+   "medio": "El Reporte Diario",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOFIwNkdNRkFCNGVfQ2MyY3JVaGRVRWNSSmYyRjNsQ0RKQmRwOVlpSTVoZkxseTJKWThKUDNkTjZjbmNNQWRpTVlEYWJ4T20tajB3Q2FtUTRUR2I5UFhXSFJLRGNHc2VNeWtsY2JVOVU4ZXR2Ym1mOTBsSy04MTBqdDZweHZZNS12bGZPM3lPOUtfdEZMano0Y0J3YTF5WXd3dlZzWFpqQ0lHaklRaDhVRHN0YU82cUJaam04?oc=5",
+   "fecha": "2026-12-21T14:32:50+00:00",
+   "comuna": "Tirúa",
+   "region": "Biobío",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Fiscalizaciones por carretes y carreras nocturnas en playas dejó 16 detenidos en Antofagasta",
+   "medio": "AntofagastaAlDia.cl",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSU9CdUR0VUx1MEtMaDNrQjNTbEZRZVhqbTdCZnpEWGF3cFVtQU9jMUc1TUt2VmNMbk56aG5hbmR1SGNERjY3RVowQlFhOGJub2FZNnFyc2p6UWVXbURhRThkOEpiNjdVM1NBZC10amFkd1l5RG5VQ1FtSzF0eEQ3LUtxNENpYjBlZkJaNnJIaXFkb0ZCMWJ2R294MUMzbWtaR0tsek9yRUk0cG5MMC01MEZzN0FFQkdoMGkteFdR?oc=5",
+   "fecha": "2026-12-21T11:03:14+00:00",
+   "comuna": "Antofagasta",
+   "region": "Antofagasta",
+   "playas": [],
+   "cierre": false
+  },
+  {
    "titulo": "Salvavidas rescatan a niño de 5 años que fue arrastrado por el mar en playa de El Tabo",
    "medio": "24horas",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMm5ScnVEVGtEWW55M3FnTFB4SEtYLUdHV29adzE2d3BVV3VSZDJMWlFGSzY2VHdmUllMNmJLMnczdFAwZFpPQjFoMXloQkVxMk1XYXM2QlNHYUQ4SnNnRkVTOFpraTBiV0tqMlBpUHBHNWYzNXk5NTBlRW90ZUhvRGNaY2N1WmkzZTJic3F4ZGlWOEY3SWJZdXNqRVhfLUwzMHZnQjRiMGtkMjNkakHSAbMBQVVfeXFMUG14X2lqWUQ5Wl80d1c0eE0wQ2hxVUl0RTVNbmtDc3FRSS1WUFFhMlAtbHF3VTQtbXVRSDAxWERCUldFSzY1M1VYYmZxbDFiTjdsd0QzREVaMm9tcVMxYUlOSFo5cmhRUmV5ajJCSGx0a2xvMHAwMVhxcXZsbXM1cjZkTVZLNVZLQTZ2S1d5cktNcnhLaTdZX3FzdkhmVlhrdWJ4Z2Q3MlROS2szV21jb3luelE?oc=5",
@@ -288,6 +940,36 @@
    "cierre": false
   },
   {
+   "titulo": "Tolerancia 0: 16 detenidos por ‘carretes’ y carreras nocturnas en playas de Antofagasta",
+   "medio": "SoyChile.cl",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTzhmQUtWLTFlenh0dGZjYVRITjQ5blFRLUVmVGF0Q1k5dlFPR1lfRTA4Tnl1cmxEYUt5TEtzM3FpaWdVSE5nVnZBUHE2UjRFbGd1dzdlWm00QlVIS3lxaXR6aVNQWU1GXzJ0dHNTOF94Nl9fNDFNdTVkV19IN3c4b290NE4ycnVTQktETUpqZFgzdw?oc=5",
+   "fecha": "2026-12-20T18:37:15+00:00",
+   "comuna": "Antofagasta",
+   "region": "Antofagasta",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Antofagasta tendrá salvavidas los fines de semana durante todo el año en tres playas",
+   "medio": "canchaycalle.cl",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcGRvUXV2bzI3MUpNaHNqcVluV3pUWkNfRkw1VXZaekNycGlfM3RBM2NnWU9yVjdVWmdlOG9fSDczOTFSZEFILU1xWWVMdy1walNlZ1Z0cjQ5Umt3RW1FNnRZWll3UDhnYlZCTHJDaV9HY0xWU21RcnNNbUVJOGllQjNHZXBjRGlpMlNONTEzSllwZTgtamxrSnVSN1F3QVRSdEdMb3Y5dXJBYW1GTHc?oc=5",
+   "fecha": "2026-12-20T17:45:06+00:00",
+   "comuna": "Antofagasta",
+   "region": "Antofagasta",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Prohíben el baño en tres playas de San Juan de la Costa por presencia de fragata portuguesa",
+   "medio": "Radio Sago",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaHNrRnNQSm1CT0NZSGQ0STlhWms2TmZ6VXdiRmY1b1JtZDRJN2hkb2Z0RFVUY2hWbFoxZlRzNFJoRVNQSml2WWZBc3ExZ0VTWjhFZTMzM3dSbHhMQkFTVlZwQldxcnY3MER4Nkw0X1RMTTFXbTlMQlIyYjI4WF9mU3J5R2hCYy1OZXJYN0hLeEVaT0duUVN0bnl3a2FETnBCekZkamM5VWYwdmY3SXVJcExYbEh5R0J3?oc=5",
+   "fecha": "2026-12-20T16:05:00+00:00",
+   "comuna": "San Juan de la Costa",
+   "region": "Los Lagos",
+   "playas": [],
+   "cierre": true
+  },
+  {
    "titulo": "Intensa fiscalización en Tongoy: prohíben cocheros en paseo costero y refuerzan prohibición de autos en la playa",
    "medio": "El Día",
    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOeEl6UEdsNG9IUHVCRFJsR3VZX2lNXzFhQkdsSnJ0elh2SWNUdmFod0ZEUko3OXB0eG9vLU1vZHdZMGJXUklhWE1qZEJoSHhYa0xhNWhZdkZqZlRyOF9lZHN6SHBFc0VIaS1RT0lqRHRmWE0yWkduSzRkaDhjSUNfZ1RxTWctUUtuN05xb0NWS1c0a2VXc0dRYjZIZ1JZU3ZyYmg5cU5iWkU0ai1WYU1qU3JpaHlZbVp5cG5vLXdxV1ZSTVFkQkoxVjVUbnlmeW5Udm5KT0ZUeGQ5eFdSLURLZUk4TVppNlpHX2NKVQ?oc=5",
@@ -308,6 +990,68 @@
    "cierre": false
   },
   {
+   "titulo": "Seremi de Salud restringe actividades en tres playas de San Juan de la Costa",
+   "medio": "CLG Medios",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNjNqRXpzQlJwbUpnYl9oalRzQXBQVThZTXd0UVBjYWFwQ0RralhOSTB5ejl4Wjh1TUtYNnFFOHlVY3Vkbm5fMS05N29SSlZ2VUtVWldlNk95RHc2dlJIdy1TTkJNTXM0SzZTXzBMNkVscFJSQmNKVGNiZUN4RUtnejJqLXhHNXNWekVEYzZwQTdtZ0h2eDBXWjhjWWJ4cjNwM0pjVG9BMTdVemFlVVVCbl9B?oc=5",
+   "fecha": "2026-12-19T16:57:23+00:00",
+   "comuna": "San Juan de la Costa",
+   "region": "Los Lagos",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Por primera vez en Antofagasta: playas Trocadero, Paraíso y Balneario Municipal tendrán salvavidas todo el año",
+   "medio": "El Diario de Antofagasta",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPOWJrU3JaaGRRaU03Tmhpb0ZXekdMR1E2VGNkLTN0Z2JHZFRia3p4YnhxZEZNanY0eWp6SzBrUGpfc0hnX2FmcUx1R2ZSNFhtcEpzbmx2UWdoZ3NRYXJGQS1ReWtaaWw2WWc4LTJ5czNBLUpSNnZ3NXRBb0JUd25pSFQ1bUtSV3BiUlQ4WVU3VnJxS05XMC1VWWZUOTFIbXQ1VTVmNnVsZjdzOHlKX0w3MDlkeW9KOTBRRHBfQ09JWjdVVkg3VDdQRC1UcHhTTUlldjlSY294SHE2dHc4V08yb2ZwVEdxOXRsUklNSGFoSGRGOXl0TGRWdnJWMVQ1QTg?oc=5",
+   "fecha": "2026-12-19T16:28:18+00:00",
+   "comuna": "Antofagasta",
+   "region": "Antofagasta",
+   "playas": [
+    "antofagasta-trocadero"
+   ],
+   "cierre": false
+  },
+  {
+   "titulo": "Prohíben el baño en tres playas de San Juan de la Costa por presencia de 160 fragatas portuguesas",
+   "medio": "MiradaSurTV",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMWtkbkJzYmk0SGhtbHo1ZmszYmJrMDFGUU5qY0ptM0hxR0NVcktsV1JFY1Y4cnpPcXNBWlNyWEZhRmhOclV2UWpQanNSX296RW1SRHh1aWY2NnpkOENEY3c4eGhHdDFtbDRndlROdjRha0lXMUJTbXoyTXpKRGFqVzg2RjZVTG1HUVJYb2d6VXB4emI4OXQtaXh2WFMwQmgtQVBlVTJjTkthV2tueS1hSHZmYUV4UEVack9OSUhn?oc=5",
+   "fecha": "2026-12-19T13:30:59+00:00",
+   "comuna": "San Juan de la Costa",
+   "region": "Los Lagos",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "Antofagasta inaugura temporada de playas 2026-2027 con alerta roja por calor y salvavidas todo el año",
+   "medio": "24horas",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUjBac1psMWhRTXEyeUxwQzUydm1sWWVMUl9RamY4UWFXTWZ6QzJaR3VCbjZQLWlWWS1kQXJKTkZnTzNUMkpUQU5aeVlIRW54WEJ6TDl5M3FNWUV2cWxIYS1ZN1RmOUw0bWJUdDVsbW9JcHFaUWlLSldvc1hmSXJDRlJiU252TUlwYWdxV0RQS0RsSDIxLTFTdGd1RXFHN0hIUWZRMVY4QVJqRmlTYThzb0xvX05DSUExVEN3NEVKdXlnUlk?oc=5",
+   "fecha": "2026-12-19T01:12:00+00:00",
+   "comuna": "Antofagasta",
+   "region": "Antofagasta",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Prohíben baño en playas de San Juan de la Costa por fragata portuguesa",
+   "medio": "Paislobo Prensa",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZHNRWEZWZXJSd00tUDRuWHNWRHR4V1o5UXdpQ29mbXBobGY5QnRhQ1FJbE43TGg4Z0ZLZHhIQVRYNTE2TG92NHBkZXpuVDRRRXNjb1NZcDhWcC1TOXB0X3FGbDNVNHQ1Vklab2YxUjAzWHRBRVloM1gxQVFFWnJudQ?oc=5",
+   "fecha": "2026-12-18T20:39:00+00:00",
+   "comuna": "San Juan de la Costa",
+   "region": "Los Lagos",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "Antofagasta inicia la temporada estival con salvavidas en tres playas de la comuna",
+   "medio": "Timeline.cl",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS3VfeEMzbmxJeWxiUGp2bkhrbjNfN1ZsUDI2Z185MEdWN044VkRnZG93ZUp2cmx6RzUzRnk1eEtUcFNnVDBVU05OemI0dGwxaWlGZnY3WW9VMjJZYmd5TURObF9BUW9jMTlWT2t4OW1oSWFEWHgzbHZ0dHB6djBLWkVwbEdVdlhfd0d6cm5JSFhfNEJnQmJFM1FjdktYT0M2S21JZnJ6NzM4azA?oc=5",
+   "fecha": "2026-12-18T20:26:04+00:00",
+   "comuna": "Antofagasta",
+   "region": "Antofagasta",
+   "playas": [],
+   "cierre": false
+  },
+  {
    "titulo": "Alerta por fragata portuguesa: prohíben el baño en playa La Herradura y levantan restricción en Totoralillo",
    "medio": "El Día",
    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMTQ0NjhoX3JLRmNKdl9tQ3NHbEpLWm5lTDRCX0JIODFJb1YtdTlCVm9OVTVaSHN4WDRnNUFSTEplRlU3TUZ0S2hrSVRLQldRaG1yREdhSmJrdkNfSHpwM3YtYmsyelNpdHVxN213bzBBSnRZU3NBNWJVcFVldTMwQW1tSUtVM1JJTjRDU3k5cVJ0Z1hsQ2tZSlpwN1Jla1dLYnpSYkJ3UTcydnNqeWNLb3k0RUxYZ1YtdFU2Wnh4MmNiMXpia0pOT3BjYlBtVWFfSDFkdFNYT1l3RGxnZjczRnBqLTEtS2tOaGdWMA?oc=5",
@@ -320,6 +1064,58 @@
    "cierre": true
   },
   {
+   "titulo": "Seremi de Salud de La Araucanía levanta restricción de baño en las playas Moncul y Maule de Carahue y Puerto Saavedra tras ausencia de fragata portuguesa",
+   "medio": "El Periódico",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOZk5CYlJxMi1lVURhRnB2T0ZLaWRRdXE1YjJCbHpZd3F6bGdOejZoaWdTY0ZMQ3RiUmpUb1pQdFBpRGN6ampXdU5pamRqMnNueEtCbG1GdEZ0RFg0QlRlel9xNTg1TW04c3pVaUZCR1ZQXzVrRDFKZW5Ldms5ekg0ZWxMVnN4OUQ5MzNOQjVTMnlCTGRkTXVHMlJYdGhfRTFPV0RtQXhLTVN0Zk80bnpfYnlsdHBwVlNjMUhXYW5tQ242WUl3V2hHOUNwaEIxXzhzamFxUE1iRzFvNGRCV3ROeVRFM2tmN1ZaRTc3NUYwODlDSXItMnFrQklIc3d6YlVodmlGWHJYc0c?oc=5",
+   "fecha": "2026-12-18T18:11:20+00:00",
+   "comuna": "Carahue",
+   "region": "La Araucanía",
+   "playas": [
+    "carahue-moncul"
+   ],
+   "cierre": false
+  },
+  {
+   "titulo": "Seremi de Salud de La Araucanía levanta restricción de baño en las playas Moncul y Maule de Carahue y Puerto Saavedra tras ausencia de fragata portuguesa",
+   "medio": "El Periódico",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOZk5CYlJxMi1lVURhRnB2T0ZLaWRRdXE1YjJCbHpZd3F6bGdOejZoaWdTY0ZMQ3RiUmpUb1pQdFBpRGN6ampXdU5pamRqMnNueEtCbG1GdEZ0RFg0QlRlel9xNTg1TW04c3pVaUZCR1ZQXzVrRDFKZW5Ldms5ekg0ZWxMVnN4OUQ5MzNOQjVTMnlCTGRkTXVHMlJYdGhfRTFPV0RtQXhLTVN0Zk80bnpfYnlsdHBwVlNjMUhXYW5tQ242WUl3V2hHOUNwaEIxXzhzamFxUE1iRzFvNGRCV3ROeVRFM2tmN1ZaRTc3NUYwODlDSXItMnFrQklIc3d6YlVodmlGWHJYc0c?oc=5",
+   "fecha": "2026-12-18T18:11:20+00:00",
+   "comuna": "Saavedra",
+   "region": "La Araucanía",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Alerta en Toltén: detectan presencia masiva de fragata portuguesa varando en el Río Queule y la Playa de Isla Los Pinos",
+   "medio": "El Periódico",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdmRDenNRX29IZ2ZoWElXXzNLOVZDZU1hdkg0UnZubnl5UF9KQlNHN3hzczVvUnF6QTVXZkFPMTMzb1JMZzVGYUl0cUdKV1h2LVdZUkk5WHRsRjFaZXNhWk5nckM1Wk45Q2RvbHdDdjRXaXNLQWkyZUJtZ1VCNW92azZ0cVJiSDJsak1ESkcyMlV5Mm1ISk9BeU05X2xMLXgwbU1XT3EtejdjWmFqQVR1V3R3RmJQNXFqT0VUbl9YOGZrZ0VxOFRqOXlSaWJiVFBqYWNNM2k1bGdVZw?oc=5",
+   "fecha": "2026-12-18T18:11:20+00:00",
+   "comuna": "Toltén",
+   "region": "La Araucanía",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "Pingüinos, aves, lobos marinos y tuninas aparecen muertos y varados en playas de Toltén",
+   "medio": "El Periódico",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSXdJUHpxYWwwUkltQ1JJNUNBM2ItZDNfSXJMV1pQNzZjTjNYdm5EQ2NHZXB2TDJXbDBmWEkzN3BpRWlnQXFlUVFTd3pmYzJqdUtnMk83RF9QaVhqejFmaHNRUzBfcU9ZeDFwSlJhZUs5RU5pTlBFSzVjZmxpcHVJR2hhNDlDNlQ1Y3ByRFB0VDBxVC1Kb1VpYjQ3TGRGWGdGbVZpcmhmalc3MkRNczBnU25MMXZEVzI4bGc?oc=5",
+   "fecha": "2026-12-18T18:11:20+00:00",
+   "comuna": "Toltén",
+   "region": "La Araucanía",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Seremi de Salud de La Araucanía levanta restricción de baño en las playas Moncul y Maule de Carahue y Puerto Saavedra tras ausencia de fragata portuguesa",
+   "medio": "El Periódico",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOZk5CYlJxMi1lVURhRnB2T0ZLaWRRdXE1YjJCbHpZd3F6bGdOejZoaWdTY0ZMQ3RiUmpUb1pQdFBpRGN6ampXdU5pamRqMnNueEtCbG1GdEZ0RFg0QlRlel9xNTg1TW04c3pVaUZCR1ZQXzVrRDFKZW5Ldms5ekg0ZWxMVnN4OUQ5MzNOQjVTMnlCTGRkTXVHMlJYdGhfRTFPV0RtQXhLTVN0Zk80bnpfYnlsdHBwVlNjMUhXYW5tQ242WUl3V2hHOUNwaEIxXzhzamFxUE1iRzFvNGRCV3ROeVRFM2tmN1ZaRTc3NUYwODlDSXItMnFrQklIc3d6YlVodmlGWHJYc0c?oc=5",
+   "fecha": "2026-12-18T18:11:20+00:00",
+   "comuna": null,
+   "region": "Maule",
+   "playas": [],
+   "cierre": false
+  },
+  {
    "titulo": "¡Se suman nuevas playas y salen otras! Prohíben el baño en La Herradura y levantan restricción en otros sectores de Coquimbo",
    "medio": "Mi Radio",
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNV2pVd1VnY0xqLU1vRDVJTjVObWVJLV9XRjk0REwwMHhWaUtDMnRldVBqc2RGWkxzU0JVYldPVGx2UG0yVUxUVFZMcG1SRkpSdnA0YXpBelVTNDFYc0U0S0NKb1Fvd0U4d2Zfcm14U3hGbTFZOGZKRG9HWGZ3alJfVE9ObHpYbk14MG5DLTZ2YVdabm1CYU5ENS12LTN5TUp2aUJqWjU4WW9ZRTJMVW9ib2FqUTI3YlVhMlFiekh4OWIycVNDSlZERklqdjlTaEg0dDlJSjB3Z2w2blM2Umx3ajNGZ1lYV055UjVucG45UEk?oc=5",
@@ -330,12 +1126,72 @@
    "cierre": true
   },
   {
+   "titulo": "Levantan prohibición de baño en playas de Penco, Tomé y Coronel por ausencia de fragata portuguesa",
+   "medio": "SoyChile.cl",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTnNFZlo1UXdlYkhqbVFaNU1CNms5eXhBVkNOeC1mWWtHYWdZVUpxUmhRSWgtZG10N2E3d0R2cVBjMHhiWUQ4WUcwNzFUZTQwYUZrN3ZIVktOOXNQLTNfbVdPV1llREpqUG1yZFhKZFVaSzh2TWtQeUhfcllHbGN5WXN3SDhNZEVlTVZUcXQ3am94MVV1akVZ?oc=5",
+   "fecha": "2026-12-18T12:49:00+00:00",
+   "comuna": "Coronel",
+   "region": "Biobío",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Robo a La Roja de fútbol playa en Iquique termina con cinco detenidos y especies recuperadas",
+   "medio": "RedGol",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYThyeU51cVU2eWgxT1ZXZUJtaHRUV19EVUhvS0VqNHlTSWpBcUpwNlljdHJnNHp4TWg2aU12Z0YwcDdycndINU5PNVhzbV9SVWVTYnNHaS1tVXNVYm9aQ3VkQTQzR3NCWjhHUFotc1JESTBsZkh4VnNOM2V6X1BOQ0RDREEtTUVvaWV0SzlXYnFSbVYwY2lEbEZMc1VPNzdfcXJZSGxJNk14OFhEWndDS1d0WDJYSkdqd09uVS1iSk5xakE1U3fSAcsBQVVfeXFMTnFlazM1LWREWURjUHNFaHBxemdoc3VMM2dtUk9LSXRLd29ZMFNVNGR5clpjZHRVZnRQTF9yNExYTjJMMmpQNmJNQjd6azVlVFIydWRDeFNhSllUY2I2b1k4blEzV3V4ZG8tenV4OU9KUjY0QzREbW1kQWNUMExPNDM4Y1p3QXUzMXR2aWJ2OXF3bFJVWHB3TWtUQkxlQXoxVEN3c3ozZXRuZDZITEdrc3NDNVI1RUNVZjRCSUFwYWJTeDRmUUhpekNUeTA?oc=5",
+   "fecha": "2026-12-18T12:43:20+00:00",
+   "comuna": "Iquique",
+   "region": "Tarapacá",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Detienen en Iquique a cinco sujetos que robaron vestimentas de la selección chilena de fútbol playa",
+   "medio": "SoyChile.cl",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTFYyVlBYRGVVaVRXVEphZW1NV2pLMmV3aTFkQUxQOWNEQW01NXBWem5CZnVHdUoxSlBGckRsbm56X3RRS0tGTGw3dWJrSTFkNE1lS0hVaGgwWTl0MFdYcWFmLUd0a3JrcDdxUEpDM2c0TThqVEhzMlV5RGhITjRhY1hDc1A4WG5uaGZyTDZ3VWc5SFg1cUtz?oc=5",
+   "fecha": "2026-12-18T09:25:00+00:00",
+   "comuna": "Iquique",
+   "region": "Tarapacá",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "CORE Llanquihue revisa planes de contingencia estival: solo 2 de 156 playas catastradas están habilitadas para el baño",
+   "medio": "El Heraldo Austral",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONi1vREw1T0RVdlpzMU92NWdwV044OElkVjk1RnBISk5wT1VMTndUUGJQbkZRc3dRSkFvQkhBVUU5ZUpCN20wR0JGT1I4SmlhQUc0S2N5aG1ad2k0VVREbjJFX2pPTmViN0NEMV8zT0FGMlJkYTljemI0ZXQxYWVqWDdFWjFRTjBodE5qU2hYYVdjWmFsR2d1OW1BWHdGQUxPb2VvZWJYb0gyUHM4dllrSTdHbDA0UVlKWE92Qk81RGRiWklpd0oyNWVlSlhWYWtpZU84NTV6MlMxUmxrMGtUM0dSQmnSAeoBQVVfeXFMTnhreGc1amF2MjZDUVZzalI5RWMzNmctRFZySzhSUjNvM2hkUDZhdmFQb0FNRTdaRVlfdlFuYW5ub1ZnMmRkazlYUTE4NFhKTFVMdjhHSWZ1TGdTVnJ5S203SVNILW5NZkZuaF9Ddk15RFdKZnRIWjRCQUNIb1ZldjdFcU1mNXRtVWZ0WDJzNmdNNzQ1c0RkQkFDUWR4N3pMZURaaU9rakxoTXFoTTVTX1djQmE1cmRFczdHVDZDY3EzY0Izc0w0c09SYlFOVEIwQ01KWDIxV3RWUEdFZGZNNzFNdHdac01pdy1B?oc=5",
+   "fecha": "2026-12-18T09:20:00+00:00",
+   "comuna": "Llanquihue",
+   "region": "Los Lagos",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Playa: La Selección Chilena sufre insólito robo de indumentaria en Iquique",
+   "medio": "En Cancha",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUU5PLVluM1lWLTRKMTh3dFdKQkhnSG9Jd01fM0dwaWp3ZVJTWlY5YmhZekRJNVA3dDA3b0dZajEyRUJtWi1KRmlwblRxUEhGLTNmd2Y2OHlDREZ4dTVzem9wbVkzREgyOHNQakMzRGlld2UteFVPRmJvUEtEMEdnMHlqSGhfZXIzd3RzY3U2WU1WcGFuRG51MThLdnZ4dTFXNXdCRTF4aVZkVFJBYXlvb0xaZ28yY0hyNHFHVkl5SzhGQQ?oc=5",
+   "fecha": "2026-12-17T23:51:21+00:00",
+   "comuna": "Iquique",
+   "region": "Tarapacá",
+   "playas": [],
+   "cierre": false
+  },
+  {
    "titulo": "Viña del Mar en Año Nuevo: fuegos, fiestas y playa en un solo viaje",
    "medio": "Turismocity Chile",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdnZGakt6LTZ3WXJOaVRpYTg5UlNrbmRaeEtDTnB1ejl2ejh3Y2JWSGV6ZnpsZFE3M19SYTNrQVRSQ0wwSDdtcVh1b1pVNzVmMEtmdllVMFg0N29BN1RNS0FTQjJHNjZ1UFZ4Wk53OGRDekQ1MDVOOERQUmc4cGJWaFd3R2pDV1oydURfYTFpOGJQMHRsTWhJeDdYcU52OFNfd2s5alVDZ0d5RFBZdllZemNjYTB1UQ?oc=5",
    "fecha": "2026-12-17T16:44:00+00:00",
    "comuna": "Viña del Mar",
    "region": "Valparaíso",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Pucón busca avanzar hacia una playa pública inclusiva con rampa hasta el agua",
+   "medio": "Loncoche Informado",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTHVkY3A1TzZxM3lUdEtSTlhSemI1OGNtR3BGNGxIZllFMERXMEdJMkY5Z0dlQkw3NGREcUhNWlFvMDljR0JaazQtRTNfVzludUlNNms1QVhZSnVFdGU3V0dSQWJsNzBrdnhkWjV4eUpqRVVCMDlNY0hINkluT3MwSG1GVThDeEQ50gGIAUFVX3lxTE5MdWRjcDVPNnEzeVR0S1JOWFJ6YjU4Y21HcEY0bEhmWUUwRFcwR0kyRjlnR2VCTDc0ZERxSE1aUW8wOWNHQlprNC1FM19XOW51SU02azVBWFlKdUV0ZTdXR1JBYmw3MGt2eGRaNXh5SmpFVUIwOU1jSEg2SW5PczBIbUZVOEN4RDk?oc=5",
+   "fecha": "2026-12-17T16:43:14+00:00",
+   "comuna": "Pucón",
+   "region": "La Araucanía",
    "playas": [],
    "cierre": false
   },
@@ -352,6 +1208,78 @@
    "cierre": true
   },
   {
+   "titulo": "Asesinan a hombre de 71 años en playa de Lebu y detienen a sospechoso",
+   "medio": "El Reporte Diario",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVWxnNk1jcklSQk5vNWpTN19BY1NFTE9mX2p5R29qNHEzYURyUE5BX3dXTHJ1SHVWWWhiVjRaQk9qZ0E4RGFrWm1IRWdrZjBlaV8zUVhyV3kwZW9HSzFTOHpGRmE3Szk3eXlid24xOFpOT3FiSGJNMVlwZ3JTSzRSbWNnLUplV0ZHTHNjR2t0SHhaRWxWVWVRMUtxZ3ZVWUNzeWk4NUlmdE9kaG9SdHFsc3RfZ2lmZTBtY0JIRG1aZ3N5ajQ?oc=5",
+   "fecha": "2026-12-17T15:37:03+00:00",
+   "comuna": "Lebu",
+   "region": "Biobío",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "COLLAHUASI IMPULSA LOS SUDAMERICANOS 2027 CON EL RETIRO DE MÁS DE 2 MIL TONELADAS DE RESIDUOS DE LAS PLAYAS DE IQUIQUE",
+   "medio": "Vilas Radio",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUUNyMkU4UU5jTFBqallYU1VPZ1BfUjUzdDhmNVctOGpPU3lJUUZzRGlJUEtpc0NlbU1rc182N1Nnb19XRGxqcHhXaTJXblZ6RnZnLVh1WWZ3TTNwVUZucmtjdHgxNXB5WnJKZTM2ajEzUUR3NU5MMThDUjFLZ2FPTElIRkZzelp3amlwWGp4VDI2QUtHQlVHZnJRaEJ4VF8zUklQZ0RBY1hqZGNDaGRMWHM2VkotX3Q4RWpvUExhZ0d4VHhLSk4zaWx3ajVDenFzNmlLTmUtQVU?oc=5",
+   "fecha": "2026-12-17T13:30:00+00:00",
+   "comuna": "Iquique",
+   "region": "Tarapacá",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Persona falleció tras ser arrastrada por el oleaje en playa Cardonal de Pelluhue",
+   "medio": "Cauquenesnet.cl",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSW1KLWlLMGRNeE5RNHdLTGljazZfZ3NHVFhDNVBrYzdhMnBjRzFJX205S2hiVU9ENjVLOXoyUDFHRjRKaHg5OXc1a2pEeFRrNmJnSndFSFVOOVVDZFY3QWtvZGt3blJfUkhROW1mU1BrYk9tYXRUQjJhZzUtS096ZEw1ZC1JNmZEMjY1TW5hNGg5M3B3bjZOZnNDYmNtZThwd3JheGs5TUdWX29Jcm9hYllFMlNaR28?oc=5",
+   "fecha": "2026-12-17T11:47:50+00:00",
+   "comuna": "Pelluhue",
+   "region": "Maule",
+   "playas": [
+    "pelluhue-cardonal"
+   ],
+   "cierre": false
+  },
+  {
+   "titulo": "Asesinan a hombre de 71 años en playa de Lebu: presunto autor se lanzó al mar y terminó detenido",
+   "medio": "BioBioChile",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQdUU4dHE2d3NjMHY2d19SWWJuRmYtdzdZVU5pekZrbnMtd0xvWXM2d1QxQ3VOd2FWdG9EbThuWU5Fc2ZHbEJiOWg1V3M0TXJodklPUWxDVlMxNzc4amhjQUE3VWYzbFVUaGN2NEJVb1lDdTJHVndoTGJlWHM4SzhHWExIamFZTGw3cTFNSW5GcmNwSzRFbzNUYnU5Z3RUd0o0NDFDaUpTZmlRV3dWbVZ1WVotU2FKdFRHWk5USHQzS1hXbW9YX1BxdU01MjdBZUhLdFJIbjh0RXdoWHlpXzh4NDNjQXQyalpYRXhJcmZPUlA4QVdLT0U3a09LTGlwNy04WTRyWEFiaw?oc=5",
+   "fecha": "2026-12-17T08:00:00+00:00",
+   "comuna": "Lebu",
+   "region": "Biobío",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Gobierno regional compromete solución para familias de Alto Covadonga de Tocopilla antes de fin de año y anuncia refuerzo de seguridad en playas",
+   "medio": "Madero CL",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQOWg3aXQ1ZzlyUEtQUi04WlZnd0liamhGZmk0NllndnZCdl9iVjg4V2d1blRRQjRwakdYTWJ2aTJZTXEzb3dMLXRyYVJiRjl6Z2dkTGYxWFN1VDJpR0pKWmM1ZDJZQXZlMGs5MXdZWXBkOUpOcl82bzhDS20tWERoVi1sMUh1ZkROUENSZldMaVY3aGRjbi1tMnNzcUZBcGFpS0JTckNQakw3TTF4ZVJ2ZExGczNzTjRpU2FNc1JFSXhmZmxUcGNCRmxRTE5ZdUxZankzekRoUVFyUjJfeENuMVZvUzhOT2tGU1czU1ZiVHd0TlZfQXc?oc=5",
+   "fecha": "2026-12-17T08:00:00+00:00",
+   "comuna": "Tocopilla",
+   "region": "Antofagasta",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "22 playas cerradas en 7 comunas del Biobío por fragata portuguesa: Playa Blanca se suma a la restricción",
+   "medio": "Diario Concepción",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRzhPOG1jbmZ6X25OZTVmNTJ1UzE1Y2Z1NlJXcmUxdnJ4TU9xTzZYLUdtZU9mYjEyUms5Z1lKT29zTkd4U2Vpci1RQ09sdWN0WnBaanJJNlUzY0xYc25VeXRTZXNyLThXMUUtWHJCMTFvazQxeVRRS1pyWFItV21CeV95Rm1OQ2g3VjFDWGx1YnhzdV90N2E1c3ZEb0tLVTQxcHFlUlJQRDRIWUpPbFl3Qg?oc=5",
+   "fecha": "2026-12-17T08:00:00+00:00",
+   "comuna": null,
+   "region": "Biobío",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "¿A la playa de noche? El panorama que se impone en Arica e Iquique ante temperaturas de hasta 25 °C",
+   "medio": "Diario Financiero",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYXUxSXF6MTRZSi1ZUGVXZ2FJWFZtSWVDemc5eXdzVUpfN3FxV2RNUGxMa3VJSGhiWERzbk5rME9CRElLQ2F0amVnOExsaS1yajdacDdYMF90d2kyN3NPY3FfbVo4YTZrMThNcUJiVFd6Z29kQng5Wm56SjFRelVwdTJyMTBEbXcyM0d2Zmp0ZWt5b2JZbzcyQWVycTQ?oc=5",
+   "fecha": "2026-12-16T21:00:00+00:00",
+   "comuna": "Iquique",
+   "region": "Tarapacá",
+   "playas": [],
+   "cierre": false
+  },
+  {
    "titulo": "Los salvavidas de El Tabo suman una moto acuática para rescates marítimos",
    "medio": "SoyChile.cl",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSWx5NklPZWtCVXBFN0d3dlk3TnNRd0d2WlV1Ti1Td2dzMl9pMnM1MU9FTXBBaFBON2JsWlJnTFhGUVVhTTNlQWd6ejNTVG5IcWZRMl9mU3NTODJNMU54ZlJGcmxwM292Zkl1czM3cDFzQUtNNWtWLVBwQ044Nnhla1R5RElJVk1EM1JUOFJtaW1XeWxwbW1qUDdWT1BLUVhCZlUxTnV4SWRRdw?oc=5",
@@ -362,12 +1290,74 @@
    "cierre": false
   },
   {
+   "titulo": "Fragata portuguesa en el Biobío: prohíben el baño en 22 sectores del borde costero de la región",
+   "medio": "Canal 9 Bío Bío Televisión",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNS2piR1JQUV9UX0x3RmF0eHFjY2dDWkFjVk04WUdCN0ZvdWdkODcwTC1hbU1OSGl6WmpYYmM0WUpfbHpOOWJGTFVRQW1SQTZhUFJuSkMwTFk3aGNldkY1OWlMMEd1UmE1aVItN0g5Z3ByTk9aZjFTeTBUUmlqeVNMUjI1NlBqMDc5SmszUGdmTURmR2YyQlNjZEg5aC1PdzBmR2NPWmN4anFwQWI1OHlHVlNwSzJsN25MVGlIZVBlY0loaldUVXJucUVocWppOXp2TzdR?oc=5",
+   "fecha": "2026-12-16T20:27:44+00:00",
+   "comuna": null,
+   "region": "Biobío",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "Cavancha nunca ha sido evaluada en el ranking internacional de playas donde Arica es la única de Chile en 2026",
+   "medio": "Radio Paulina",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPT0N4X1VfRUZMenRERFV2djhHS0NOWmJsSUw2ajdnbGxPc1lIWDByT1FRT2xOakVPM0NjXzlOYzFEN3RJLWlONldCUXJtZFpGcGFXdkZ5VG1rN0k0RXR2WVNBNmp5Zm1mZTdkZUZBNDNEMEdVQXhUQy1nMkE0TWJXbWZxZFVSYlRXbUtwZlZPWlNRRmFnR1dIRHRnUUlHQTk2LXdndWxWdXViN1BUUnIzcWxrc2FOWGh4aDBTWWh6WWdGcF9yVU5RMjRrVU9Yd1JWbWRMdUJfR1lnQnpjTnpB?oc=5",
+   "fecha": "2026-12-16T19:42:23+00:00",
+   "comuna": "Arica",
+   "region": "Arica y Parinacota",
+   "playas": [],
+   "cierre": false
+  },
+  {
    "titulo": "Seremi de Salud alza prohibición de baño y actividades recreativas en playa de Ritoque afectada por Fragata Portuguesa en Región de Valparaíso",
    "medio": "G5noticias",
    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOSGcyTXVIdUU0QlJWR0ZHN1JBRGtyNUVrYkpXcUNYQ0M3cmVucVpNd01PaUVncUdFSTV0OXNtVC1EN2RkQXlXdEVCTUZWTVBFUm1fWklUTEw2SGVSb1MxdHp5OWEta3dxeFdvOGhwdkEyLVdOeFJFSzBzNE5zOFFFcXgydnh3QWdsUENoY0xGSzc0b2JUNG85OF9hNndxRk1wQ0lOODhGa3lscTZaUjdtUlpGTHdMdEVOc0hrVDNXcE9SajllRW5EdkQ1NkdDVFQ2cjdNS0lPQ3JYdGg0dG4zRXBKVTBsMVZ2aUdBV0d1eG4tTlIzaFRoVndlOU40eWNHQXdQbzBncw?oc=5",
    "fecha": "2026-12-16T19:07:47+00:00",
    "comuna": null,
    "region": "Valparaíso",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Coronel: confirman cierre temporal de Playa Blanca por presencia de fragata portuguesa",
+   "medio": "Canal 9 Bío Bío Televisión",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcEkwMlJPclpVbFN2ZXBMaUx2WHh5dUxVVHZmSFROejhydXVsaEhvMlRUSkR2WG5IR2dGQ0ZXVWI4bXJSQ0s5UDN0RFlZaHZLbXhGRGZocEJtVHRGSFdsem8ybF85enU2OVA3cW9hTk1DUjZYNWlMa1ByaHpYY0x0RzRzRTkxaEltTkY3bkZSajVvaElvX3o4bXA2YkFpMnRVV0lJUWtzVTVJUUd5VTFQcXU4N29wQXRFZ3hUcFpJWURoWFFiRHhr?oc=5",
+   "fecha": "2026-12-16T14:33:55+00:00",
+   "comuna": "Coronel",
+   "region": "Biobío",
+   "playas": [
+    "coronel-playa-blanca-norte"
+   ],
+   "cierre": true
+  },
+  {
+   "titulo": "Detectan presencia de fragata portuguesa en playas de Toltén y Teodoro Schmidt",
+   "medio": "SoyChile.cl",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbFk4bkdpeU5lcm5ibGs1Vk9JbDUtWU1wZmppcXZkdXN3SF9UT3huUG1PbFhRUmtlUkN1TmpTZ0FYa3FVYlRXUjVKbFA5OUpfc1BRT2ZfOHdCQVNCZ3NDQVAzX2VqaC0yb2Y0WE9MWjhvM1NoZDRILUxXWUdmU1NMMTBCM1RwWEZhY0FtSkVrVGtGb0FG?oc=5",
+   "fecha": "2026-12-16T12:56:36+00:00",
+   "comuna": "Teodoro Schmidt",
+   "region": "La Araucanía",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "Detectan presencia de fragata portuguesa en playas de Toltén y Teodoro Schmidt",
+   "medio": "SoyChile.cl",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbFk4bkdpeU5lcm5ibGs1Vk9JbDUtWU1wZmppcXZkdXN3SF9UT3huUG1PbFhRUmtlUkN1TmpTZ0FYa3FVYlRXUjVKbFA5OUpfc1BRT2ZfOHdCQVNCZ3NDQVAzX2VqaC0yb2Y0WE9MWjhvM1NoZDRILUxXWUdmU1NMMTBCM1RwWEZhY0FtSkVrVGtGb0FG?oc=5",
+   "fecha": "2026-12-16T12:56:36+00:00",
+   "comuna": "Toltén",
+   "region": "La Araucanía",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "Ministro Francisco Riveros En Iquique: Anuncia Avances En Infraestructura Y Refuerza Preparación De Los Juegos Suramericanos De Playa 2027",
+   "medio": "El Sol de Iquique",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTlJ5MktGQmtfR1NuZEgzTkRiSFM4V252bzEzLW5sYWhBWkI4bmhtV0tYM3RYaHhVTnlMUDVhS1dISmlLYlk0VGpaMmZkQUIwZ1NTN0tuSHZTX29HV3lEWXc2V1BYWGd4SFhsZENBbmxUdy1tWFVucFd2RzJEUjJYem10NVJHaDlpX3o0NXRCajFhazJuVVFaTnVMdXNnQS1DUGo5WTVQV2FkT25YZEMzXzhnM253OGJJMkRQTnlJamk0WUcwQmxJN0puZHBEbU9FR1EtT25kczFxWm43T0o3VGtWY3BnN2M5N3kyTkxfZklGLXg5dGpF?oc=5",
+   "fecha": "2026-12-16T12:01:00+00:00",
+   "comuna": "Iquique",
+   "region": "Tarapacá",
    "playas": [],
    "cierre": false
   },
@@ -394,6 +1384,28 @@
    "cierre": true
   },
   {
+   "titulo": "Cierran Playa Blanca de Coronel por presencia de fragata portuguesa",
+   "medio": "BioBioChile",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeEVLcC1PVjR6RXNIRVBkSk1ybHRJYWlaQXZaNGFxM0ZHSE5scWpFRkFSenhLUHFTSU1kT0x0X3E1RmFfakpyZHVTdUVhc2V0NU9QVVJYdmM4VWNuN2IzcWU4SkhhQTFZQ2Fhb0pOZEt6SDlOaU82RTBrZDdmTUx1MV9pMlNhbmI5azYtSmlralpPVF82RmRvUG16cEtyemd6VVAwN2Y5QWlPTFhNcEFxWGdMaFhTWlhidWV0WHJBcTV1endfM0RSaWtGWkRIOG9tb3JlT3piMjVsZVZyT0RGNlh3?oc=5",
+   "fecha": "2026-12-16T08:00:00+00:00",
+   "comuna": "Coronel",
+   "region": "Biobío",
+   "playas": [
+    "coronel-playa-blanca-norte"
+   ],
+   "cierre": true
+  },
+  {
+   "titulo": "Cambió destino y la llevó a la playa: conductor de aplicación queda preso por abuso sexual en Iquique",
+   "medio": "BioBioChile",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNS1VJN0M1SFI1bmE4YVhIMWhqMFFwczRaZnl3aWJ3WERDb2VpRnlfLWJwa2JzOURlZVVBSEFrNnVyRW5lTjdtRWZNdWJ2YTBMNElwUFlsdno2QXpJeXhENjJuMnU4elZjaFFVYkpGbm8tN3d2RzFrTWZqZG5adUp3aERVdzBjaFlIb2JQS21NTEtQUHdVQTFhVWVjNmZGTkFGTnJjVklGSlFHRWZ0cnJOVTAzWWFEWjJBYzcwN2N1M3k0NkVjMjM1ZDAyWnV3MU9SS091V0h4SkNFTVl3VXpjOU9fTHJBMWdqdUs0a21Pa2dEOEdnMnk0WFl4d3FlSFFUOTdTM2NSMlJUN0c0Z1E?oc=5",
+   "fecha": "2026-12-16T08:00:00+00:00",
+   "comuna": "Iquique",
+   "region": "Tarapacá",
+   "playas": [],
+   "cierre": false
+  },
+  {
    "titulo": "Viña del Mar da inicio a temporada estival y de playas, con aumento en personal de seguridad y con nuevas medidas de resguardo marítimo",
    "medio": "Ilustre Municipalidad de Viña del Mar",
    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNMXpPRS1ocl92NHNoR0FCSWdsS2dFUk1pbzhLb2pZa0tMMjhHSTl3cm93U1ZfMExwZTdBeldPVUhrWDR1MFM3WUo0TmwxQkdWdllNNkVJQ2xVRlo3V2s3cUpHbTRLLUZad2N6OEczRDZCbUIybWJpQUF2eEdsbE1kVHl6MmRucTBndExkcW5SYndWXzBoVkNpWEZkT004MmxzbHFfaG96RktQVHcwYmtBZTZBSHBlQ05jTnpHSzBrcjMxWHBzMm5EbzdmelZTOHA5SDJWNDZRejFHSVpuVGQwaHFuczFLeXRSdEo4RC10eG13NHBiS3dWNjdHY3Y?oc=5",
@@ -402,6 +1414,98 @@
    "region": "Valparaíso",
    "playas": [],
    "cierre": false
+  },
+  {
+   "titulo": "Alertan por presencia de fragata portuguesa en playas de Teodoro Schmidt",
+   "medio": "Radio Universal",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOa0JSWTQ2NzBwLV9Rc2wtRVZCbGZOLVZ1RWprbWVDREpFemE1eVFfT2puTFptcnp1NjN2bTNYakFJT2NwN2NQenZ4TWU2YVdNRVIxMDlxalRaSGR6ZzJiTmE2VWZMWk5zMFJVX3NzNDg3S08tY1NRcGVFbVZQclplX2MyUjU3NDhXNlVsWm1VcmdrUHdQZm1GNTY0akE1YURra1cwRg?oc=5",
+   "fecha": "2026-12-15T13:49:09+00:00",
+   "comuna": "Teodoro Schmidt",
+   "region": "La Araucanía",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "Antofagasta inicia la temporada estival con bandera roja por marejadas anormales",
+   "medio": "24horas",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZmtRdnhBMlRId1VyRVJRazBaa09Bem5HaFVDcTVzZkJlQUVqbmlaems0UGlXLVlxWEVXd2N6dUNxTFRZRDhZUktDVW9XeWI5MWNGT0F0MjhZZVZRUXlVYlRBZzg5UWo1bmRhWUQyRktuMjkyMVY3ZXFlZTZpd01lYXQ4aExadWloaFFka1VLRVdnVmtrYVlLdnhUTHBfTmxtTGZCTGlIYnVXSHRQQXlaSGRGZHFWV0dLbDZHclBNZlV4VXc?oc=5",
+   "fecha": "2026-12-15T08:00:00+00:00",
+   "comuna": "Antofagasta",
+   "region": "Antofagasta",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Aumentan a 16 las playas con restricciones por presencia de fragata portuguesa en la Región del Biobío",
+   "medio": "Meganoticias",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOejBzcmZocjJQVThDUEhPWXh1LW9abmFTOGFZX0VyTGNyZU1DYzdTRU9ETmxyNlBwb0s0Zmw2ZW9QMzlmOUFTVnVTUlRWVzN4SVVzS3pIZWdjM3RNS1lJN2U4TDBjY2dYQS1lbms3dkxEMy04aTFid1hhVFZEQ25qN0pnRFpkdGtQSGhjdVdXQzItTEMwOXZESExDbFlyYmVmblNIdXQxekRCWGRHVVluUFZnNWZvVS1MU3Z4ZUJB0gHDAUFVX3lxTE1KN2JIOXNGcDd2RTlidlFtcmlxc1lPSFBGa29fSlNIa0xSRUhXMno3ZG1obGpJWElCTmtOVU1DUURwVFUxS1pSVDhzX0cxbFBKd3pMTThTbUh6Ui1VSWx2ektKTmdqTVNodk5uaXlRTkpRWHE2RlllTlRNajlCalV0eTZhbkJENDhYVVFzV1lNazFLWE03dWEzSEhLc09GQXBqdEYwQzNCTTF4SC1uWnhpZ0V6WXVZc0hLX1BrNFlmX1lGZw?oc=5",
+   "fecha": "2026-12-15T08:00:00+00:00",
+   "comuna": null,
+   "region": "Biobío",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "Hallan muerto a hombre de 31 años en carpa en playa Rosada de Valdivia",
+   "medio": "24horas",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMmlyalMyUmdBWVpMbXlKSmZsZTBDWlBmeHVmeWR3bml5ODdPMnpEcGQyN3VLekxrWkZPZWJ1TWFMZ1ZDMEVRQUthY2VMZVQ1RmhLa05ldlNVaE44R1F5RzBJU3VEWEZRNjVpV3JvUWVwWDJVazBFQkJsb1ZNRG9UbzJXcEpQQ0xtZ0J0TXBmMURiLWwwdm4zdzVGbWMzQU91ZWZKZEFWSmZoMTRFckgyN01LNWpuc1pOVzZIUtIBwgFBVV95cUxOSnktNUFkZWZNRFotbkJmYmdkNXdpd19CeWhrNzRRU0t6Y3YyRWE1eWtJRG5lWHZqS3JYYVJXZUVSSW4tUkQtM0VFQ3ZqWld6WU4xem9fcUM1VkoxODdxcWFyaXVaZzBVcFBqb25uMWkzVUpNLW9pS0lEYnA4Sy1TX2tvbnZpN0w5XzlKN202ZGc5d1I3UllnTlhzZFBpWnZCTkcyenIzWGVwWm04WWdEM0dFX0VhX05MQy1BWTJCUmt0dw?oc=5",
+   "fecha": "2026-12-14T08:00:00+00:00",
+   "comuna": "Valdivia",
+   "region": "Los Ríos",
+   "playas": [
+    "valdivia-rosada"
+   ],
+   "cierre": false
+  },
+  {
+   "titulo": "Presencia de fragata portuguesa obliga a prohibir el baño en 11 playas del Biobío: revisa los sectores afectados",
+   "medio": "ADN Radio",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUkNHUWFMemp6R283a1B5QmVBTU9RS3BLM2daVEVDbnh5VXF2UmZyTWs1eEYwb0tQRFRrVloybXRTQnl4eHVkSGpjeERWNEhOZzJFdDY3Yzh1bm1WTldrX0htMS05QWRIakhjMUJUcnJRcWFZODhPS3ZxMXNLV2FISzRrVkxHenk2MUd0TVFrRDR1dlprbk9tb3k2d3dwUWR3UkZhb2pJZWZEdjUtY0RfVm02UGh0eUhKNjJibVV6Y0VGQjc2LTFlX0FWMGNBY29rclFEWTFiWk5RT1dYVjhiSdIB9AFBVV95cUxNQURadlVBR0ZQTlo0TTVhdlE0Y21WWldEYXFXd0E4UlptaDlEQWI0VzZJZ3Z5RlVEeW1CbVZVRFozZGlmX1ROc0pDMEIwOVRydDJFZlU4UUFhRl9YMlNrUkJ6cTZGcUlMc0JSTEM0TTNjS3hnR2Jwb2xpVzVZWnNsNU1iUGNoTGlsM05NZGZCc1VyRHRKWnpvdG9Dc0JkeHR4U1BzS19GcUJfQTJRQ1F1MGhwWHBTdFJyYlJPbG1zY0U4YUlQU21rQWwzOWU0ajJPREpudHYxb2RqSG9sNVo2SnJ5RDVaemZid0NzOGtyZUJpSUc2?oc=5",
+   "fecha": "2026-12-14T08:00:00+00:00",
+   "comuna": null,
+   "region": "Biobío",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "Anuncian inversión de más de $1.600 millones en obras de borde costero, playas y agua potable en Chanco",
+   "medio": "Diario Talca",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVE9rNjBNcXRDN3FuV3RHU2NCaVNmUi1vMUtwd0V5Y3B2bGQtS1VkV1ZqbjJ4U1dCWkNRZktsRTQ3aXRoYmVxSFRVYm1JOUlvMkdtRUhZQjlRRkRZWmFuWnFNZlRFTVNzbkVGb2s3M2ZuOGhSdEJfMlc1NTRjcXNQOHdlT1N1NDlWN3VraEFwYkFBQ3lOTXNMdlhMcng0dVZ6TE9PRDB6QjJqNGxWUlhBR0xxeF81cTJmamVaSjdkQVlFX1U?oc=5",
+   "fecha": "2026-12-13T08:00:00+00:00",
+   "comuna": "Chanco",
+   "region": "Maule",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "De Dichato a Lebu: revisa las playas del Biobío cerradas por fragata portuguesa",
+   "medio": "Diario Concepción",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY3F3eTQ2MjVCRDFTcVpNZzF5NThhYVVFQTYyeFBWT2YwbkdfdXgzbnFTd2dSdDJqc09CbEhTUmdmSW1SY1hORl9zbGZsWDJMX0g0UmdPVmRlTkZ6bVhDcEJ4V0t5UllDTUNHS3VsSUUzRGs1NVNLVXpCZTJPdVNKMjlkZWQzY0ItSjRWWEVVRXU5WGl0SXJsTXMzT1NvbG1IdTZQS0NsZzY?oc=5",
+   "fecha": "2026-12-13T08:00:00+00:00",
+   "comuna": "Lebu",
+   "region": "Biobío",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "De Dichato a Lebu: revisa las playas del Biobío cerradas por fragata portuguesa",
+   "medio": "Diario Concepción",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY3F3eTQ2MjVCRDFTcVpNZzF5NThhYVVFQTYyeFBWT2YwbkdfdXgzbnFTd2dSdDJqc09CbEhTUmdmSW1SY1hORl9zbGZsWDJMX0g0UmdPVmRlTkZ6bVhDcEJ4V0t5UllDTUNHS3VsSUUzRGs1NVNLVXpCZTJPdVNKMjlkZWQzY0ItSjRWWEVVRXU5WGl0SXJsTXMzT1NvbG1IdTZQS0NsZzY?oc=5",
+   "fecha": "2026-12-13T08:00:00+00:00",
+   "comuna": null,
+   "region": "Biobío",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "Fragata Portuguesa en Biobío: cierran playas de cinco comunas y prohíben el baño por riesgo sanitario",
+   "medio": "Sabes.cl",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc01uQlp3VlJPQkdCdG9WeVY0Z25nb2xSUXA3eEx6OGVqeWdiekpHZHZMbzBTZnJ1SmZRelZiUTl3ZmZWQVV0SEMzWmEwRlpnLVZ1VUY3Uzdza0VZaFFVUHNWTlFoRDVRWm9MMVpCZl9KYzBDbzRvT2ZVdHZ0MHlmczNEcllXUVhmODZONHh3REhLc3lsbDZwa1J1NWVzdmliTFkwb01paElXdHZNNWxCV0YweE52SW9NT1ZmbjVqVnBDR09FbGJyWg?oc=5",
+   "fecha": "2026-12-13T08:00:00+00:00",
+   "comuna": null,
+   "region": "Biobío",
+   "playas": [],
+   "cierre": true
   },
   {
    "titulo": "¿Prohibirán el baño? Bañistas reportan al menos 20 avistamientos de fragata portuguesa en playa Totoralillo",
@@ -424,6 +1528,49 @@
    "cierre": true
   },
   {
+   "titulo": "Habilitan playas Boca Lebu y Playa Larga tras descartar presencia de Fragata Portuguesa",
+   "medio": "La Tribuna",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOU0pBX3pkaFhPVlFCVVJFRXdsSVVSckJINTRRdGEwOENXeEcyVkNCODBzdUZxeDZ1LWhoN1E2UmNLRHhNVy02OEMtYUdBU0JwNWYzVHZEVmljRjhueXZKMkQ1QzV2ZGpaQlJOZEk3V01IdGRxMVpiRGNLT0l3ZjFYZkp4dWlrZjhkdjVfTTQxUWx4UzJhSW1GdV9XbVl1SE5VMXVyeEZTRkdhTnlvYU9tY0xONjhBdmQ5em1zQjhPLXZWNlJScDBmaGVoSDFrbGdvX1F5WWlnVC1zc2vSAeMBQVVfeXFMTlNTZElCNGlRSFBRaDRWT0o0MXplY2FicldlUnRhTU5CWnZycGFxTjRKRzhjYUY2SDNhQnBlZTNpYWt1V1hXM0ZyN2tEMFptU0R4M1NJN243WW1TV1JiN0pHV0FwYkc0RUlfVWloNUpKQ3BHZTFVc3RuMDlNNW84bUFuNUNWZV9kX0t2MUtFdzFSQVlCRGQ5anFTTTlEUXRwanZrZDZyeWQ4elZOVER6Z2Y3R2JjR253dC03RUVZMjBnR3gtZG55QlRXbFdNU2pFZVBURVZxLWVlR2ozMVdNOTVoYUU?oc=5",
+   "fecha": "2026-12-12T08:00:00+00:00",
+   "comuna": "Lebu",
+   "region": "Biobío",
+   "playas": [
+    "lebu-boca-lebu",
+    "lebu-larga"
+   ],
+   "cierre": false
+  },
+  {
+   "titulo": "Fragata portuguesa: levantan prohibición de baño en dos playas de Lebu, pero alertan por nuevos avistamientos en Biobío",
+   "medio": "24horas",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOU5ueUU0cFdsN2J2UHhPcWxoa0RObTNxZWdDTE5ZMDZzZHBVOERBbFFoSlFFUXlBZkVFSnl2LURQS21LN1U5UkpXSWdsa3ZHaTZzUzRmbGE0eVVVeWd5MGRYOFktanQyVmJIOG4xZlU3VkdQSkM4TmhtOVpMS29IaUdoWXFWWDF0UHVLc2FRRWZBSmZJWG9SQ3I0Rmx3SGc0QnJncjJXN2dlckt3ZHNMUW1vd1pud9IBuwFBVV95cUxOd2xacUNJZU42QmxZdWpZNkJWTlNGdllYeTFYYldnLXU5Rl9FQk1IOG1iUk9WMnRSNU55ZkFJTG5URXI5c3ktVVN1bnZJUVBYSGR3Y3FXV3FIeGc3SHpfMmRYTzhvQmJfSHVoTjFiVFoyMnZJT0hVSlNFdWhZSjl0X3BzVUhTWjlqNnVjNW51SFd0S0lGUU5sbjQ2RGQ5Q3RqNlhSLW1hdzJBT090YWFuSFgwTEUtaTBDR2cw?oc=5",
+   "fecha": "2026-12-12T08:00:00+00:00",
+   "comuna": "Lebu",
+   "region": "Biobío",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Levantan prohibición de baño en dos playas de Lebu tras descartarse la presencia de fragata portuguesa",
+   "medio": "SoyChile.cl",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbGhDdUs3NERLQTFhcDZWYk9EZjllSnVzYTBvV3lrR21DUnVIemZ3ZEVuTHBuTU1pbzdoMU5Fbk1ZV2MxU1dwNGVhOHkyYU9jWEprNEtrOVc2eVdGLW5XRUE1MFZFVW1Pcng4YnFRUkQ4YndQektIdW1STGFfSzhTRDVXbjc1djVHOU5qVHZkWGlhVXRf?oc=5",
+   "fecha": "2026-12-12T08:00:00+00:00",
+   "comuna": "Lebu",
+   "region": "Biobío",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Gobierno impulsa inversión de más de $1.600 millones en obras de borde costero, playas y agua potable en Chanco",
+   "medio": "El Maule Informa",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVlRrRFFxNmg5TjMtQzJXYVN6WERqOFdiSnJtZ24xa2tUNnRFVmJ0Q1lQbnRyX3pWY05kclVnZm13YndqTHNZTnlXcWdyMHpfcTg3SlJDNU92T0l6TUxYVTFlbXIzWjRXZHFoazFoVE1CM2dqZ2JVYjBRaEZhd3FKMFBRTFdiSnhvM09GOFVsN01tUm1INW5nTTllY19IVVBmQlZKcHA5UzBDcTRCT0w3c3BRRGtFa1VIVTF5OW9LRlBta0d0LWthcnd4bHk4VmVpNlE?oc=5",
+   "fecha": "2026-12-11T23:02:28+00:00",
+   "comuna": "Chanco",
+   "region": "Maule",
+   "playas": [],
+   "cierre": false
+  },
+  {
    "titulo": "Playa Socos de Tongoy tendrá nuevo modelo de gestión con foco en seguridad y protección ambiental",
    "medio": "El Observatodo",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSkNrRG5kY1Q5ZTg5UVdJQmVnN3dEcFh1Vld2Z2gzWlJ2eDdZQjNwUklNbFhIcFJiSTA4c1NIdGRfV053UWpEY1FCN1B6SklBbWJDWHdTY2NYZVFUSlZVekVTN3p4RTN6M2pNQzZuOUlndGIyR2lwSmtFQ0s2dUdqbUx0NjR6LVlrblU2U2NXODlWZUo0NWExTjlKT1ZJYkJSOGV5ZlRLMXQ0cG14RElWOTZkQzNuNVQ2Q2lFaHdDZ194dDFOWjRUeQ?oc=5",
@@ -442,6 +1589,104 @@
    "region": "Valparaíso",
    "playas": [
     "valparaiso-torpederas"
+   ],
+   "cierre": false
+  },
+  {
+   "titulo": "Fotos | Hotel chatarra en la playa: Retiran auto abandonado en Antofagasta tras denuncias, ¿cuántos hay?",
+   "medio": "El Nortero",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc0JZcnp2bHM5Mk5waUNQN3RUNUppeW82eDJGZ2ZmTUVjalFESlE3bGxuaDAyVDNQOVNrZTdZZzRCdkhGYjh1QS16Uko3UXZYSlR1THN2djl5RGZfYnYzM1hCOXZfbXRxSVFLSnFtdmtmc3A5bkJvM2NpMExkWXFuSnRXWG12VkRfRG9kR09kcHZ1Ykhxd08xVno3Mkl6bTY4U2RkVjR0bEw5MkdIWWRfdGtlOHU5akxpQmlDV1Jwd2QxRTA?oc=5",
+   "fecha": "2026-12-11T08:00:00+00:00",
+   "comuna": "Antofagasta",
+   "region": "Antofagasta",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Levantan restricciones en playas de Carahue y Saavedra tras presencia de fragata portuguesa",
+   "medio": "SoyChile.cl",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQamJaSlczaGRhdFp0RXdrYXI0R19SQTFPazJkNWlNUlVBa19ZQ01hQnh4dTVPQU9ZblBYMEdZUUgwZGlCdTJreWcyemM2UzVLWW0yc1RVQjN0aWxHZU5sVldreXo1VlUzOXZJX1JOY2ZZQVZjd1NWWVQyVHMwckY5Q1ZBUDFhNWQ1cy1saWctdUN1YlFkMUxwNUdn?oc=5",
+   "fecha": "2026-12-11T08:00:00+00:00",
+   "comuna": "Carahue",
+   "region": "La Araucanía",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Dos ministros en Iquique: Mas instala la Mesa Regional de Inversión y Riveros revisa sedes de los Juegos de Playa",
+   "medio": "Radio Paulina",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNclZoNVRDNlhfSVhpU0RrMG1HdWZWNzJXTVUyMkVGS0NVSHd6ay1zMEg1MXk0TC1mS2JGY1c0V2t6a2c0SjM4ejhmZ3d4MENmUWwzdl8zOEdMQ3hqeDRHeXYtOU5jTy1QVTFKdjczQUVremdfY1hlQ1g5LVNGR0pXUWRIYU9nQldBc1pnWjhEblI5NjA?oc=5",
+   "fecha": "2026-12-11T08:00:00+00:00",
+   "comuna": "Iquique",
+   "region": "Tarapacá",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Autoridad sanitaria reabre playa La Pesca en Licantén tras descartar fragata portuguesa",
+   "medio": "VLN Radio",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOMmVZY25QWU9JMnFPZ3doREQyMmk3MzRGTll4aHZJaWItX2twNUFTSU1NUFJ3dXdTWHl4VG9TVUJwSzFNSTR2dV94bkpNZzZOLXBPRlZZYm1BbFB5clhMQl9MaHBQZlcwVVV5WkVyREY5ZTJyOXBVNHRBMmJXZGpZNHhuMlFuam9XejV4VWRrTU42blMzbmpPT2IySGVSa210bmJybDhmN2FHR0NLb3h1LTBLRlpvZnZXdWdOZmhvTURZQm5lT2h1dDY5ODI4RWJOR3J3ZmFjd0stTXhBWkhkbGhDaW5yZHVWS3A4VUJ4MVVKc0MzNmJN?oc=5",
+   "fecha": "2026-12-11T08:00:00+00:00",
+   "comuna": "Licantén",
+   "region": "Maule",
+   "playas": [
+    "licanten-la-pesca"
+   ],
+   "cierre": false
+  },
+  {
+   "titulo": "Levantan restricciones en playas de Carahue y Saavedra tras presencia de fragata portuguesa",
+   "medio": "SoyChile.cl",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQamJaSlczaGRhdFp0RXdrYXI0R19SQTFPazJkNWlNUlVBa19ZQ01hQnh4dTVPQU9ZblBYMEdZUUgwZGlCdTJreWcyemM2UzVLWW0yc1RVQjN0aWxHZU5sVldreXo1VlUzOXZJX1JOY2ZZQVZjd1NWWVQyVHMwckY5Q1ZBUDFhNWQ1cy1saWctdUN1YlFkMUxwNUdn?oc=5",
+   "fecha": "2026-12-11T08:00:00+00:00",
+   "comuna": "Saavedra",
+   "region": "La Araucanía",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Delegación Presidencial llama a respetar medidas preventivas por presencia de fragata portuguesa en Licantén",
+   "medio": "MauleHoy",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOemFBWHZhRUlMMHUySExvT1djVi1XWWQ2dG5ueU1YYklma1RVSzhnVFlEckdXSl9nSVFLUWx0NW1PekVReXpJaElIQU96enhhUmlSandfRVZwVmE3eTdwUFFSYXBpU3pXbmJYcUpnQXBDSlA0dmVNLUJWTXZIaHRWY1Jxc0dKVWpXZ0RHSDBjXzFXM2laaF9hcHNiRVAzSDNNSlFiakE0VkgwREloVTNGVWZBeFc0WmJNbFdhOXNyVDY5S2pWNWlYN19xbkFxd2FJSXhNMndNUQ?oc=5",
+   "fecha": "2026-12-10T23:28:13+00:00",
+   "comuna": "Licantén",
+   "region": "Maule",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "Aluden a décadas de tradición familiar: desalojan camping irregular en playa Los Metales de Antofagasta",
+   "medio": "Madero CL",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeUN1Njkzdnl6X1g3MjdpRmZ2djFYRGlVdkF6QWpSZ29XMTQwdk5MemQ4a1g1NWNQSWpTMkdaWDQwZEFYUmhpLXFuU1RDeTAzdFZRakJhcmRrd3oxOWplMnY3aWdaV1MtNVFEQjVwN2VKYjZiTEtTZUZnelZZZ19tU3VvSkliTkZtNktRc1p2WmZWLTVQQlR6MGNqQnZnLUtuUVVwdlhHOFZ5RWczbmZkaVFyTjNIcEpNbERNT1pB?oc=5",
+   "fecha": "2026-12-10T20:00:18+00:00",
+   "comuna": "Antofagasta",
+   "region": "Antofagasta",
+   "playas": [
+    "antofagasta-los-metales"
+   ],
+   "cierre": false
+  },
+  {
+   "titulo": "Concretan desalojo en toma de playa Los Metales de Antofagasta: Cerca de 15 familias se habían instalado para pasar sus vacaciones",
+   "medio": "Meganoticias",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQmh0VXM2RUdncEpCekE2cmFoWVBRN2FQZXI1cmt1emFfYVctMzZNU2laYy1wT215Q0t6cWp5WHUxVHFmXzBaSVRISzVuMG1KdG5qN292LU1HM3dHeHg0cTZVYXFrRkcxV214Z1owbV9hY3VrV3YwT1ktVVVyODFUbTM5VzBmbXF0S2ItRmxiSk1odVQyU1dJUnNuQzFQbXN6X0FQR0hxSXZfUU1QWEtNWlMzMNIBuAFBVV95cUxPLXBETEIwQ3B3aUlPcWczX2RoNVpzQjJhck1yay1qMlJBVmNqMWxXZEcwbnZLN0swVF9XRUQwNkl0Z25HcUQxVkVyREFxWVVrY0d3T2NBLUlHTmpEX21BQkQ4YVhmUm1iSXZEMXotUHVGb0NzMjVvLW12MEpSRkZMMDZMbzY3Z0ZRX19HSWk1czN2LXdYS3VLc0NWcEVaRWtCT3JCRnlPV1FTS3dUdW9VWTNwdGxKaVZU?oc=5",
+   "fecha": "2026-12-10T08:00:00+00:00",
+   "comuna": "Antofagasta",
+   "region": "Antofagasta",
+   "playas": [
+    "antofagasta-los-metales"
+   ],
+   "cierre": false
+  },
+  {
+   "titulo": "Polémica por ocupaciones en el borde costero: concretan desalojo en Playa Los Metales de Antofagasta",
+   "medio": "SoyChile.cl",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeHViTXJxeThrSE9MdERtTldwUGpPelRMaU9QbGJEc1U2Q3NWUHU4dk5neVJXVk9xOUY0YVZ5WVAwZ1RadmVOUWlVRnNLcWNmcFF1aEMzbkdNTm9Pd1YxcnhYM0U3MDZnb0Vxa05ObVNSX2RDbktEcnpCMkl3RlBIbG0zTDUzcGVISWN0ek8tU3BTZmxyZGJEZzFB?oc=5",
+   "fecha": "2026-12-10T08:00:00+00:00",
+   "comuna": "Antofagasta",
+   "region": "Antofagasta",
+   "playas": [
+    "antofagasta-los-metales"
    ],
    "cierre": false
   },
@@ -476,6 +1721,138 @@
    "cierre": false
   },
   {
+   "titulo": "Cabo de la Armada de Chile rescató a dos mujeres en playa no habilitada para el baño en Iquique",
+   "medio": "| Armada de Chile",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeWxCWGIxLXBJRUpWSlNFUGdldllwSjlXOEV2S0tlWFViQmtDeG9POUNIbW5QYTN2eUhRRllFVmZxdkFzbzJmb3pYUXE0enY1dEdxeXRfZVIwa01TMlVkV0FSa2tsTDN4ZWZPQk02ci14MFpRcW9tQzBDU0c1ZnhRTkFwbFJNOW1rM3JFZXZYMVRXWUhYYVRrMA?oc=5",
+   "fecha": "2026-12-10T08:00:00+00:00",
+   "comuna": "Iquique",
+   "region": "Tarapacá",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Bañistas rescataron a pingüino en playa Cavancha en Iquique",
+   "medio": "SoyChile.cl",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZW1IV1NXV05DWjVZYTNOTU9neGh5R1VmNnA0Y09WU0RncXhobWVCYTV4b0M5cWFXOE1lNVZUaEVob25YQ2VKemV5UTVnQmJyZHNqUXB5Nzl3ajZhdGhfMFBlTGI1RDJQSEdKOGFra3Vja3VtVzF6Y05kcFQyMlBrM0lIVmhra1BHNFlULUZydDlyWHc3dFpjTg?oc=5",
+   "fecha": "2026-12-10T08:00:00+00:00",
+   "comuna": "Iquique",
+   "region": "Tarapacá",
+   "playas": [
+    "iquique-cavancha"
+   ],
+   "cierre": false
+  },
+  {
+   "titulo": "Rescatan pingüino herido en Iquique tras video viral: bañista asegura que lo retuvo por órdenes de Sernapesca",
+   "medio": "El Desconcierto",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObUwtajluMEJJdWU1SGdzV2pEYkY5eThjU0V1MFFhX2g2b0RmSnhseW9YRFBCZHdqa0hZQmJZZGpGcFJ5dUNITHdUNjVuLUJ0ZWFKczk1RV8zVXp1UFZVNEdYZ2xTeHZvQWFLTnd6Wmh0eWdzdEhVa0g5bldwRDhNd0J3Z2pzQ1lBNzU2elN2ZXJxakl0ODhTc1dpZGRrM25kQkVnY3lPMkRQRFVBTjRnUzluR2kwYkl6U0t4Qzhqc1ZONDR0WnpCbGRqS3M3eUdSSmxtTFNLSFNaR0E?oc=5",
+   "fecha": "2026-12-10T08:00:00+00:00",
+   "comuna": "Iquique",
+   "region": "Tarapacá",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Juegos Suramericanos de Playa Iquique 2027: Así puedes postular a los 450 cupos de voluntariado",
+   "medio": "El Boyaldía",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWC1OQzdaQjJBcllOWUJQSjM1UFJqelc5SHQ0aXJ5Y3ZTZ01UMUFnQnhtRThtTU1OaEtyYmhsbkdWdUxFV2NEVXJtVTRXSXUydHQyQjRjR1hQTGRxU3p5dW5haXB0a2sxanota2h2bUhsYWlTLUpzVmw5dGNFUEdZSktMR3V3LVkwMGpGNTR2NmJzT1hNekJKdTNrMndkV0RMc2xNb0pEbDNwN0FZaU56cXRTNXlpd0h5TDdiMnVHUFJoN0U0?oc=5",
+   "fecha": "2026-12-10T08:00:00+00:00",
+   "comuna": "Iquique",
+   "region": "Tarapacá",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "En comuna de Licantén Seremi de Salud confirma primer hallazgo de una fragata portuguesa en sector La Pesca",
+   "medio": "MauleHoy",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNR0tNd04wNGhKc0FDSEFWU2VVZWdFSzdTTUpBSUg2Vk9LbXdfX3dEdDVHS19yaUk2NFlaZHpWRmxRc1ZVSm1ONG5zNnphWjVUTFpDaXplUWJRS0ZoaTh4dllONFJod3lJNmxzNVFvcjJ4WEltRmdraV9ick5TNDNZUk5NOWdqbHk4YnFXX0dtLXdYYkFURDZhcG8xRHNDWVhBa1FmNDJUVDFRckNUcElnYWpmYXAzSVZKY1A0ZHhhQkRmcmRxb2cwRmJmb3ZSQXYxT2w5eXhR?oc=5",
+   "fecha": "2026-12-10T02:17:55+00:00",
+   "comuna": "Licantén",
+   "region": "Maule",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "Municipio de Ancud aclara error en orden de compra por estudio para playa Lechagua",
+   "medio": "Periódico El Insular",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQX0E2OXdPS0J2Z3dsRXRwblZiWjIzVjdsTERkY21CRE9qcHB3aFdGbHNycFpEQmpxZ0JGZENDNFBubmRsbjc2aEoxRW1FcUpITnJJd2dLTWNKRXhVTnpLVlYwT0tGYWg1bk5WRWF4Y3owOEdRYk5GakFjaHM4U1VXdVlWQmZkVlk5Y2FrREF3aUJMeFNEUHNsU0xSdGY1MXZud1lXNlFUSWd6SXI5NVZlbTktOVI0QQ?oc=5",
+   "fecha": "2026-12-09T22:01:10+00:00",
+   "comuna": "Ancud",
+   "region": "Los Lagos",
+   "playas": [
+    "ancud-lechagua"
+   ],
+   "cierre": false
+  },
+  {
+   "titulo": "Sernapesca rescata a pingüino varado en playa Cavancha de Iquique y llama a no manipular especies protegidas",
+   "medio": "Radio Paulina",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVUd5dnNLMEozeFo5RHZwa0lXTVpmVE45T2xOOG5NWmpoYkczZ1lxenhDYWdVNDdZQW1GZS1qTDdWS2d0LWRjcEVpV2dmMy1OMnBUbWQybm11NklLckhxbkYzaGFsdnplTDZza3BUMTl5MDkwYUo1WmR0S2tITVBwOUt2NjdrX2JsOFR1b0xVc3huMVg2MzhCVQ?oc=5",
+   "fecha": "2026-12-09T21:28:56+00:00",
+   "comuna": "Iquique",
+   "region": "Tarapacá",
+   "playas": [
+    "iquique-cavancha"
+   ],
+   "cierre": false
+  },
+  {
+   "titulo": "Pichilemu busca regularizar kioscos y pescadores en Playa Principal",
+   "medio": "El Tipógrafo",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaWdUcXlUQW1SX1NhT0t1RG9tcVpKUUdleXZobTNJWWFPMjVPSG1qOXZKb1RteFFwOG5KcEdQd3dURHdpTk1LQ1BhT1ZyVl9DY2pwVF9UN3hVX2V1RjlrSkRMXzBBQ3RsTDgyYU9TdWh2Y3RfUUdDYjZNLUM3NE55clVUelJhc3Zqd0ZhX25TVXVrQjVJM25BZlZjWFJPQkU?oc=5",
+   "fecha": "2026-12-09T20:00:42+00:00",
+   "comuna": "Pichilemu",
+   "region": "O'Higgins",
+   "playas": [
+    "pichilemu-playa-principal"
+   ],
+   "cierre": false
+  },
+  {
+   "titulo": "\"Guarda una belleza absoluta\": Disfruta de refrescantes aguas cristalinas en esta playa poco conocida de Pucón",
+   "medio": "Megatiempo",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeTFPVHBSUFIzUTFhUkRweVU1VkZBWG1MSFVZakd4RHV4c3JGWWVBd1pWYVFsOWhBZk8xS0RXZlFZelRENjc3Slp3dWZpcUNZSl9NMlFOY2owTUpXN1ViUzZudVpkenM3OFpGdXpjMGFfeTdYN0tDVlAtMDRic2JEZDNkaHJIdVdneWVXV3lKRQ?oc=5",
+   "fecha": "2026-12-09T18:05:00+00:00",
+   "comuna": "Pucón",
+   "region": "La Araucanía",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Hualpén pedirá orden de demolición de estructuras irregulares en la playa de Ramuntcho",
+   "medio": "Canal 9 Bío Bío Televisión",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdFNBVW45WDBzVGdpSkYwYXZuZi1pTmE4NDd3TXo5Q0xsNnVrek5vY1JtVEprVndOTjdnaGRCbjNWbXFDcEY0eWRfSEFhZlhtWWk0cUhuMnVJUFF0eDJxRVBNOVk1WXlHa3dUUVJLWURlZ2U1V2Noa093d0d1bmZkSFlSeVhQWnJzWVA4V2x3cEJkNnZMbFVpalk2RzRFV2VGeGl2alNNMzZvRnpZWGJBdXpkY0xMQ0pUYVUyUFBpV05LUG43bE5aNw?oc=5",
+   "fecha": "2026-12-09T10:22:26+00:00",
+   "comuna": "Hualpén",
+   "region": "Biobío",
+   "playas": [
+    "hualpen-ramuntcho"
+   ],
+   "cierre": false
+  },
+  {
+   "titulo": "Confirman desalojo de playa Los Metales de Antofagasta: cerca de 15 familias deberán abandonar el sector esta semana",
+   "medio": "SoyChile.cl",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVEd6ckpuVXhaWXRwQVpaYVRSMUJtb3o5aDIwWWlvSm1OeHZXWDN0dDlaaG9xLUpOSndTRTI2YllKQ2hucFlNZmVTR19OdGRHQ0pBTkRrTUhjWUswRjZ3aFF2U1M4VFd0T3hvU0tieV9YYVRiSDdGcVpXTjZrbWJUWHpFa2kyNzUzWDhQVDJ4aVl6MHFJd1JDNmlB?oc=5",
+   "fecha": "2026-12-09T08:00:00+00:00",
+   "comuna": "Antofagasta",
+   "region": "Antofagasta",
+   "playas": [
+    "antofagasta-los-metales"
+   ],
+   "cierre": false
+  },
+  {
+   "titulo": "Un pequeño vecino del mar: captan a chungungo disfrutando de su alimento en playa de Antofagasta",
+   "medio": "El Diario de Antofagasta",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdDBKTjNkY0V5VldzUFowX0ZVcll0Ym05MmFqS1hTTUJGdWlyRV9IVmNYejBhcU5Wa3diNzVPRl9HbmkzaVgzTXpjQlNRZFl3REN2THlGUFdENFU4WlFHc214OUtpVjJqX2x5V0JUSjdEQUxuWFU4dXdHX2dJNDRxWXFzeXI1OUZQbHV0WWRuWlBMY3NGVkZOVmI5NlJMU1VuejRrcThPbXJIcW0zc2RHamxSSVo5bExhUzY3SU82bWYwcl9COHB6aUxjN0lGbnZRcXViZ1RJUlR0OHFIZWEwWVlnbw?oc=5",
+   "fecha": "2026-12-09T08:00:00+00:00",
+   "comuna": "Antofagasta",
+   "region": "Antofagasta",
+   "playas": [],
+   "cierre": false
+  },
+  {
    "titulo": "«La inclusión debe demostrarse con acciones»: denuncian falta de accesibilidad en playa de Totoralillo tras dificultades que enfrentó visitante con discapacidad visual",
    "medio": "Mi Radio",
    "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOdENhZXNOUlN0Tml2WFUya3FkSU55ZmZWQmIwWVlpekhESkE3b1hvYzhfTTZSeVVRRFhnY3dLTGI2RnVYV1BpeE1VV3MwZU1hTUdqWkhFVkJVc1JEZjZTZzNzWVlJQ1dyR0xBdmNTSFF3d1lSQmNzczYzT2hrQm5USzUwSEFjQXU0YjlNU3dlMkJFRmFROWJhRVpyRHR6RTdVZ19JUng0VG9EOWlDOTNLYk1XYjg2NGR2OGZXLWUyMHg3TlFtRjBzZmlDRngtcHg3NjlnaWpzSFBQcnB3alBYMDRaQmk1eFF5UHRFTkFrMDdaQ2tWT3I5Zlp0c2RGTGM5dVduWlotN09HdjA0dFFBVS0zMHhlZ3pXMVhUZlRLZ2xQeVZ1SlE2cg?oc=5",
@@ -484,6 +1861,28 @@
    "region": "Coquimbo",
    "playas": [],
    "cierre": false
+  },
+  {
+   "titulo": "Se abren las inscripciones para ser parte del Voluntariado de los VI Juegos Suramericanos de Playa Iquique 2027",
+   "medio": "Tierramarillano",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNY0czSXhzTHlXdlFPNnNzcmZVQXlKcEhaTGprMkhYNXM0WnUxdVN2SE5NcXl1eUtEOVBab2gyMWRodjdZZFNSbk9sVF9GRVFOYkNNY1BuX0pka0U1T3A3eVBESkNHRmVuWGppVVBPUDdNeWdVYk4wSTBUazhGS0l6SW1lQTlsVDAxZnZ1V3dyQWpTWUxWaUZmVXpXakloZll0VkpoU2gzWGJkTVhJZ0xfVFdkTzFGWVl0ZzlRNXdJS2tydnFQQll3ME1ZQjcxcDJNTU42ME0wVlpVMjBNRkp2N05iWWY?oc=5",
+   "fecha": "2026-12-09T08:00:00+00:00",
+   "comuna": "Iquique",
+   "region": "Tarapacá",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Por presencia de Fragata Portuguesa Seremi de Salud anuncia prohibición de baño y actividades recreativas en playa Cardonal de Pelluhue",
+   "medio": "MauleHoy",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPVzlqc3ZoSEMzOENfc2N1NVhfNkRQV0pmUkh2U1lMRHFtaW1KX1JJRmlaUE1iX0ZyRXZwbk5rTU5qVm4xY3BPUWhfZ1hMRU96YjVuYjZtRmd2WG9GQ1dKdHlqUnJOTDBFWkZHUVg4Z2NabTY1LUJuUy1YQjRVX2t3SWNtWDhiVlh1YnI1b0lBTDktRU9tdXlnaU5NbXk4VFBsUlg3cDN2a3VNazhLYnNBcV9XRnhSM3VhWG90Q2JpUVBveTNuTHB0b0NyNms5Mi1OMm1PWEZIOGRjTWR4bmcxZW8tczlZanMyM0c2Nm1QVXlMS3RmVWVkYWFldw?oc=5",
+   "fecha": "2026-12-09T08:00:00+00:00",
+   "comuna": "Pelluhue",
+   "region": "Maule",
+   "playas": [
+    "pelluhue-cardonal"
+   ],
+   "cierre": true
   },
   {
    "titulo": "Playas y panoramas hicieron de Viña del Mar el destino favorito de las familias durante este fin de semana con interferiado",
@@ -506,6 +1905,18 @@
    "cierre": false
   },
   {
+   "titulo": "¿Camping o toma? Delegada presidencial de Antofagasta proyecta desalojo de playa Los Metales para esta semana",
+   "medio": "Mega.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTVpYR1M2UVBoLXQ0MXJPWWRENUxhT3UzS083YzZiUVdaeUpzRWVxY2x1NldFWlU5TTlzTW43Y1JRYmVjclFERUh6X3A5ZWd4VnFXdXpBOEEyYm5DdW5BWngyN0NST3hwR0NaTm5rQ0xrMUNQMVY3QUlyb1NjWnRwVVZseUxrTWpoVkg4NFBnTERMWHVzcUxPczBETW5iZEFrcGE0cDdCX1dUWGV0eXRYaEx6ZmdQMGFOOXI1MlJZRm9QdFE4NHluajFPVXFCd0FyUU1xZVd30gHbAUFVX3lxTE9jN2FrR3RsTEZWRGZGdzZGVFZiaERBTm5YVDVKSm9LNTl1cGNkanFxQ3hQMHE1WXc4cG1RWkRmMTdsRjkyZ2NHRjdndEt6QzNOSWlwWVlucW04cHNwb09pcUYzN01CTU9kQWpQeUhHUnlJMV93cnV5eUY1U1B1QjBpQjBDQjFUUnVPZW80c1JnVnY2QjVjOWdCeVlfaHVwMUJGNEFhMGQyMGdWVlRMVXFqZXBaMXVDWVQ0NUFsQTVXNEF1SzVaOUNKVTY3QmNCNG02RTFBLWJ2UUdtZw?oc=5",
+   "fecha": "2026-12-08T12:45:00+00:00",
+   "comuna": "Antofagasta",
+   "region": "Antofagasta",
+   "playas": [
+    "antofagasta-los-metales"
+   ],
+   "cierre": false
+  },
+  {
    "titulo": "Prohíben actividades en 7 playas de Valparaíso por presencia de fragata portuguesa: ¿Qué hacer si te pica un ejemplar?",
    "medio": "Megatiempo",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQc1N3Mkh1b1Z3a3hqbVMyU245QkVtN2VWUTNKemxYX0VVeWQ5Y1V6ZHh1M1hWNFNfUDVQY1JxZjhYRlVSV1NwT19GeWdkVUZleFlZNkpXamRFcUMtdGh4ek9FNWJRNlRfSEhTT05LS09sMmVNMWxBOHlYWF9fNW5YcHdZQnJMcGVycnNYbjRzRQ?oc=5",
@@ -514,6 +1925,18 @@
    "region": "Valparaíso",
    "playas": [],
    "cierre": true
+  },
+  {
+   "titulo": "Antofagasta: Delegada anuncia desalojo de familias que instalaron campamento en playa Los Metales",
+   "medio": "Meganoticias",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaFBOSHI1TnoyVU8tV1owOU5FWDEzYjZkTWtoNmFRTzlxM1ZBTmdFMTUtR040ZG4xVzU3UDdodUhXTzZJTXlubFBralAxLUI4Q2RfWnhiOE50MVc3STh3UlN3elBOQ01lZHE5LUwwZWYxZDMyQXJWNjRXRnBDeWF0c0w0b0p1MlpPYUJvS0daTE0ybXJTcE82Ny1qV3RBUGF4M1RKQk1VZDBoVXpSRnJydnZaX2tKN2kteHlqdkVmSHFtTXBNMW5rLXRxWGJYRGwwbXNtSHMxONIB3AFBVV95cUxQSGxZOENBeWkydldnUEZWUVB1TG5ham83MlBBX00xb2N4Ym9Samt1bkFfMkdVQkN1WWZKWVliZzROMnc4bGF5dXU1d2JkbXlsVmxxUm51T3pJN1BuQTBaRVM5T2RXYWZ5Q0t3NThEWGh3YndpQXRMWnM0NTdaRjhMNktNX0FPeXdNQ3JiZ2JPcVJ3LThJdFVYcGhtbFd1OUtIc3ctTGVNc3lHZUNzb1l1MWRiRnRmNlh6ZjZyRjdKNkQ5T1h1V3pmUmVxMFdhZ3kwd2ljUWlTRWpldGZJ?oc=5",
+   "fecha": "2026-12-08T08:00:00+00:00",
+   "comuna": "Antofagasta",
+   "region": "Antofagasta",
+   "playas": [
+    "antofagasta-los-metales"
+   ],
+   "cierre": false
   },
   {
    "titulo": "Fragata portuguesa obliga a cerrar dos playas de El Quisco",
@@ -526,12 +1949,121 @@
    "cierre": true
   },
   {
+   "titulo": "Alerta en el Maule: prohíben el baño en playa de Licantén por presencia de fragata portuguesa",
+   "medio": "Diario El Centro",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaGxPS2ZZWGRpR0RuNHB6NzQ2OHlZdTNnWS01WWRKSkJJYUhEeHNmZ1NNNERvTkxPdnM3a0ljVmItQUo0R21xQVl6N0hzd2dXQkJzMUtjU01Wb2hRSW9YRTkzSk44ZnA2OG5UTDh6V04zWVFZT2VidUVOeW0xejhpV3NDUUplUS1qbVpReW9YNGI5bnU3Yy02TkxvZVRMRmppUk43aXlqclVmaUIzQm0zZnhsc1dkaURZZXlKenBaR3FWNmJmTzZhX3Q5cHM1SDQ?oc=5",
+   "fecha": "2026-12-08T08:00:00+00:00",
+   "comuna": "Licantén",
+   "region": "Maule",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "En Pelluhue prohíben bañarse en playa Cardonal de manera preventiva por presencia de Fragata Portuguesa",
+   "medio": "Cauquenesnet.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNjMwQ3FZUTBzVnQteEtEeXFteW5qcEJlY2JqRW45cDhXaDNNNHF0Ny1nQ2VDZ2NjNUM4VXJfS1dFZ21xc2Q2cG54bFNDbGZEVHBPLXhSZjdoclZmdjZTcUlKc0xRLTFtSVhVYWVja1I5a2tvY2l1V0VPQmJzMWJDVUxybjlNWXpxT2NyUThVRDBCUEhxSnhJb1RHWUhqUHRyVFVDWWRZZzR3T0pvZXgtWU9Dc01HVXFtYjBjSU1EWDQ0YWU3SFpoX0toOGpfVTlha0hLeUp3?oc=5",
+   "fecha": "2026-12-08T08:00:00+00:00",
+   "comuna": "Pelluhue",
+   "region": "Maule",
+   "playas": [
+    "pelluhue-cardonal"
+   ],
+   "cierre": true
+  },
+  {
+   "titulo": "Seremi de Salud Maule informa hallazgo de Fragata Portuguesa en Licantén",
+   "medio": "G5noticias",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRlUtYjMzZk1BbEZxQWpDMWdwZ1ZwZll5TV9vbms0NmdidVVpd3BQNVoybERwa2g4ekY2TmNxRkNnUExYbDZFVVd3cGkwZ3d5aFhOMlVvQW05X3lIMVcyMEV4VHN3eVFNeXFPQ2Qwdzk0S3ZpTEU1T1JtU3UwamN5ZnE3a3MzZjZublBtUmVBMmFnQXM4QjNlNE90UmJDT3k5bkVXeFVNUlBPZw?oc=5",
+   "fecha": "2026-12-08T00:23:32+00:00",
+   "comuna": "Licantén",
+   "region": "Maule",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "Seremi de Salud prohíbe baño y actividades recreativas en Playa La Pesca de Licantén por hallazgo de Fragata Portuguesa",
+   "medio": "VLN Radio",
+   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPc3dFUEhYaVh0VHVGY2d1RkVveklpd0RXYkM3LVlyazFra0JVM1N0bDBnWlF1cndad0JtMzJMeS1xQnF6NFNpZmJqUl9CaFdyUnlFX1NCN2dBTXZiTTR2N2JBSEI4TEppaHpBcmw4Vm1Jb1RiejN3REdSMElndy1ra2xCZXNaUnFSeWlzQUJtVlpNQlNGMy15c0RtakFPRHpvUlVkbGVnTUdqSGRvSHlQTGpqVnJKaEJrejJhcE5NYmIxdWVOcjh3dXdHbVY1c3VHcFJFTmRtTnZaa0RvR2dNazVaTGhJYkpWMGZrdzFOcjBTM25IVGVBRTlBQmZ1YTdxckdpY0k5QnV3blI4MDdwVTl0dVdadlFKUFpkbkd2eEV1dkZXdXc?oc=5",
+   "fecha": "2026-12-07T20:06:56+00:00",
+   "comuna": "Licantén",
+   "region": "Maule",
+   "playas": [
+    "licanten-la-pesca"
+   ],
+   "cierre": true
+  },
+  {
+   "titulo": "Lebu: decretan prohibición de baño en dos playas por hallazgo de fragata portuguesa",
+   "medio": "Canal 9 Bío Bío Televisión",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQM052bW1kYWptTGpsaWlPVlJFRmNGUzVtU0MxSXZuakVNSlFfclZCNVBsTmN1UDVNWXNPSHF5MnhOM21vaHJJMGYzSl9zUmpSV2cxRXZUZXAzRWNPMEgyaGFHbm42MmhocXRrbU9SOENfY2tHOHllNHJBb2dENGJJQ3ZnVUtMTHNyR1U3dFhCdzlRQlpYR0RST1VSdDgwUHZsd3BDbkZiWjJZTEVtWlJOQkNtdTdUTWpJLXQ1Q0JpLVc5aWpJaHN1cEVmcnBRd3BQSGZKSw?oc=5",
+   "fecha": "2026-12-07T12:41:17+00:00",
+   "comuna": "Lebu",
+   "region": "Biobío",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "Autoridad Sanitaria decreta cierre preventivo de playas Boca Lebu y Playa Larga por presencia de Fragata Portuguesa",
+   "medio": "Radio Camila TV",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOM1pQWHpnUXhXTGEtaEJpamJhc1dibnhUVy1vV19WbjNOQ2taNXhGX01tWXBYTmVKVXdkMGNnSExRenV0WVdfWkhhRWFWQy0wZTdkZHFVdGpnb0JiSGN2Y0xqSkxnQm1WYW9hQzFhaE5GVnNmdXVCbzhOeGJjemFiVjMtTVgzQVl5eWVUQkhXM3JlazZuWVctcTZOWmlsNVdQdy1KVThwNTZRQ1hGUExrbnJEeC12NTRBYTVKT0RaV29fY2w4emdEMDBQZUllRlc5eThiQ0pETnpick0xS3lLeHRER1hFUnN0VUlkd0lERE5YbXM?oc=5",
+   "fecha": "2026-12-07T11:46:38+00:00",
+   "comuna": "Lebu",
+   "region": "Biobío",
+   "playas": [
+    "lebu-boca-lebu",
+    "lebu-larga"
+   ],
+   "cierre": true
+  },
+  {
+   "titulo": "Nueva Atacama participa en jornada de limpieza de playas y educación ambiental en Caldera",
+   "medio": "NOSTÁLGICA cl",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQemdmY01MWW05UUp5dW9iVjc2OUFFQU9yS2NRaXJCWWhyYVQtM05LUkRoNXlpZkhIdXc0RXJrMWVuZ3RNRkFjYkplTEpjTTRlRDFyRFBkTktCMURCaW9FSkhGbmpEbURUaWt5TXZPOGlsZVU2OHlNMHYyLXBHT3hMN3FmenNwVmY4cFNlaVpLbk02bEgwUXpRR1BITXJfSUNaUTU3bUk3ZThpbkNZbi1OYkFFNC1YRU0?oc=5",
+   "fecha": "2026-12-07T08:00:00+00:00",
+   "comuna": "Caldera",
+   "region": "Atacama",
+   "playas": [],
+   "cierre": false
+  },
+  {
    "titulo": "«No se registraron nuevos avistamientos»: Capitanía de Puerto de Tongoy monitorea presencia de fragata portuguesa en playas de la región",
    "medio": "Mi Radio",
    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPa0NJejM3ZTNMMDJNc1gzMWdyZEZLZnpBM1o1Z3RRU1dlUWcxRE5Pb3ZCN0xjR0cyZmlJNUVUOURzQ01sSERlR0xXNlp4d21GcnhHZkgwNGRmeF9zWFhxRk5sZGlPamJGN0lkczZzNkFGc09NSlFZRmRoMUktY0hHd3R1bHZmVWMzTEE5TzVwLV9QLXRuRm1RUmFBRUtlRzJoRHRLWERMU1pkWk9Dajg4Ymx4b09mSEhYaVptMHp0MFZiTXg3Z2pGdWZKdkZZcnJ1M1hTb1JyYWJidmtOWjNIem9YeHlSeEZ2Yi1xbmdKU05mclJsTVNkbmRra19VX00?oc=5",
    "fecha": "2026-12-07T08:00:00+00:00",
    "comuna": "Coquimbo",
    "region": "Coquimbo",
+   "playas": [],
+   "cierre": true
+  },
+  {
+   "titulo": "Iquique 2027 entra en su recta final: seis sedes recibirán los Juegos Suramericanos de Playa",
+   "medio": "ADN Radio",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZEE0UW5ZazhnZjNJQXVlNG1FZG1jcWFqTkxmMktNWjhVUHYteXpXeTBic3pBRXQ4QnpKbzByVTlqQ3V1U09YWWR0cDJXTW5GTGwwN2gzbGtPM1U3S21reFJka1RLSVlmUzNGWm9JcktuZzhHZVJPNW9ISkFBUU9ycDhkYmdBdzdsN25xT1ZCZ1BtV2JEdzdVSGVGRkFZeUdQdGdWM3dxLUpoOVVuOTk4TnNsTXVKVl9BQ0dFMEJPVExsb2tQQVHSAdoBQVVfeXFMTVEtdDlWZUpiRzRSODJUSjRtcWdubk96Smx5bFE2b2RfYzVuS2FOdkZXYUlNZDkwWGgwTHNnV0dINHlwS3N6cFhXc0p0ZmZSUVRLci02ckgtR0UxODZ6Rlh4ZHl6aUhfaHJKbEk0dHJQcURWZVI5MHFNMlJFbi1OeFMtUjM2S1NNWjBQcENTRjV4Um82dG1zMVhrWWhFRGwzaDQ1eGhQT000QzVsX2cxYWJERUFxU3hEczhnOW1WcEk5M05ZMGVNUmFfRFlLV0ViOXlYZkNzU01QaGc?oc=5",
+   "fecha": "2026-12-07T08:00:00+00:00",
+   "comuna": "Iquique",
+   "region": "Tarapacá",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "COMENZÓ LA NAVIDAD EN IQUIQUE: CON CUENTA REGRESIVA Y VILLANCICOS ENCIENDEN EL ÁRBOL GIGANTE EN EL PARQUE PLAYA BRAVA",
+   "medio": "Vilas Radio",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNamlXZ0ZYVVNGM1FuaWQzTmF2Vi1DSW5pcVM0Mm5xYUN4ZU9xN1d6YW54WVRJamdiQVNiNkpnN04xeGxFUFVKaUVzVWVWMUloNGhvTmd3aFk1UnBQVG5FYjk2dlRrcUtPdFhvZndaRmpLX1BkYldOTXAxY0FVOEdVTndURlBFOGczOUVFRzMzRWRBWlNVWFdnTTVBVTVPNG1tSzd0RHJ0XzV2Q1ZNTGcyalo3eXgyQWE5MW5qaXByTXNLUXk3azc4VkF6WUVfOEZLX0xZbjl3?oc=5",
+   "fecha": "2026-12-07T08:00:00+00:00",
+   "comuna": "Iquique",
+   "region": "Tarapacá",
+   "playas": [
+    "iquique-brava"
+   ],
+   "cierre": false
+  },
+  {
+   "titulo": "SEREMI de Salud informa hallazgo de Fragata Portuguesa en Licantén",
+   "medio": "Septima Pagina",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxON0NtRFA5a1BPSEJ5S0Z4NjdMV1RNX0JIYVhQcnkxeEJWaENGRzRHQmpxN1JhTnRORjZLbWVjUjN5NUVmQnpmZUJvbVZPT0dtZlhUZEhIdFE1OHIwZjJBUjAtd2Y2WE5JWWQxbTg3UE5Ld3RvdERyZ0twa2hnZHpGaGw0dFVQT3owdlVXSTMwZXEzYVRtR2JaY2RnUEIyeGd3MlBpS3Zn?oc=5",
+   "fecha": "2026-12-07T08:00:00+00:00",
+   "comuna": "Licantén",
+   "region": "Maule",
    "playas": [],
    "cierre": true
   },
@@ -584,6 +2116,16 @@
    "region": "Valparaíso",
    "playas": [],
    "cierre": true
+  },
+  {
+   "titulo": "¿Camping tradicional o toma ilegal? La disputa que enciende la polémica en playa de Antofagasta",
+   "medio": "Cooperativa",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZTNEdC0wekxnOHJGMUxUY2Exb3FURmd5UFhwMDc4dE1LQUl6RlZEWG1XNi1hNEIwejRyWWZCaTQzRWF3RkxVMTkybTlwckRTVnVlbmRzYnVrVF9tLUh0NzdhSHhMd1FTajB6OVpXajdHaklHVjAyZ2d0YlAyZ1R6RnM3RDFQSlQtb254SGNNUy1Vbm12d3lTTUFESTdtMDJDTEZrQjc5ZUM1akF4LVVnSkpxQVI1c2F3eVBmV1NSQXdfalNBdDdlblZIekxhUDdfZm13YnNSSTRkNUs5UDc3UVpyZ0RFWndKc1VF0gGMAUFVX3lxTFAxWElHZmVMa3VsVzJmRFBVaF9hRUZiSnRQSHRVaTVvUmRiazNBZS1kcVN5VFlORmhwVDA0NkFRQmZQT1VIZVFKb05ONGpnOG5GVHFpMk1keVFjUzI4V3dXU2N6OTQ4bFlWY21JYXdETUtkbGttS2tqV1g3d1BsQzlucXRhbF9wcHJobXVy?oc=5",
+   "fecha": "2026-12-06T08:00:00+00:00",
+   "comuna": "Antofagasta",
+   "region": "Antofagasta",
+   "playas": [],
+   "cierre": false
   },
   {
    "titulo": "Autoridad Marítima de Valparaíso atendió dos emergencias por peligro de inmersión en Quintero y Concón",
@@ -666,6 +2208,30 @@
    "cierre": true
   },
   {
+   "titulo": "Tomas en playa Los Metales de Antofagasta: Qué dicen las autoridades y cuándo podría concretarse el desalojo",
+   "medio": "El Nortero",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdU1QQUt2OU9VSUY4Q0VkX2VBZ1FHaXc1Qnd4Ympia180QjMtdW1TUzdPY1BTVXVnWF9EWk1DdXpHVmtBZFJtTTh2SEdHXy1yQjNsWF9PS2x2NXM1VmJvWVptU1hmNFAxZWtwcmp1OFlNcElfYnM5anp4UnhyUktoRmcxcU1mSGxrMDltblJWVFh1eS14TFVPM2R4bl9xOEdXY29Uem5XaWtHT1ZPeDVnSzBlbDlJcVo1UFExT3J0dVh6eFk?oc=5",
+   "fecha": "2026-12-05T16:06:02+00:00",
+   "comuna": "Antofagasta",
+   "region": "Antofagasta",
+   "playas": [
+    "antofagasta-los-metales"
+   ],
+   "cierre": false
+  },
+  {
+   "titulo": "Tradición u ocupación irregular: playa Los Metales reabre debate sobre campamentos de verano en Antofagasta",
+   "medio": "Madero CL",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOHdTTXVDSzVnR01aNVBQR2prRHY5dW56Z1JUMjRLZ0pJZXgtTFpkdmp6LW53X1hKcVpDYlVkd0p4N2EwOVZfNHlGU3ZaNFN6WkhnRHBoQjdmd2EySXk5TWpzNWxUVi02SU1qajdqOFFod3JIbWJnV0RHa3VKS2lmS3Fra0k5WmJIMUdncU1rVWI1M1hOUnhFSTI5Q2Jnbnp2aHFlaG5USGlNTHhrbXUtRmc4S0FGdWgybWtDS2VESXFDVFk?oc=5",
+   "fecha": "2026-12-05T08:00:00+00:00",
+   "comuna": "Antofagasta",
+   "region": "Antofagasta",
+   "playas": [
+    "antofagasta-los-metales"
+   ],
+   "cierre": false
+  },
+  {
    "titulo": "Prohíben el baño en tres playas de Coquimbo por fragata portuguesa",
    "medio": "El Día",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPclpzZnZvTHZCVGlOS0lwVV83d0p2TXM0RDRIWUVDT1FjTHZvUlFXaHJQc1k4WVljUW1xVFdlREZnbUpkWGZBTExrTmRxWTA2a2dxNlBYYU1VYUF5aEhSbm43S2ZKWlU1V2Fjal93RWY2c25kd1dUTENPcW5uYXEwa1Z3VkRWc2JieVFwUDlpTkJxOThlRGlFUm9BQWRBcXYzYVF2T3U0cW9ZY3VGak5kN0lsS3dSZDM4ZGVEZUEtTQ?oc=5",
@@ -684,6 +2250,39 @@
    "region": "Coquimbo",
    "playas": [],
    "cierre": true
+  },
+  {
+   "titulo": "CUENTA REGRESIVA PARA IQUIQUE 2027: JUEGOS SURAMERICANOS DE PLAYA REUNIRÁN 15 DISCIPLINAS EN SEIS RECINTOS DEL BORDE COSTERO",
+   "medio": "Vilas Radio",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdUFhdWdsMDBudmxFTk56UHlsSTB3MldwX1hSN2tBWXVEQTRDM3Vmc0lSWnFSa2pZN1FWYXVPNGtYNDAwY0djRHRaYXFSSGNyZ0Y2S2VWN3pDdnpTSm9YUlJNRXFFOHZjM1pDUFFXT0Jaa3ZwdUZtOEhtNEdISWtzRFpGZzdmS0ZBOXVUQjlRSGNXeXdVRFFibGwyVkpESG43ZHBJNDJDRGN6OEVGMVRQUlR3V3d0bnl0TmR5aGFpRzZoTGp2VVZrdW1Rb3J2YnpPelIxUWdJWUlxYnBTc3Aw?oc=5",
+   "fecha": "2026-12-05T08:00:00+00:00",
+   "comuna": "Iquique",
+   "region": "Tarapacá",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Prohiben el baño en playas Boca Lebu y Playa Larga en el Biobío por presencia de fragata portuguesa",
+   "medio": "Sabes.cl",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUmFSMGpYaDNRZUk0SGRVVHNPNkcxY1JhazhEeDY3bnB0enFtbUdKUjdnMmhEYlNGZE9lc1NlSE4zbjYzVV8zaENGSzhvM2tQV0owd2ZBVlJwVVFGaXRUQVcxMlJyRC15RUllblYwM0tXMWtXdFRSVG1hU2JhWXBaZkwzclB1SV9ITWkzTzlnYXMyYzlBemVrYi1BaGtyM2hIcnI5YkwzZEZuUnRBR2xPVHM2Ny1zd19RaXhwQ094UTViNk9INUk4?oc=5",
+   "fecha": "2026-12-05T08:00:00+00:00",
+   "comuna": "Lebu",
+   "region": "Biobío",
+   "playas": [
+    "lebu-boca-lebu",
+    "lebu-larga"
+   ],
+   "cierre": true
+  },
+  {
+   "titulo": "Contempla playa solanera, muros de escalada y 10 miradores: la transformación de la costanera de Puerto Varas",
+   "medio": "En Cancha",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQT3p5NndGNE9iZTU1eTdGeGpIa2dfdWJ6QkNHcUNoSEhkNlJUVDE1ZjZlSFh5Nml1QjJleVlRWGd6a25HbXJXbGlJanI5WUpzM2lMZ2tTQjZRYmVIeW93SlVmZmdLVHhxWVBoOElCYVBnSU01LUJUUmhzbkpFbmlGeVFBdlFlMnc5Y3EzY0FiY2ZqNlVLTjJnclhUelJUMkZOSUJfZUYzX3ZnRE0yU3pmdjU0VWppTlhfTlpkRDZhWkdGRTFSRE14NEhLdEcxdw?oc=5",
+   "fecha": "2026-12-05T08:00:00+00:00",
+   "comuna": "Puerto Varas",
+   "region": "Los Lagos",
+   "playas": [],
+   "cierre": false
   },
   {
    "titulo": "Dos personas fueron rescatadas desde el mar tras emergencia en Playa Grande de Laguna Verde",
@@ -736,12 +2335,32 @@
    "cierre": true
   },
   {
+   "titulo": "Delegación Presidencial inicia proceso para desalojar ocupaciones en playas de Antofagasta y evitar \"campamentos de verano\"",
+   "medio": "El Diario de Antofagasta",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQMjMzTGFzSEdwMDNvT0pEUkRmYTlLNHR4dDZtc0MzZU10NmdXVlpwZXNNU3ZUNlg5OG1ac2JGT2Ixb0ZHblNIcXY0bHNURU0td1BabTE0YlVkMFh1X2pkcjVyMG9HZ09vWkZQTGNUNVlXWGNWM0FLR0JXUDFDd1ZMdjY3SGE4MFFBV1pyUmstQzU4M09EeTdlRzdEa2dqOUdQZ0oyYlJPcDlySVBkTEJvbzdoQjRDVEh4NlJGMG5KRHZlTWtPXy1EYVlnMzNWLXdvTzNGUW95aGxrX19QNFpITXE0MUh1S2M1RVpzZlAyTk9tUEoySzZfRi1FZHFVRjIxUTJTQ0FHRzAwUmFvSTFMTA?oc=5",
+   "fecha": "2026-12-04T08:00:00+00:00",
+   "comuna": "Antofagasta",
+   "region": "Antofagasta",
+   "playas": [],
+   "cierre": false
+  },
+  {
    "titulo": "¡Buenas noticias para Tongoy!: Marejadas comienzan a devolver la arena en Playa Socos",
    "medio": "Mi Radio",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWG1KbzFoX1Jrd3p1TENwSnpmLXBQZG1XSFEwdEVpLUpmUlBVRW15dzJFNXpHRXRwaHE2VWtqWU1IN3F6YkxpcTZjN3ltWWI3WVh1LTZhTkRnbVNQVVRrOGVsb2RqSmJ6Q2lVN3dGb3RJUWlxU3pnS0FBWnN6MWhhTmZTbzE?oc=5",
    "fecha": "2026-12-04T08:00:00+00:00",
    "comuna": "Coquimbo",
    "region": "Coquimbo",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Frutillar adelanta temporada estival con dos playas habilitadas",
+   "medio": "Periódico El Insular",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWFNxU2o4N21rRzdHZzlhU0YtT3pPSktSaE91X2tKaTZRWUpqNi11RkZvRlotZ3lWcVpNRTdqZHdYdGhnckNsNW1XblkwdEhYRDU0bVdJaTRHay14V3BROGVKakh6cVhjX1RNM0ZvY1FOYjBDS3NsY1gxSE1uajZadnFkZnpnN1VZWklMb0VoYUYySzZxaThmSnNPVGI?oc=5",
+   "fecha": "2026-12-04T08:00:00+00:00",
+   "comuna": "Frutillar",
+   "region": "Los Lagos",
    "playas": [],
    "cierre": false
   },
@@ -756,12 +2375,124 @@
    "cierre": false
   },
   {
+   "titulo": "Pichilemu adelanta medidas de seguridad y habilita sector de Playa Principal para el baño",
+   "medio": "El Tipógrafo",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONS1qNmdxM1ctdkJNTjlVTHhraGJwZXhrUkRHRUNmQlRaTXUzM3lLWjhHUnpIQkVGRFp3cE9EaVFGejcycUlJdUg3bHBiLTRWVFdCNFJiLVNtNFgxTWM5ZU9kblBheEt6VF9rcjNvYi1MdUYwWTRBOUhFV05Na2xIem1aNWNvZ3NvMzJCUFRqRGRZOXoyWWo4ck4wbDV3bWY3c1dPZ1pWTlU1dTU0bWJiZ3V1UE9YVXBnallnNQ?oc=5",
+   "fecha": "2026-12-03T19:49:00+00:00",
+   "comuna": "Pichilemu",
+   "region": "O'Higgins",
+   "playas": [
+    "pichilemu-playa-principal"
+   ],
+   "cierre": false
+  },
+  {
+   "titulo": "VIDEO | \"Tenemos permiso para estar acá\": Denuncian toma ilegal en playa de Antofagasta",
+   "medio": "El Diario de Antofagasta",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ2RjdS1uaWl0VVdWclA3bmlwc25ubWZFQmhXMWZrLWx0Q2trRXJFMy1TQ01jX1pJSl9NM2lfbmhqel9VZk0tM0NfSTcyUTEyQ012c0dRdktaZl9ib0R4WXo5cWFXTUxzMTZXLUw3cGFiaUlNbVZzdWpoQmdtaG9UOHRiX0dPV2NIcC03WWNqQWt0YkRKRzlET3ZkODFVUEhiRndhNk5PZTFUS0QwOHdkUC1sSHFHQWpUZ0NOcnVwOG91M3A5Q0JYSmhwY1NqQjJFbTY0MFVlNDZfM3d0?oc=5",
+   "fecha": "2026-12-03T08:00:00+00:00",
+   "comuna": "Antofagasta",
+   "region": "Antofagasta",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "ANTOFAGASTA CONTARÁ CON MODERNA MÁQUINA PARA LA LIMPIEZA DE SUS PLAYAS",
+   "medio": "Municipalidad de Antofagasta",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNb2tfcVJOaEUtbmFhSUVDZjVNeU5nQnF5Q3BMcDZrV2V1dDhNMmdFTlVoRlhlaU1la1E0WHppQWlhbjhjNmNOLWoxbTdEcFJHQU16Y3dKdkFVSktLYzJUN3h6UzdFQnhjOUZoLWtXcDJraGIwQ2JlYlp1SHYxOVJyQmxHWjNpZWlGUFVNY2NVemYweUNic05GY2dvVFJpQ0lUQ2VjeGlrUWdEWkV3d0ljM213NDJzS0g5UTdsWk8yNDQ4bS15YmJWdHJlR1lMQmRzcHc?oc=5",
+   "fecha": "2026-12-03T08:00:00+00:00",
+   "comuna": "Antofagasta",
+   "region": "Antofagasta",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "[FOTOS] Las imágenes del 'campamento' que surgió en la playa Los Metales en Antofagasta",
+   "medio": "SoyChile.cl",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVkd6cXNOdklxY2pwRWJ1dEt6UGEzXzQ3MUFhbmpGZVJmRkRjTUpXQ21Yei1mY1BoNGMzWVlQUDNZZExRWE1wNzc5YVBKLThpM3hZLXNtaDJzelR0bTRNeUIxRjFzd29mOWxUTkp1cVhpRzJQdUFwbkNuMlREeHlpaGNhOVAwY1ZENXVicXVsVnFjbHBs?oc=5",
+   "fecha": "2026-12-03T08:00:00+00:00",
+   "comuna": "Antofagasta",
+   "region": "Antofagasta",
+   "playas": [
+    "antofagasta-los-metales"
+   ],
+   "cierre": false
+  },
+  {
    "titulo": "Capitanía de Puerto de Tongoy informa playas habilitadas y llama a preferir las que cuentan con salvavidas y a respetar sus instrucciones",
    "medio": "| Armada de Chile",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSGFRbnhrNmM0T2I4a0FsVmowNFdqdlViWURIRmFVeFh6Q1FiOGFUSkFRWEFmQWlDa0x1TDJqMFZac2ZLZldsM2tPbDRMU1F3d0NZZ0swalFVWDctd2wtMnFkeHc4c1phem1vVWdoVWNoX3J1NnZDa2lyT1hJdjRNd2NLcGs2Z0pOdWxyTzMwcm1IYkRJQS13eXpnRGRNVjMxM2c0YUxjSUdlWEo1UzdkYlowVEdacldaRzFoa1YyVXZ1bWZVTjhla0ZQX3VkVTVka1ZXY2lYWG1SQQ?oc=5",
    "fecha": "2026-12-03T08:00:00+00:00",
    "comuna": "Coquimbo",
    "region": "Coquimbo",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Frutillar habilita Playa Central y Playa Maqui antes del verano",
+   "medio": "Paislobo Prensa",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBwZWdUaUJJR3cyM05nTDVhR3BDZjlIN2gyTjhmY0ZiX3FRTUpTQlpJM3pBa3lzSENPVDZXeTJXaTd4V3JRYUxTREpKRkJPTjAyVEl0RHVYWnB3MlE0ZDl0Qm14aHNyV0VaZlhtb3NqVjJtdTJHSmNLSTNfSQ?oc=5",
+   "fecha": "2026-12-03T08:00:00+00:00",
+   "comuna": "Frutillar",
+   "region": "Los Lagos",
+   "playas": [
+    "frutillar-maqui"
+   ],
+   "cierre": false
+  },
+  {
+   "titulo": "Alcalde de Hualpén advierte que retirará con maquinaria las construcciones irregulares en playa Ramuntcho",
+   "medio": "Teletrece",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQmJwN3l0U3dCNl9hZHRpc0d0M2Fud0FyUGJXRGlPMXZwWmZNbzRRbkpBT052c1AyaWQ4NmtaZmtvNXJRcGxXTGRUTnBSbndkSk1zUHpxd08zQk5xMWUwVXB6VFprR0l4eHROM2RMWnp0dk0xQjJBZ3V6NlRIMzhuZ19OTzVyVm90WE5PcmU2WmRzMDltX2hvX1BiMU9JbF9RZnZlRl91dUtsWk9qWmlSd3VCTXcwbjlIMnVRbmhFTQ?oc=5",
+   "fecha": "2026-12-03T08:00:00+00:00",
+   "comuna": "Hualpén",
+   "region": "Biobío",
+   "playas": [
+    "hualpen-ramuntcho"
+   ],
+   "cierre": false
+  },
+  {
+   "titulo": "Qué pasa en la playa Ramuntcho: Hualpén ordenó retirar construcciones y conviene distinguirlo del acceso al balneario",
+   "medio": "DUPLOS.CL",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdktIVGlWMXQ0dzlnWkx1Q3I0RVplTjhqcTJfd3VIMmJtVFBRR201UGd2RS1URGowUFBESFdsWG1FbzhzUWxUeWN5emtKR0lLbzNBYVZOLWxTaEMwM3JudDBPTHdKeUptZmNSM3BlSU9nZjgxVEthRzU1V2F4SXU5aGpkczR2dEtXTm9fdFFaNEpyV0l0V1VmZldEQ1czQ1dCNWk1S0hZVjhjT1hGb2UyYkhJdEg?oc=5",
+   "fecha": "2026-12-03T08:00:00+00:00",
+   "comuna": "Hualpén",
+   "region": "Biobío",
+   "playas": [
+    "hualpen-ramuntcho"
+   ],
+   "cierre": false
+  },
+  {
+   "titulo": "Iquique autoriza acampar en sus playa: ¿Qué permiso se necesita y cómo obtenerlo?",
+   "medio": "Mega.cl",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSXlIeWNlaEdyOW10Y2RMUW9ZU0d0UWpmMkNPcHlsb29OSk1Qa29XVmxxZmN5by1TdW82Q0l2dHRHZV9wOEd5aklDaEpMSjJDYmNxSDRMWE80Xy1GQjNnNnpSU3diUlNnS2EzbWotd3pnNmxMOGNsWkV1T1BMWVlhUmV0R0lwNVJzc3JHOE5iRGdDZThKNjNLMXU4RGhFQVpNSDRTVkY2cUJqTm90TjEw0gG0AUFVX3lxTFBTZWE5SHFRaXcwRmRCaGtJY0lQSmIxenA4b242RVBvQ1JMMWlmd3B1RmhmWmhwN0xkUGM4Vlg0TTh6YzlNejdIOWFXcXh5bHJ1QzZrQ2pwa2hXejZ0XzNrX3YyNGVrZlcwVEZOVkVfdnhnSG5qbTNSdzJ5LW5TdExIemplV3lIdFpqZi1xRC1KeTcwa2VYd2NPb09fT28zWjhHSnhiaU8tTGszNUJzYWFIX2I0bg?oc=5",
+   "fecha": "2026-12-03T08:00:00+00:00",
+   "comuna": "Iquique",
+   "region": "Tarapacá",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "NAVIDAD EN PLAYA BRAVA: IQUIQUE SE PREPARA PARA EL ENCENDIDO DEL ÁRBOL GIGANTE Y LA APERTURA DE LA VILLA NAVIDEÑA 2026",
+   "medio": "Vilas Radio",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUmlxaUV5WHQwZXo0c0NpUmhhQU42SmxHYXhtN1gxaFR6bkdkUnBuWUVGSWl5akhOQ0N0R19wdmRFRkE2aTBRWnBCRjRIa3ZQLVNpRGJHbVg0cVhxYWJ2dl9vSVM0SlFvaTVSS2FHbkxjWEh4S1JKUUh3ZW5Nb1VyTlNkbER4cF9sT1Y5QU1hdndyc29yNS1oZ1l2alpfeS03MlpkaldVcWNJMGo4SXl4WW1XUVB0cnFOWVdlcmlUSlByOXQxSWRnX3RLa29qWEVkcjFGQ2U2VQ?oc=5",
+   "fecha": "2026-12-03T08:00:00+00:00",
+   "comuna": "Iquique",
+   "region": "Tarapacá",
+   "playas": [
+    "iquique-brava"
+   ],
+   "cierre": false
+  },
+  {
+   "titulo": "¿Carpa o casa rodante? Ya se puede acampar en las playas de Iquique, pero hay una condición",
+   "medio": "El Boyaldía",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWlRRYnc4UFA4TzhJbzZpMWZESzJuenFsb0lTU01acE83UmRtcFBqZGhlMjgwaFdveVY0U1RUaXE3NndyZXA3bWNxLTJJN1paQXctYXNDSnZ1bzVrLVQ4RmNjbnBrSHhiRE9INUYzUmxLZlpmM1Jhd0lXaTQtbmRjc0dQXzMxNzBzZXJ2ZXJoVEJydlZ6dGFxY2xJd1EyR1RqRnRmb1loUFRjeWs1M2c2Z05iVEhJakl6TUVfRUdwdXcyM3cw?oc=5",
+   "fecha": "2026-12-03T08:00:00+00:00",
+   "comuna": "Iquique",
+   "region": "Tarapacá",
    "playas": [],
    "cierre": false
   },
@@ -788,6 +2519,102 @@
    "cierre": false
   },
   {
+   "titulo": "Comercio ilegal, carpas y cocinas: Ordenan demolición de estructuras irregulares en playas de Hualpén y Antofagasta",
+   "medio": "Teletrece",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObDUxS0h3RXFISmRLUGtiNlR3OXVwYXRrSTFvUXNuUmVqVHgyT1ZIaU1YTzNtUHhwWlQ2VWpDUERnZjVIbE1IT0lxa09YRERnMDkyRDZyQ0Q3NS0tOW1oaWV5Tnp2dzIwLTZNWlY1Q2JaeDd3aFVIQmVoZ0J5V3p2Z1NNN25LV2wyZUhMeEFzR29jNVlsdVV5cUR5bjBqUVpBSUxHRi1XeWNYai1YZ3pEQWVmYjlPN3ZYQmdtOTlxc25FU3lv?oc=5",
+   "fecha": "2026-12-03T00:56:24+00:00",
+   "comuna": "Antofagasta",
+   "region": "Antofagasta",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Comercio ilegal, carpas y cocinas: Ordenan demolición de estructuras irregulares en playas de Hualpén y Antofagasta",
+   "medio": "Teletrece",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObDUxS0h3RXFISmRLUGtiNlR3OXVwYXRrSTFvUXNuUmVqVHgyT1ZIaU1YTzNtUHhwWlQ2VWpDUERnZjVIbE1IT0lxa09YRERnMDkyRDZyQ0Q3NS0tOW1oaWV5Tnp2dzIwLTZNWlY1Q2JaeDd3aFVIQmVoZ0J5V3p2Z1NNN25LV2wyZUhMeEFzR29jNVlsdVV5cUR5bjBqUVpBSUxHRi1XeWNYai1YZ3pEQWVmYjlPN3ZYQmdtOTlxc25FU3lv?oc=5",
+   "fecha": "2026-12-03T00:56:24+00:00",
+   "comuna": "Hualpén",
+   "region": "Biobío",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "La insólita ‘toma’ en la playa Los Metales en Antofagasta: Armada prepara desalojo de rucos",
+   "medio": "SoyChile.cl",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR1gwSE56MElZNlhWVW5td3FCREtsQldTdzFwcEkyNERqRUN3UFVBMGFfckdjQ1NkRDRZUkNxSGxYZHg3WGx4WVlZRnZBZUJyRURmTl83ekc3UVdGSzNPZDN6LTF2eVQteXhxMmdrYXVyWkNIcVQxeGlhNktEN3NXYzhfU1ljSHNLSzVHd1lhLXlMQUN1aURlSjFB?oc=5",
+   "fecha": "2026-12-02T20:22:55+00:00",
+   "comuna": "Antofagasta",
+   "region": "Antofagasta",
+   "playas": [
+    "antofagasta-los-metales"
+   ],
+   "cierre": false
+  },
+  {
+   "titulo": "RÁPIDA ACCIÓN DE LA ARMADA EVITA TRAGEDIA EN PLAYA BRAVA TRAS RESCATAR A DOS MUJERES DEL MAR EN IQUIQUE",
+   "medio": "Vilas Radio",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMjJvbTk3LVN5VWluMzVhMnRLQ1l2V3FlcjNCVk9ZNGtsVjFkb0VfQUNJZTZuZnFSMGlPY1Z4Wk90aGI1X29YdGdtWkJ6T3ZJYk5YLTFGZGlCYU51Ymd5OC1GM1J4dHpwN25oX3lCVnBzb1JFZ2FaNXo4XzViNUFQaGpmdTV2NUkxcUN1NmxKTjhQQnp4Rl9Jd1hVRnBVM1RndnVsRnREejhaU2JWdng4Y01uNlF4ZWNRZkRqcW4zYWhYSGtl?oc=5",
+   "fecha": "2026-12-02T19:30:00+00:00",
+   "comuna": "Iquique",
+   "region": "Tarapacá",
+   "playas": [
+    "iquique-brava"
+   ],
+   "cierre": false
+  },
+  {
+   "titulo": "Visitantes denuncian ocupación irregular con rucos en playa Los Metales de Antofagasta",
+   "medio": "24horas",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUUl6alNCLWN5RDFrckxadTdJWFowWUp3Yl82em9ocW9yT013TXlfVGFBWjFaUjhaUUhSMlpnUkwteGVuV0p6NDJpeU5USDlKSW9KNUdJMGNyNFV6QWUzaURfczN3cldhaTJOMFhlWGJuQ1hEc0xKdV80YTZ4b3FaNFg4ZUw1Ny1wRnI2OF9PTzM3M1E5WHUwZEtpZkVuZERGdWQtUlZmLVdJWGk1aVVDNWtJbHRjcm5BUHI3SdIBwgFBVV95cUxQMFNtQTU1ME5xMHBLbXowT1JZVnNjX2hLVnBpR21UVWtlbnRDRlBYamdBenl3X1hHQnlmdkZRM2V3VmRNQnVGUGM1b25Qa3pqR3JBY3l5d1pJTzJfYTlhQ0pROUZaQmVYUl8zd0NLWkh3SzVXWmdfQnVCVjNhS3hWMU1uSjFWQk52OVNhOG01YmJTVk0xZGwwYVk0b0dDbWF0VXI0WENmM3lLUXdhQ3VsYmRublNWODFaVms3ejhYZE55QQ?oc=5",
+   "fecha": "2026-12-02T08:00:00+00:00",
+   "comuna": "Antofagasta",
+   "region": "Antofagasta",
+   "playas": [
+    "antofagasta-los-metales"
+   ],
+   "cierre": false
+  },
+  {
+   "titulo": "Denuncian instalación de rucos en playa de Antofagasta: ocupantes aseguran tener permiso",
+   "medio": "Chilevisión",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSDc2MHoyV2FqM3hKWlNLQVg2LThGSFI4RzFPYjhsbnBoOFlmaTdiR0pkdHU2ZW9pRkRqcUt1TXJXOUFZNDVSVTFKN0RxTlBKcjN2UV9ldlR5SEdPZjV3WDlxNXRGYWVwWDZyaVBKNFRNQkdpVTdnUWtLNVV3M3FUaWZPd2wxUUItM3ZMSmlsR3dJZV9WQTNHYnVLbWxYSlRBZWdLOWRhRHhSdE90UmpQZl8yZlg5NEMwRmpuYmQxRWJBT21SNHhWblZhZnRTVnNwenA2OUxmb2hScGhRN25F?oc=5",
+   "fecha": "2026-12-02T08:00:00+00:00",
+   "comuna": "Antofagasta",
+   "region": "Antofagasta",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "“No se puede llegar a la orilla”: los reclamos de vecinos de Antofagasta por rucos que se tomaron la playa",
+   "medio": "Chilevisión",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdkhqVTdDODdyQWducUlwWEZqSGZES09aVTFJMHJOS2pDTG01NHJxS2VIUXJJZkY5bGxIS0NFcU5oVVlwemxWS3E3Wm0wWnY4YzVVRFduUkZIY01FeHdJX2JCMlgtakhvbjBsZmtlZDloS0FZZHBvMVg4TnRvNmRVTHZQLXVLTmRQdWVJeUZHQjc2Zk1fYVlPeW9jWFpLR3VqdkxuNGF0SER0aldFTE9TV3dDTHQzNXdSU3Y1TXN3RnJtOE9CVDlmQU80aUcwZ2ZyZ3BMS19oQkFCSl9pMGoxNGh5NGVrRDYwM2laTzR5NkVHbjlZ?oc=5",
+   "fecha": "2026-12-02T08:00:00+00:00",
+   "comuna": "Antofagasta",
+   "region": "Antofagasta",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "\"Lo que hay ahí va más allá de lo que es un camping\": Armada prepara desalojo de rucos irregulares que se tomaron playa de Antofagasta",
+   "medio": "The Clinic",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPM0hIOWdaRnJ4Ymo3X2JmUlp0bmNKYVBZTTIxZUx2UUtFRkhfSk9lM05DNXRBN2lHRW1DN2FiQk80NE5zMGZXVEE4ajhBLXhJdUNuV3lsNG1FQnBVdDZ1dko2cVVJUlJFWFB6QjRKSkpGVThmOHpCdldfX1Vja2Rra1drdkNPUzRkRlpIY2wxR0VqUlhZU1VwT2FRcWt6eG5qQUg1dkJkN0UtTTZmMUh2VFF5Uk1iV0V2RVJOc2IyeUNDWlItVmtvZ3o1V1Vld1dZQ2FnS1FYT3FLT0x6bGQzXzJLTmRTTmh3dG92ag?oc=5",
+   "fecha": "2026-12-02T08:00:00+00:00",
+   "comuna": "Antofagasta",
+   "region": "Antofagasta",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Marejadas del noroeste afectarán el borde costero de Caldera este sábado 5 de diciembre: llaman a reforzar seguridad de embarcaciones",
+   "medio": "Madero CL",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOcnJxczVqN284YUNYVEpPcUlMV3BXSDFHUlh4RFNTUndvSG9SalE3LTJuMU50TERzNE5keDREQVZxN3g2QmJXRjdKU252RFpNanBlRk4zaVBoUUFaTGlHQU94b1hxMkQ0cmVKRFRVaUZxRkpkS0NVdk9XTzdqMURRUDd5anZGZzhQMWN3ZkdlREVyQ0p4b0hENGVUbng2SlgzWVVPbGtXS1F0REdtSlZnZ2RVZFY3YU00aEY5Ri10MW4tdzczUEw4ckpxbTlzNmJQcVpOVjRtRmR0X05jMlFtTG9HUnlvUQ?oc=5",
+   "fecha": "2026-12-02T08:00:00+00:00",
+   "comuna": "Caldera",
+   "region": "Atacama",
+   "playas": [],
+   "cierre": false
+  },
+  {
    "titulo": "¡Atención veraneantes! Armada habilita playas de Tongoy y Guanaqueros para el baño desde este 1 de diciembre",
    "medio": "Mi Radio",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZlpGVkIyODhwR2NzbzB3azFVQTV2SXBIWDVYblVWYzhvdDdCVFdBc0NNa01NYmpuR3VCeWl5VGhzUUdJOUs1TVh5UjZoaW5RVmdlOWo0bVZqczA4cVUzX2hrV3dPazJJX245c1NCN0dLNnVmdmtNeGFpZzA0ZjBFd3hqcnU3ZHEzZGw5VUxDNzRwM1gtY29vRXNXa055WkFUbXBFNGo5bjYyTHV1S2NMUUZxT3FwVFVpUmstMHFUT3o1ZEljMEFxUkNSSGRZQXlWdWVlYm01ckpsMkE?oc=5",
@@ -795,6 +2622,62 @@
    "comuna": "Coquimbo",
    "region": "Coquimbo",
    "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Instalan stands de comercio en playa Ramuntcho y municipio de Hualpén fija ultimátum para demolición",
+   "medio": "BioBioChile",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNWFNyTWRhLVpQOXFKOHJGYm1ScWRXV1VlNDl2bEItcTJ0OEVzbVZhaW1uRW5DWWhxUVpNVnJaeE9MY21NX2RjT1o0OGxBMzJSUG5pNnYyd2NhYUdPU0hOajkwTzltUW1UaFFXZG9hdTVqNHJ6bnk1eHhDYlZNZHFrZGY1RUpYUEhCUG5tcGUtdG1KWnliOC14bVJ4elZNSktRUnR3MVFBMjRoM3UtU05ndm4zQ3BkU2dwdDhoWmtlUGtNNFl3OUJzWm1MRzhqQ3ZuZVZQX1VGT3gwRDhKYzhCam5vbzA0cGdlX2s5bVVBUXBRSmNtcTVrQVVBQWdqR3Ftc1lXc1NnUDZLRnZObXc?oc=5",
+   "fecha": "2026-12-02T08:00:00+00:00",
+   "comuna": "Hualpén",
+   "region": "Biobío",
+   "playas": [
+    "hualpen-ramuntcho"
+   ],
+   "cierre": false
+  },
+  {
+   "titulo": "A menos de 100 días de los Juegos Suramericanos de Playa, delegaciones recorrieron las sedes en Iquique",
+   "medio": "Radio Paulina",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPb09TWVFkNjNUdDdxcW5FTVFCaXk3V1BOMm1mZTZWYkxYc1pzTU5NY1Zib25sRTdRNFNvdXY5VjdIQnR2LWpzT3VaUFg5UUZxZXEzbGFRbTFPU21nQlZNUU0wVEYxbWswZnhuT3k5d3NQYkJtTXJNVUViYUdOSWFIaHF1SldWb2RncUtjNjJwcHNKcVc4RnJzUjAtNGtVcmhTalhoeEFIU2JNc3BTX0VyY2EzclFPM0NwWVpxczBkS1RLaWp5Q2F0LWJDRmw1RnpNN1lybQ?oc=5",
+   "fecha": "2026-12-02T08:00:00+00:00",
+   "comuna": "Iquique",
+   "region": "Tarapacá",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Turista sufre heridas en el rostro tras ataque de perro de una jauría en playa de San Juan de la Costa",
+   "medio": "BioBioChile",
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPWTN6eG1RcDhXSnZhUW9IeUtuZkpYMWZ0R1paYlNUejItSmUzNHVMZG41UFlwN012UUxVUmxhUFQzZXNQTXBsWk1vUmJJakFNZmdLOVNOUDg2N1E3cm5pUWdZajBLUy1Yc0ozcFFJR1JZcVdoU3FiM1d1dmtZeHZFV2lYUzJuNXNER3VpcG1LbXpRZ0hwYzR1c3NRRkRUZWtUdFJpRDBCVWNqRVVNeDZyMWo0MXNRaEZlUjVUS21QdUd4VmlldlRzWE5GV1JlalhKYmdzamFyOGhLX2xtYXJVYmhJcU0yTzh1ZXFxTFFkV096VFRYaHRtdXN0Qi1zMTNpTzNFa0hkN1ZjY1Bwdzl0YUFB?oc=5",
+   "fecha": "2026-12-02T08:00:00+00:00",
+   "comuna": "San Juan de la Costa",
+   "region": "Los Lagos",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Pese a prohibición: Instalan campamento en plena playa Los Metales de Antofagasta",
+   "medio": "Mega.cl",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdnk4QlpMa2FBYThNTzNwNGlDY0pPcTFLbnNrMHZRb3pGd1EwcmpWLTBncElCSGhrN3BWaUhIV2pQS1E1OTZFOUlickM5Q012Zi1IU0RjOExMb3JBQWEyZFF0cXJFeGZiZnZwVklmSkxZczhjSmtOdmpXRm1GRTdLeHZGVUxQVzd3VzJvT2F6SWJ5NXJrZlJRYTU3NWNaVjgzbTRCTWpyWWxZd25v0gGyAUFVX3lxTE1sa2lBRlZJLURENWVrMUpqeGhyS0NFOXoyVGVxV1J3OUYtQ3RGWFBNcjl6THBsaHlQa3ozcURvVXBHbG5xNjFQWVJaRk5QYnFHcUdVRC1jTXFNVjBDTk9PWkg3UmdYR0FxTEpNeThFV1o3bFRNbHlPT0ZSN2k4akxpM0ZjcEtQZERoZ3F6My1KN1ZlN1o1bG1wVzR3VlRIWGx0dWZXSWtwR0ZfWTN1QXZIeHc?oc=5",
+   "fecha": "2026-12-01T08:00:00+00:00",
+   "comuna": "Antofagasta",
+   "region": "Antofagasta",
+   "playas": [
+    "antofagasta-los-metales"
+   ],
+   "cierre": true
+  },
+  {
+   "titulo": "Carpas se toman playa Los Metales de Antofagasta: Armada ordena desalojo y ciudadanos exigen mayor fiscalización.",
+   "medio": "El Nortero",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPREhhMWw0eHpzMHNWZmJfVFBvZUR1TFFVNWhJLXdiRlhwNHhNY3V5YjJwT0RNQy1TUnpfYnlhVDdSTVE3VlZXYXdwLU9rQTIyc1huUEVmbHFNb1NIZlFfQzV0SHRMcHh4U0JwM0pvZUJyeFJKdjhIZXFuRVZSb3pCSjhCd2ZneDNLLWNicnVldkc4a3hEdTBybUNvQmhUYW05TzBWbENwd0dCbjdyMmw2UHRCaF9wR2ZGRGY2SmhaVEVYb3M?oc=5",
+   "fecha": "2026-12-01T08:00:00+00:00",
+   "comuna": "Antofagasta",
+   "region": "Antofagasta",
+   "playas": [
+    "antofagasta-los-metales"
+   ],
    "cierre": false
   },
   {
@@ -844,6 +2727,18 @@
    "cierre": false
   },
   {
+   "titulo": "Construcciones ilegales en playa Ramuntcho: municipio de Hualpén advierte demolición de cuatro estructuras",
+   "medio": "Canal 9 Bío Bío Televisión",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZVBnYm45TlB2cjhmdl9HSUN5WFJfemM5NG1pOWNqeTl4RWpjZ2U4YWpZMm1LaHhIWExWTThwc2tJZl9ISzQ4d3d0UkVyQVgyTXdkQVJUMDliUURYRlRUdWJwNGVwd0RlNGhvMGdiQ2FtVFNVRlFMU3pPcUtMc0lwaTd6d0R2TU13VkUycmRjM1hKTWtCbmNxcmd3QUJKamVQUXZCeTdRcmVLM2U5ZExaa1hFcEVLbTliQXhRUjZuZXg0Tl9Pdk9CVW94UHJ2MFoxcVJhcmJ4ZjVkRkI5czJ4d2pn?oc=5",
+   "fecha": "2026-12-01T08:00:00+00:00",
+   "comuna": "Hualpén",
+   "region": "Biobío",
+   "playas": [
+    "hualpen-ramuntcho"
+   ],
+   "cierre": false
+  },
+  {
    "titulo": "Puerto de Valparaíso inicia evaluación ambiental de su futuro muelle preferente para cruceros: También incluye una nueva playa",
    "medio": "Meganoticias",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPU0FDT0xCT2RYR19mdUhCY0lNaVQtVk5UM2VJQVY3YXRKYVJnckFrQjBvUFVUel9xdmNoZnNPR1F0QjUtTFZaZnR4c0x6Z0wwWUllblczU19vcENMcHpSTnI5aTZOdV9DQlVzVEFnQ1MtMFQwcVFIR3hXbU5PU3prVzFrTXRTbF9mZ28wQnY3WTBpSVNrR25GZWs3ZEtEVkRENUlTX0g4YS1LN1VPWUpfWWZQYndPQXlfeWJ5V1dfeTNxZjNlRjN3Z19WbVVoZkJGYlNkT3lNX3dGWFFldE5r0gHkAUFVX3lxTE5yZUtPUTNZdC1hdU5KWGkzTjFvTTlDSjdmOGVGNlNxRGNkYlFXVnlCSExYbnhhNDlkLV9LSU9vcXpwR01nQ093Zmk2SS1GX19RTXhlWXk2SXlKblZqRVktNG9uMkd3bGJOR0hYLUdlX2prcUl1TkdQN3RleXlEVWRzQkYxSFdNblZ2YlhXOTVjV1VHNFpRSjhHem9qMEpLcDBCQ2pIS0x6aktCX2ZCeHRCcHR5MmF4WFpiaEdQWmJCQjBXcUdkR1djZkZxWEl6WHhmRHZmVThpQnlQU1JkZ2g0TDZtag?oc=5",
@@ -876,6 +2771,16 @@
    "cierre": false
   },
   {
+   "titulo": "Marejadas desde Arica al golfo de Arauco: los días y horarios de mayor oleaje",
+   "medio": "TVN",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOEpoVGNsZTNzZzdhY3JfeExmaldta3NpTy1iMGh2NnV3VV9MTEx5cFc0VWl5alY4NDNDYXNYQ0RaQlQ3Z3pzUDl3WWg2TUU0V2FIUU9xcGRiMDhEQWxseFQ0ai1HU0JlS0drT0hOOU5lQjRkcDJvdFdmU1Vab3NIcjQxV0xEMVNNQjdIY19rSFTSAZYBQVVfeXFMTjJSWjAyTzVQRDZ1RVhyWUhuU1c0Qm4yZ1k1V2NMUVBEOEloX2RLT1N5NGhUNTNuS1VzZlhyd1VPRlRNaXBTNzh4NWNFZi1HLWtqaXZORTU2UVBCWmc0bmJpa204dDBSRFRraXA4enpBTVRGQzdqQlNtSFoxVWxNMDFkRE9YalZzTy1hcndMTHlBd3QyOTRR?oc=5",
+   "fecha": "2026-11-30T08:00:00+00:00",
+   "comuna": "Arica",
+   "region": "Arica y Parinacota",
+   "playas": [],
+   "cierre": false
+  },
+  {
    "titulo": "Hallan cadáver de hombre en roqueríos de Playa Chica de Cartagena",
    "medio": "BioBioChile",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTTBsQV9VTE4tTzRKQUY1LUo5R01fMUdndUd6dFU0QzIxN3ViWmNZSG5reXB2T3FMVkRkeVpjQXdfTDJ3ZEJSSzdXRkh6RkNMSTNmUnhjUlFHYUJJVmNpSWhPVWVSNkNvc2ozTlZDM2todkctUWRrTDZNTUJZRC1BR2c5LW5XNnE4SW5ac3V3aFlmNnZ1eTIwNFZvUWx0bWZmUGtHbWR3VTFxbFU2dWJCY3VGRVNfTm0zQjdhOHd5aDVMNGxHRFhmTmFNLV9sNmZPX3N5Qi1QSUgwMWRIMjdseFFB?oc=5",
@@ -885,6 +2790,28 @@
    "playas": [
     "cartagena-playa-chica"
    ],
+   "cierre": false
+  },
+  {
+   "titulo": "Tras denuncias de “toma” en playa Ramuntcho de Hualpén: emprendedores explican polémicas construcciones",
+   "medio": "Chilevisión",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOYmk0eF9uTEdSclFUeFhpOE9uNE51YzlLMGtFTlJkdzB6YjgzN2RjT1ZMZlRIQmVpV0xMZ1h0S25hU1JYZkFhVnpubGJWNjA5RjhIUmFVbjFsTkxvb2pGNDhBMlF6a1I4S0ZLTGtmaVl5dmpiTFNqOWVGcXU0WmUyWWV3S2luMmdubUFKUElsN2kxTWlFME1VYW1FT0ZfRHFycTRfSTVzQVR0MTRDaVJ0SE05UFp3Um1DVG83T3JwOVhONWh2OGdabEpIbXl0b0FZRTh2RTl2Z0RmY19HYXpwa1R0WkNBaTduQjRIRGdn?oc=5",
+   "fecha": "2026-11-30T08:00:00+00:00",
+   "comuna": "Hualpén",
+   "region": "Biobío",
+   "playas": [
+    "hualpen-ramuntcho"
+   ],
+   "cierre": false
+  },
+  {
+   "titulo": "Polémica por construcciones sin permiso en playa de Hualpén: Municipio advirtió demolición",
+   "medio": "Chilevisión",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRTlabmE3MGJqR1oyeWgtSmMteC0zNTd4UUxkZ0gwSzd2NDNFSVdKQWZXb1pldUtwdjlncUN4cjhITndVUXg2MVVNbWoyZG1MVm9iUElLUG9GanpTZ2NrS2xua25FcXZETXg2T1ZBZnAwekh2dDgyUkNpcHJvZGhjTUl4VklnNXljdVBEZDJ2R09pdmVlUnQ3VGJRSjBlV3U4ZEtpOUhyN3BZYUZPTUtTUzF3S0FBNXVsLVk1ejlUTFZkRFZoRTNnSzFGTHdDaFE?oc=5",
+   "fecha": "2026-11-30T08:00:00+00:00",
+   "comuna": "Hualpén",
+   "region": "Biobío",
+   "playas": [],
    "cierre": false
   },
   {
@@ -908,12 +2835,64 @@
    "cierre": false
   },
   {
+   "titulo": "Pichilemu: Barco Tronador 2.000, que encalló en playa La Pancora dio triunfo nuevamente a David “Catunga” González en Carros Alegóricos",
+   "medio": "PichilemuNews -",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNTmlXck16OGVTYW5QeDBMSmpFSE9LZ2RVWWdCQzRmdWdPTDRZNjdTRG1ueDdxeC05SUFMaUs3SDZrdEEwLWFrd1FLMWF0UlRnRnN3SjF6TEtKVmVsN0dIeFJHOWlvcjFWdEQ2YjY5cWw2NUppT25ZdTNtRURVSWtjVXVQRVV6eUk2UHFOaVM5dWZkZG1IY0plQmROV210YVMwSEp1UWV1Mkc0MDVoTnBROGVDYVNJWDNYUlMzeVo0WjgwU3pnREhscGNucm0yN3BWa3hMel9UT180MktONGxlUVB4WlhWXzJFbmJ3UUVBaXpsSzdIbXVGMy14YlVCaTd1ZFg5RnN1bHBGdmZKUHBReQ?oc=5",
+   "fecha": "2026-11-30T08:00:00+00:00",
+   "comuna": "Pichilemu",
+   "region": "O'Higgins",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "¡El título se quedó en casa! Politécnico Diego Portales se coronó campeón del Primer Nacional Escolar de Fútbol Playa Sub-17 en Tocopilla",
+   "medio": "AntofagastaAlDia.cl",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNN1VwMXBzbGFLcmNSQUoteVVGcWR6Sl9NRnBNM0FBNmRhdnNqU09BQWxxY2NLUnBBZ2pON0dHdVZmZWg3YnhKSE1PY0dBRUVNSXpLTTQwV0NmOTJ0S2pxOHZQVW92RFMxMm0zMHhVdzNCMDJzNmFxUnlvTzQwbV91akt1cjNOUFhZS28wanQzRzViWlEzS3JYRlR3TDlwVlhOaWZlbFNhMU9HWHBtZFZWUHhxX1I4M083eXZCaHVFVHJkZ3NxNDU0dTU1XzZvVG5jYms3a3BYbVNmb05MZVFXTlY1VUExcVc0REY0R19fYmdTWVVYSmJN?oc=5",
+   "fecha": "2026-11-30T08:00:00+00:00",
+   "comuna": "Tocopilla",
+   "region": "Antofagasta",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Playa Blanca de Coronel abrirá la temporada de verano de toda la región el 16 de diciembre",
+   "medio": "Canal 9 Bío Bío Televisión",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcHpEYkxERW8xM1Q3SmdHbkEwRElrNVlPUlNWSGp2THJlb3g0MVNIazFQeFRMNHZWdWN5ZE4xRjBzYUI1OUdyVktBUkNfYjBUYkRUQkdvQ1FxMml2a0RZZWVOTjNNNVc2dVJ3QVBlZVo0bVdZQlNOUC1KZ3hGY0RTS0psMDNYbjkxb0RaOGdUMDlXQ25BTXF4TFR6c3lCcGVOTzNhNmFoSEp1Ump2aElHTW41M0lDQkg1RmY1UVpFZzhIb0FHam1ZT2o5UVFNZw?oc=5",
+   "fecha": "2026-11-29T08:00:00+00:00",
+   "comuna": "Coronel",
+   "region": "Biobío",
+   "playas": [
+    "coronel-playa-blanca-norte"
+   ],
+   "cierre": false
+  },
+  {
    "titulo": "Encuentran a una persona sin vida en playa de La Serena",
    "medio": "Mi Radio",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaDB5em9BdmJ6ejVoeG5kMWlTVjlvaFhHTDczZ2JOYkFwUG1od3lTN2taZ1hwSFFvdkNtUFI2bDkxTWVGcC1JLVJ6ZHF4T3hmZm1ndmRTOG5jbEQwbUJ4YTE4bHJzOW9CWWdUc3E5aUV4MmdtMWk5eE5MQWtsaGJWU3hXeFI5X2NEOGY4QzFzb3I0NEp5U05n?oc=5",
    "fecha": "2026-11-29T08:00:00+00:00",
    "comuna": "La Serena",
    "region": "Coquimbo",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Habilitan nuevamente el baño en Bahía Mansa y Caleta Cóndor tras ausencia de fragata portuguesa",
+   "medio": "Diario de Osorno",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORVlLNTgyOWE0NXpuQ2JqYTdKQ2tvbkZ1Q0ltWlgxVEtjeGE5OXc2UTdNUVlWVjdQVnhTX2s2TVVqY201SEYzSDIzZTRxZEw2LU5Yeng2aWdQOERuSjY5SjhmQTVoUXJDQ0ZFOFNGRy1WcG1YS1hTLWhoSHNJeURKbnpTX2VpeWVYS0NNekhyUFIzdTlIaDZfTlFod2xRRGlYb3dWWjA5cFA1SnVjUUoxeVhRNHY3ajFuck5oNlR1c1ZLdHhPbmZOd2Nrendab3I4YlhUSGxBSmNjak1QNDdsbw?oc=5",
+   "fecha": "2026-11-29T08:00:00+00:00",
+   "comuna": "San Juan de la Costa",
+   "region": "Los Lagos",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Alzan restricción por Fragata Portuguesa en Bahía Mansa y Caleta Cóndor",
+   "medio": "Paislobo Prensa",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03MWFpeUF6OTE0YjZHQ1l0TzdJV2ZDd3F0MUFILXhLNzBUcUhtS1RrT0Rla3NZMk5FdGRxWmZVSGRjRjFLR2dEMjB6TE1nNmRRNkhkY05QaVZQaldrU3VYcFhJdFlGVzJoTUZGbG03UHJ3eVk3?oc=5",
+   "fecha": "2026-11-29T08:00:00+00:00",
+   "comuna": "San Juan de la Costa",
+   "region": "Los Lagos",
    "playas": [],
    "cierre": false
   },
@@ -964,6 +2943,28 @@
    "cierre": false
   },
   {
+   "titulo": "Bañistas solicitan adelantar la presencia de salvavidas en playas de Antofagasta",
+   "medio": "24horas",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUExWaU1uUnZiUGxTc3o1bk1NY01sSXVBM0tBLVVyVXdKUlFkYXJXNHp2aG5NT3JvXzBkeEYtay10WFI1UHp1OXNORmtQYThKS2JTb0NJRGtfdHFsaXFtQkVnM3ZnMzBzM2c0TXF2TFhxZ0M5QmJ1OWxET2NfRkd3RmpHbnF3c3EwU0wxTVNlMkc1dHNNZEdSRDgzbW05MlUyanJxY1hvZXR1emJZQVNPZndvaUNyaFFKSW9mV3NjYmY?oc=5",
+   "fecha": "2026-11-27T08:00:00+00:00",
+   "comuna": "Antofagasta",
+   "region": "Antofagasta",
+   "playas": [],
+   "cierre": false
+  },
+  {
+   "titulo": "Caldera: Incendio afecta a dos viviendas en Playa Rodillo",
+   "medio": "Medio digital El Zorro Nortino",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLXpyUmZXWF92YWpVaEZ1cjBobUQyZzI5TzdoczZTcE5KU2ZhZ2xHbV9SUzFfbnRaYnZBV09jdUxXWjVQTHNpMlVwWFozUi1WazZXYzAzczZldThtWnhMcnVoMXpWb2NSYjY0OGV4SkwtVk5XNHNVTy1zQ1pZLWk5a1ZBY0F0b3ZjRzJOVlhVSHBTZWZIdWpvckRIemktM0U?oc=5",
+   "fecha": "2026-11-27T08:00:00+00:00",
+   "comuna": "Caldera",
+   "region": "Atacama",
+   "playas": [
+    "caldera-rodillo"
+   ],
+   "cierre": false
+  },
+  {
    "titulo": "\"El mar se la llevó\": Playa Socos de Tongoy perdió gran parte de su arena y esperan recuperarla para esta fecha",
    "medio": "Megatiempo",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBtRVlTcC1QSUQ3aGEyTlZRQzNEajZJWkQ1NnJkVUsxRGtsMGh1elJmUGZ6ZU1EZWhCMFJwN0FQLUFTWjQ4alYwV1ZFUFVwcExNMTZYMWp2aldTR2JsaTNSbk40SHdvMHdPZWlJWWU1RmF3cmtaUklB?oc=5",
@@ -1002,6 +3003,28 @@
    "region": "Coquimbo",
    "playas": [],
    "cierre": false
+  },
+  {
+   "titulo": "Despliegue municipal en playa La Trinchera da vida al encuentro de aniversario de las personas mayores de Curepto",
+   "medio": "El Maule Informa",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcTdUbUlodVlqcnRqckllYThaWHhfTkNUbzlUMFBFaHVQNXlsZzRjQWtVcWVDaXkxVHFIVnVlTW9hbXhDSTRyaTRpZkpiYmREa25VXzFFQ2V5ZDF1NE9fU21sdjA0dDNFSmNoSDZWZG84OV9GejdCeFhwdzNiV3M1V0sxdXQ0YjdVazdJQkh6aEVmYlBlbTNaQm10Vl9PRzgwQ1FZUUlsUUp4dGh2UWhpZHJ0cmwxNE1yMVFSVFJsWFA5c2U3ZDlmckNqNnplNFdER2hJdmRCcw?oc=5",
+   "fecha": "2026-11-27T08:00:00+00:00",
+   "comuna": "Curepto",
+   "region": "Maule",
+   "playas": [
+    "curepto-la-trinchera"
+   ],
+   "cierre": false
+  },
+  {
+   "titulo": "Capitanías de Puerto avanzan en entrega de permisos para acampar en playas de Iquique: solicitudes en Patache cierran el 30 de noviembre",
+   "medio": "Radio Paulina",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQYnVNNUFTVC15SnhqLWZuN2prYTg0VnM2SVhVWEpOZ1hmbjJ4MDlSNDcyeXhsUTNXSmRpdTJ6UUlFdVQ1Qkt4Y1dOX3NIcExFNWtNemVZeTgzOFFfVTVOOG9PYUlCaWhudG9MN3lqeEJZTHMtRDRrbTd5NHhmT3JTel9raE1YNXRaWnZrZm1qVXNCUVh3R2JiTTJKVWozT3FJbWZpWHJTUVJNS3htMXNyZEJJdDNSWEhxZHJJZlNNTUtULVlVSXpiRS1tdnBMQ2RtMW5GSkxDcXZwQ3c0MTExNFNRcm1reVd0UnFjUTNhMjdoMHJCTGR4WFdxQ3VTUG4w?oc=5",
+   "fecha": "2026-11-27T08:00:00+00:00",
+   "comuna": "Iquique",
+   "region": "Tarapacá",
+   "playas": [],
+   "cierre": true
   }
  ]
 }

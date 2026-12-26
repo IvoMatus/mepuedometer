@@ -22,14 +22,14 @@ DIRECTEMAR = "https://www.directemar.cl"
 METEO = "https://meteoarmada.directemar.cl/"
 
 # Hay otra Cartagena (Colombia, España), otro Santo Domingo y otro San Antonio.
-EXTRANJERO = re.compile(r"\b(colombia|indias|espana|murcia|dominicana|caribe|texas|ecuador)\b")
+EXTRANJERO = re.compile(r"\b(colombia|indias|espana|murcia|dominicana|caribe|texas|ecuador|cuba|peru|mexico)\b")
 TEMA = re.compile(r"\b(playas?|banistas?|balnearios?|marejadas?|fragatas?|salvavidas|ahogad\w+|inmersion)\b")
 CIERRE = re.compile(r"\b(prohib\w+|cierr\w+|cerrad\w+|fragatas?|coliformes|contaminacion|no (estaran )?aptas?)\b")
 # Un titular puede cerrar una playa y reabrir otra: si hay cierre explícito, manda el cierre.
 CIERRE_ACTIVO = re.compile(r"\b(prohiben?|prohibido|prohibiran|cierran?|amplian?|suman?|suben|mantienen?|decretan?)\b")
 # Prohibiciones que no son de baño
 OTRA_COSA = re.compile(r"\b(vehiculos?|autos?|comercio|cocheros|carpas)\b")
-REAPERTURA = re.compile(r"\b(alzan?|levantan?|reabren?|rehabilitan?)\b")
+REAPERTURA = re.compile(r"\b(alzan?|levantan?|reabren?|habilitan?|rehabilitan?)\b")
 
 # Localidades que los titulares nombran en vez de la comuna.
 ALIAS = {
@@ -38,7 +38,21 @@ ALIAS = {
     "Casablanca": ["Quintay"],
     "Coquimbo": ["Tongoy", "Guanaqueros", "Totoralillo"],
     "La Higuera": ["Punta de Choros"],
+    "Isla de Pascua": ["Rapa Nui", "Hanga Roa"],
+    "Navidad": ["Matanzas", "comuna de Navidad"],
+    "Caldera": ["Bahía Inglesa"],
+    "Paredones": ["Bucalemu"],
+    "Licantén": ["Iloca"],
+    "Pelluhue": ["Curanipe"],
+    "Arauco": ["Laraquete"],
+    "Pucón": ["Caburgua"],
+    "Valdivia": ["Niebla"],
+    "Mariquina": ["Mehuín"],
+    "San Juan de la Costa": ["Maicolpué", "Pucatrihue", "Bahía Mansa"],
+    "Saavedra": ["Puerto Saavedra"],
 }
+# Palabras corrientes: solo cuentan sus alias ("Navidad en la playa" no es la comuna)
+AMBIGUAS = {"Navidad"}
 
 
 def norm(s):
@@ -63,6 +77,17 @@ def playas():
     return [{**p, "region": r["region"]} for r in json.loads((DATA / "playas.json").read_text()) for p in r["playas"]]
 
 
+def nombres_de(comuna):
+    return ([] if comuna in AMBIGUAS else [comuna]) + ALIAS.get(comuna, [])
+
+
+def region_re(region, comunas):
+    """Los titulares dicen "playas del Biobío", pero "Valparaíso" a secas es la comuna."""
+    r = re.sub("^la ", "", norm(region))
+    prefijo = r"region del? (la )?" if region in comunas or region == "Arica y Parinacota" else ""
+    return rf"\b{prefijo}{r}\b" + (r"|\blitoral central\b" if region == "Valparaíso" else "")
+
+
 def es_cierre(t):
     if OTRA_COSA.search(t) and not re.search(r"\bbano\b|\bfragata", t):
         return False
@@ -78,10 +103,10 @@ def clasificar(titulo, url_medio, comuna, region, lista):
         return None
     if comuna:
         # "Región de Valparaíso" no es la comuna de Valparaíso
-        sin_region = re.sub(rf"\bregion de {norm(region)}\b", "", t)
-        if not any(re.search(rf"\b{norm(c)}\b", sin_region) for c in [comuna, *ALIAS.get(comuna, [])]):
+        sin_region = re.sub(rf"\bregion del? {norm(region)}\b", "", t)
+        if not any(re.search(rf"\b{norm(c)}\b", sin_region) for c in nombres_de(comuna)):
             return None
-    if not comuna and not re.search(rf"\bregion de {norm(region)}\b|\blitoral central\b", t):
+    if not comuna and not re.search(region_re(region, {p["comuna"] for p in lista}), t):
         return None
     ids = []
     for p in lista:
@@ -97,8 +122,8 @@ def clasificar(titulo, url_medio, comuna, region, lista):
 def noticias():
     lista = playas()
     zonas = sorted({(p["comuna"], p["region"]) for p in lista})
-    busquedas = [("playa (" + " OR ".join(f'"{x}"' for x in [c, *ALIAS.get(c, [])]) + ") when:30d", c, r) for c, r in zonas]
-    busquedas += [(f'playas prohibición baño "Región de {r}" when:14d', None, r) for r in sorted({r for _, r in zonas})]
+    busquedas = [("playa (" + " OR ".join(f'"{x}"' for x in nombres_de(c)) + ") when:30d", c, r) for c, r in zonas]
+    busquedas += [(f'playas prohibición baño "{r}" when:14d', None, r) for r in sorted({r for _, r in zonas})]
     out = {}
     def bajar(b):
         return get("https://news.google.com/rss/search?" + urlencode(
@@ -161,7 +186,7 @@ def clave(url, texto):
 
 
 def resoluciones():
-    cargadas = {clave(r["url"], r["numero"]) for r in json.loads((DATA / "playas.json").read_text())}
+    cargadas = {clave(r["url"], r.get("numeroListado", r["numero"])) for r in json.loads((DATA / "playas.json").read_text())}
     base = DIRECTEMAR + "/directemar/site/tax/port/fid_adjunto/taxport_34___%d.html"
     primera = get(base % 1)
     total = max(map(int, re.findall(r"taxport_34___(\d+)\.html", primera)), default=1)
@@ -193,6 +218,10 @@ def test():
     assert es_cierre(norm("Playas de La Serena no estarán aptas para el baño"))
     assert not es_cierre(norm("Tongoy: prohibirán comercio y vehículos en las playas"))
     assert clasificar("Balean a hombre en Playa Ancha de Valparaíso", cl, "Valparaíso", V, L) is None
+    B = [{"id": "x", "nombre": "Lenga", "comuna": "Hualpén"}]
+    assert clasificar("Fragata portuguesa: ocho comunas del Biobío con prohibición de baño", cl, None, "Biobío", B)["cierre"]
+    assert clasificar("Playas llenas en Navidad", cl, "Navidad", "O'Higgins", B) is None
+    assert clasificar("Rescate en playa de Matanzas", cl, "Navidad", "O'Higgins", B)
     R = [{"id": "r1", "nombre": "Reñaca (sector 1)", "comuna": "Viña del Mar"},
          {"id": "ap", "nombre": "Arturo Prat / Del Deporte", "comuna": "Viña del Mar"}]
     assert clasificar("Cierran playa de Reñaca", cl, "Viña del Mar", V, R)["playas"] == ["r1"]

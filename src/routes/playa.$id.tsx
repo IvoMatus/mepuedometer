@@ -1,6 +1,6 @@
 import { Link, createFileRoute, notFound } from '@tanstack/react-router'
 import { Bandera, ListaNoticias, Marejadas } from '#/components'
-import { enTemporada, fechaLarga, hoyEnChile, noticiasDe, playas, posiblesCierres } from '#/lib/playas'
+import { enTemporada, fechaLarga, hoyEnChile, nombreRegion, noticiasDe, playas, posiblesCierres } from '#/lib/playas'
 
 export const Route = createFileRoute('/playa/$id')({
   loader: ({ params }) => {
@@ -38,7 +38,10 @@ function Ficha() {
       </Link>
       <h1 className="mt-4 text-4xl font-extrabold tracking-tight sm:text-5xl">{playa.nombre}</h1>
       <p className="mt-1 text-lg">
-        {playa.comuna}, Región de {resolucion.region}
+        {playa.comuna},{' '}
+        <Link to="/" search={{ region: resolucion.region }} className="underline">
+          {nombreRegion(resolucion.region)}
+        </Link>
       </p>
 
       <div className="mt-8 grid gap-12 lg:grid-cols-[1fr_18rem]">
@@ -54,7 +57,7 @@ function Ficha() {
               <ListaNoticias items={cierres.slice(0, 5)} />
             </section>
           )}
-          <Marejadas />
+          {!resolucion.lago && <Marejadas />}
 
           <dl className="grid gap-4 sm:grid-cols-2">
             <div>
@@ -83,6 +86,7 @@ function Ficha() {
               </dd>
             </div>
           </dl>
+          {resolucion.nota && <p className="text-sm">{resolucion.nota}</p>}
         </div>
 
         <aside>

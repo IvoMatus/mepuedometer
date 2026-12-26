@@ -24,10 +24,39 @@ export type Aviso = { titulo: string; zona: string; fecha: string; url: string }
 export const noticias = noticiasJson.items as Noticia[]
 export const avisos = avisosJson.items as Aviso[]
 export const avisosActualizado = avisosJson.actualizado
-export const playas = resoluciones.flatMap(({ playas, ...resolucion }) =>
+
+type Resolucion = {
+  numero: string
+  capitania: string
+  fecha: string
+  desde: string
+  hasta: string
+  region: string
+  revisado: boolean
+  url: string
+  /** Lo que la resolución no dice y tuvimos que deducir. Se muestra en la ficha. */
+  nota?: string
+  /** Número con que la publica Directemar, cuando no calza con el del PDF. */
+  numeroListado?: string
+  /** Jurisdicción solo de lagos: no le afectan fragatas portuguesas ni marejadas. */
+  lago?: boolean
+  playas: Playa[]
+}
+export const playas = (resoluciones as Resolucion[]).flatMap(({ playas, ...resolucion }) =>
   playas.map((p) => ({ ...p, resolucion })),
 )
 export const hayDatosSinRevisar = resoluciones.some((r) => !r.revisado)
+
+/** De norte a sur. */
+const ORDEN = [
+  'Arica y Parinacota', 'Tarapacá', 'Antofagasta', 'Atacama', 'Coquimbo', 'Valparaíso', "O'Higgins",
+  'Maule', 'Biobío', 'La Araucanía', 'Los Ríos', 'Los Lagos', 'Aysén', 'Magallanes',
+]
+export const regiones = ORDEN.map((nombre) => {
+  const suyas = playas.filter((p) => p.resolucion.region === nombre)
+  return { nombre, total: suyas.length, aptas: suyas.filter((p) => p.apta).length }
+})
+export const nombreRegion = (r: string) => `Región ${r === 'Biobío' || r === 'Maule' ? 'del' : 'de'} ${r}`
 
 export const hoyEnChile = () =>
   new Date().toLocaleDateString('sv-SE', { timeZone: 'America/Santiago' })
@@ -75,6 +104,7 @@ export function posiblesCierres(p: (typeof playas)[number], hoy: string) {
     noticias.filter(
       (n) =>
         n.cierre &&
+        !(p.resolucion.lago && /fragata|marejada/i.test(n.titulo)) &&
         Date.parse(n.fecha) >= limite &&
         (n.comuna === null ? n.region === p.resolucion.region : comunas.has(n.comuna)),
     ),

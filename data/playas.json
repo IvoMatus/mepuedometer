@@ -1031,5 +1031,5170 @@
     "salvavidas": null
    }
   ]
+ },
+ {
+  "numero": "C.P. ARI. Ord. N° 12250/03",
+  "capitania": "Arica",
+  "fecha": "2026-12-11",
+  "desde": "2026-12-10",
+  "hasta": "2027-03-15",
+  "region": "Arica y Parinacota",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20261116/20261116072116/1225003111226c_p_ari.pdf",
+  "numeroListado": "12250/02",
+  "playas": [
+   {
+    "id": "arica-el-laucho",
+    "nombre": "El Laucho",
+    "comuna": "Arica",
+    "apta": true,
+    "salvavidas": 5
+   },
+   {
+    "id": "arica-la-lisera",
+    "nombre": "La Lisera",
+    "comuna": "Arica",
+    "apta": true,
+    "salvavidas": 8
+   },
+   {
+    "id": "arica-chinchorro",
+    "nombre": "Chinchorro",
+    "comuna": "Arica",
+    "apta": true,
+    "salvavidas": 8
+   },
+   {
+    "id": "arica-corazones",
+    "nombre": "Corazones",
+    "comuna": "Arica",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "arica-la-capilla",
+    "nombre": "La Capilla",
+    "comuna": "Arica",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "arica-el-planchon",
+    "nombre": "El Planchón",
+    "comuna": "Arica",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "arica-arenillas-negras",
+    "nombre": "Arenillas Negras",
+    "comuna": "Arica",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "arica-brava",
+    "nombre": "Brava",
+    "comuna": "Arica",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "arica-miramar",
+    "nombre": "Miramar",
+    "comuna": "Arica",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "arica-las-machas",
+    "nombre": "Las Machas",
+    "comuna": "Arica",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "arica-caleta-vitor",
+    "nombre": "Caleta Vítor",
+    "comuna": "Arica",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "arica-caleta-camarones",
+    "nombre": "Caleta Camarones",
+    "comuna": "Arica",
+    "apta": false,
+    "salvavidas": null
+   }
+  ]
+ },
+ {
+  "numero": "C.P. IQUE. Ord. N° 12250/03",
+  "capitania": "Iquique",
+  "fecha": "2026-11-30",
+  "desde": "2026-12-01",
+  "hasta": "2027-03-15",
+  "region": "Tarapacá",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20260420/20260420160113/cp_iqueord_1225003vrs.pdf",
+  "nota": "La resolución no indica la comuna de cada playa: la asignamos nosotros.",
+  "playas": [
+   {
+    "id": "iquique-cavancha",
+    "nombre": "Cavancha",
+    "comuna": "Iquique",
+    "apta": true,
+    "salvavidas": 30
+   },
+   {
+    "id": "iquique-marinero-desconocido",
+    "nombre": "Marinero Desconocido",
+    "comuna": "Iquique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "iquique-el-colorado",
+    "nombre": "El Colorado",
+    "comuna": "Iquique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "iquique-bellavista",
+    "nombre": "Bellavista",
+    "comuna": "Iquique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "iquique-el-fraile",
+    "nombre": "El Fraile",
+    "comuna": "Iquique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "iquique-las-urracas",
+    "nombre": "Las Urracas",
+    "comuna": "Iquique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "iquique-saladero",
+    "nombre": "Saladero",
+    "comuna": "Iquique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "iquique-poza-de-los-caballos",
+    "nombre": "Poza de los Caballos",
+    "comuna": "Iquique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "iquique-buque-varado",
+    "nombre": "Buque Varado",
+    "comuna": "Iquique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "iquique-brava",
+    "nombre": "Brava",
+    "comuna": "Iquique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "iquique-primeras-piedras",
+    "nombre": "Primeras Piedras",
+    "comuna": "Iquique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "iquique-huayquique",
+    "nombre": "Huayquique",
+    "comuna": "Iquique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "iquique-tres-islas",
+    "nombre": "Tres Islas",
+    "comuna": "Iquique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "iquique-blanca",
+    "nombre": "Blanca",
+    "comuna": "Iquique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "iquique-lobitos",
+    "nombre": "Lobitos",
+    "comuna": "Iquique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "iquique-los-verdes",
+    "nombre": "Los Verdes",
+    "comuna": "Iquique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "iquique-palo-buque",
+    "nombre": "Palo Buque",
+    "comuna": "Iquique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "iquique-punta-gruesa",
+    "nombre": "Punta Gruesa",
+    "comuna": "Iquique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "iquique-folker",
+    "nombre": "Folker",
+    "comuna": "Iquique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "iquique-quintero",
+    "nombre": "Quintero",
+    "comuna": "Iquique",
+    "apta": false,
+    "salvavidas": null
+   }
+  ]
+ },
+ {
+  "numero": "C.P. PAT. Ord. N° 12250/02",
+  "capitania": "Patache",
+  "fecha": "2026-12-16",
+  "desde": "2026-12-15",
+  "hasta": "2027-03-15",
+  "region": "Tarapacá",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20261221/20261221080253/1225002161226c_p_pat.pdf",
+  "nota": "La resolución no indica la comuna de cada playa: la asignamos nosotros.",
+  "playas": [
+   {
+    "id": "iquique-balneario-chanavayita",
+    "nombre": "Balneario Chanavayita",
+    "comuna": "Iquique",
+    "apta": true,
+    "salvavidas": 2
+   },
+   {
+    "id": "iquique-najo",
+    "nombre": "Ñajo",
+    "comuna": "Iquique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "iquique-caramucho",
+    "nombre": "Caramucho",
+    "comuna": "Iquique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "iquique-yape",
+    "nombre": "Yape",
+    "comuna": "Iquique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "iquique-chanavayita-zona-de-quinchos",
+    "nombre": "Chanavayita (zona de quinchos)",
+    "comuna": "Iquique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "iquique-canamo",
+    "nombre": "Cáñamo",
+    "comuna": "Iquique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "iquique-la-sal",
+    "nombre": "La Sal",
+    "comuna": "Iquique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "iquique-chauca",
+    "nombre": "Chauca",
+    "comuna": "Iquique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "iquique-el-aguila",
+    "nombre": "El Águila",
+    "comuna": "Iquique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "iquique-canasto",
+    "nombre": "Canasto",
+    "comuna": "Iquique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "iquique-chanavaya",
+    "nombre": "Chanavaya",
+    "comuna": "Iquique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "iquique-rio-seco",
+    "nombre": "Río Seco",
+    "comuna": "Iquique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "iquique-la-pescadora",
+    "nombre": "La Pescadora",
+    "comuna": "Iquique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "iquique-san-marcos",
+    "nombre": "San Marcos",
+    "comuna": "Iquique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "iquique-ike-ike",
+    "nombre": "Ike Ike",
+    "comuna": "Iquique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "iquique-boca-del-diablo",
+    "nombre": "Boca del Diablo",
+    "comuna": "Iquique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "iquique-chipana",
+    "nombre": "Chipana",
+    "comuna": "Iquique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "iquique-rio-loa",
+    "nombre": "Río Loa",
+    "comuna": "Iquique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "iquique-desembocadura-rio-loa",
+    "nombre": "Desembocadura Río Loa",
+    "comuna": "Iquique",
+    "apta": false,
+    "salvavidas": null
+   }
+  ]
+ },
+ {
+  "numero": "C.P. TOC. Ord. N° 12250/62",
+  "capitania": "Tocopilla",
+  "fecha": "2026-12-18",
+  "desde": "2026-12-15",
+  "hasta": "2027-03-15",
+  "region": "Antofagasta",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20261221/20261221090554/1225062181226c_p_toc.pdf",
+  "nota": "La resolución no indica la comuna de cada playa: la asignamos nosotros. La resolución no indica fechas exactas: usamos la temporada nacional.",
+  "playas": [
+   {
+    "id": "tocopilla-el-salitre",
+    "nombre": "El Salitre",
+    "comuna": "Tocopilla",
+    "apta": true,
+    "salvavidas": 2
+   },
+   {
+    "id": "tocopilla-playa-artificial-balneario-covadonga",
+    "nombre": "Playa Artificial Balneario Covadonga",
+    "comuna": "Tocopilla",
+    "apta": true,
+    "salvavidas": 2
+   },
+   {
+    "id": "tocopilla-playa-piscina-artificial-caleta-boy",
+    "nombre": "Playa Piscina Artificial Caleta Boy",
+    "comuna": "Tocopilla",
+    "apta": true,
+    "salvavidas": 2
+   },
+   {
+    "id": "tocopilla-caleta-huachan",
+    "nombre": "Caleta Huachán",
+    "comuna": "Tocopilla",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "tocopilla-caleta-punta-arenas",
+    "nombre": "Caleta Punta Arenas",
+    "comuna": "Tocopilla",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "tocopilla-caleta-urco",
+    "nombre": "Caleta Urco",
+    "comuna": "Tocopilla",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "tocopilla-quebrada-honda",
+    "nombre": "Quebrada Honda",
+    "comuna": "Tocopilla",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "tocopilla-la-cuchara",
+    "nombre": "La Cuchara",
+    "comuna": "Tocopilla",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "tocopilla-piedra-el-paragua",
+    "nombre": "Piedra el Paragua",
+    "comuna": "Tocopilla",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "tocopilla-remanso",
+    "nombre": "Remanso",
+    "comuna": "Tocopilla",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "tocopilla-arenal",
+    "nombre": "Arenal",
+    "comuna": "Tocopilla",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "tocopilla-piedras-rotas",
+    "nombre": "Piedras Rotas",
+    "comuna": "Tocopilla",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "tocopilla-la-hosteria",
+    "nombre": "La Hostería",
+    "comuna": "Tocopilla",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "tocopilla-punta-blanca",
+    "nombre": "Punta Blanca",
+    "comuna": "Tocopilla",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "tocopilla-piedra-el-elefante",
+    "nombre": "Piedra el Elefante",
+    "comuna": "Tocopilla",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "tocopilla-caleta-atala",
+    "nombre": "Caleta Atala",
+    "comuna": "Tocopilla",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "tocopilla-conchuelitas",
+    "nombre": "Conchuelitas",
+    "comuna": "Tocopilla",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "tocopilla-camping-indigena",
+    "nombre": "Camping Indígena",
+    "comuna": "Tocopilla",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "tocopilla-los-patos",
+    "nombre": "Los Patos",
+    "comuna": "Tocopilla",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "tocopilla-caleta-buena",
+    "nombre": "Caleta Buena",
+    "comuna": "Tocopilla",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "tocopilla-caleta-cobija",
+    "nombre": "Caleta Cobija",
+    "comuna": "Tocopilla",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "tocopilla-balneario-coya-sur",
+    "nombre": "Balneario Coya Sur",
+    "comuna": "Tocopilla",
+    "apta": false,
+    "salvavidas": 0
+   }
+  ]
+ },
+ {
+  "numero": "C.P. ANTO. Ord. N° 12250/38",
+  "capitania": "Antofagasta",
+  "fecha": "2026-12-16",
+  "desde": "2026-12-15",
+  "hasta": "2027-03-15",
+  "region": "Antofagasta",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20261217/20261217092706/scannerresolucinplayasaptasynoaptas20262027c_p_anto.pdf",
+  "nota": "La resolución no indica la comuna de cada playa: la asignamos nosotros.",
+  "playas": [
+   {
+    "id": "antofagasta-trocadero",
+    "nombre": "Trocadero",
+    "comuna": "Antofagasta",
+    "apta": true,
+    "salvavidas": 3
+   },
+   {
+    "id": "antofagasta-paraiso",
+    "nombre": "Paraíso",
+    "comuna": "Antofagasta",
+    "apta": true,
+    "salvavidas": 3
+   },
+   {
+    "id": "antofagasta-balneario-municipal",
+    "nombre": "Balneario Municipal",
+    "comuna": "Antofagasta",
+    "apta": true,
+    "salvavidas": 3
+   },
+   {
+    "id": "antofagasta-los-metales",
+    "nombre": "Los Metales",
+    "comuna": "Antofagasta",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "antofagasta-el-cable",
+    "nombre": "El Cable",
+    "comuna": "Antofagasta",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "antofagasta-la-rinconada",
+    "nombre": "La Rinconada",
+    "comuna": "Antofagasta",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "antofagasta-las-almejas",
+    "nombre": "Las Almejas",
+    "comuna": "Antofagasta",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "antofagasta-las-lozas",
+    "nombre": "Las Lozas",
+    "comuna": "Antofagasta",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "antofagasta-blanca",
+    "nombre": "Blanca",
+    "comuna": "Antofagasta",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "antofagasta-la-chimba",
+    "nombre": "La Chimba",
+    "comuna": "Antofagasta",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "antofagasta-auto-club",
+    "nombre": "Auto Club",
+    "comuna": "Antofagasta",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "antofagasta-oasis",
+    "nombre": "Oasis",
+    "comuna": "Antofagasta",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "antofagasta-llacolen",
+    "nombre": "Llacolén",
+    "comuna": "Antofagasta",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "antofagasta-el-cuadro",
+    "nombre": "El Cuadro",
+    "comuna": "Antofagasta",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "antofagasta-el-huascar",
+    "nombre": "El Huáscar",
+    "comuna": "Antofagasta",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "antofagasta-poza-los-gringos",
+    "nombre": "Poza Los Gringos",
+    "comuna": "Antofagasta",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "antofagasta-amarilla",
+    "nombre": "Amarilla",
+    "comuna": "Antofagasta",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "antofagasta-club-de-yates",
+    "nombre": "Club de Yates",
+    "comuna": "Antofagasta",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "antofagasta-el-lenguado",
+    "nombre": "El Lenguado",
+    "comuna": "Antofagasta",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "antofagasta-hotel-antofagasta",
+    "nombre": "Hotel Antofagasta",
+    "comuna": "Antofagasta",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "antofagasta-escondida",
+    "nombre": "Escondida",
+    "comuna": "Antofagasta",
+    "apta": false,
+    "salvavidas": null
+   }
+  ]
+ },
+ {
+  "numero": "C.P. CHA. Ord. N° 12250/169",
+  "capitania": "Chañaral",
+  "fecha": "2026-12-15",
+  "desde": "2026-12-15",
+  "hasta": "2027-03-15",
+  "region": "Atacama",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20261217/20261217150933/resolucincpcha_ordn12250169vrs.pdf",
+  "nota": "La resolución no indica la comuna de cada playa: la asignamos nosotros.",
+  "playas": [
+   {
+    "id": "chanaral-pan-de-azucar",
+    "nombre": "Pan de Azúcar",
+    "comuna": "Chañaral",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chanaral-los-piqueros",
+    "nombre": "Los Piqueros",
+    "comuna": "Chañaral",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chanaral-blanca",
+    "nombre": "Blanca",
+    "comuna": "Chañaral",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chanaral-el-refugio",
+    "nombre": "El Refugio",
+    "comuna": "Chañaral",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chanaral-larga",
+    "nombre": "Larga",
+    "comuna": "Chañaral",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chanaral-el-caluche",
+    "nombre": "El Caluche",
+    "comuna": "Chañaral",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chanaral-poza-de-barquito",
+    "nombre": "Poza de Barquito",
+    "comuna": "Chañaral",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chanaral-hippie",
+    "nombre": "Hippie",
+    "comuna": "Chañaral",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chanaral-las-gaviotas",
+    "nombre": "Las Gaviotas",
+    "comuna": "Chañaral",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chanaral-las-conchillas",
+    "nombre": "Las Conchillas",
+    "comuna": "Chañaral",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chanaral-las-pocitas",
+    "nombre": "Las Pocitas",
+    "comuna": "Chañaral",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chanaral-los-medanos",
+    "nombre": "Los Médanos",
+    "comuna": "Chañaral",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chanaral-los-toyos",
+    "nombre": "Los Toyos",
+    "comuna": "Chañaral",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chanaral-portofino",
+    "nombre": "Portofino",
+    "comuna": "Chañaral",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chanaral-villa-alegre",
+    "nombre": "Villa Alegre",
+    "comuna": "Chañaral",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chanaral-las-piscinas",
+    "nombre": "Las Piscinas",
+    "comuna": "Chañaral",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chanaral-londres",
+    "nombre": "Londres",
+    "comuna": "Chañaral",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chanaral-flamenco",
+    "nombre": "Flamenco",
+    "comuna": "Chañaral",
+    "apta": false,
+    "salvavidas": null
+   }
+  ]
+ },
+ {
+  "numero": "C.P. CAL. Ord. N° 12.000/1646",
+  "capitania": "Caldera",
+  "fecha": "2026-12-21",
+  "desde": "2026-12-15",
+  "hasta": "2027-03-15",
+  "region": "Atacama",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20251226/20251226090011/c_p_calordn12_0001646vrs.pdf",
+  "nota": "La resolución no indica la comuna de cada playa: la asignamos nosotros. La resolución solo nombra playas no aptas y no indica fecha de término: usamos el fin de la temporada nacional.",
+  "numeroListado": "12250/1646",
+  "playas": [
+   {
+    "id": "caldera-mansa",
+    "nombre": "Mansa",
+    "comuna": "Caldera",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "caldera-el-chuncho",
+    "nombre": "El Chuncho",
+    "comuna": "Caldera",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "caldera-rodillo",
+    "nombre": "Rodillo",
+    "comuna": "Caldera",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "caldera-chorrillos",
+    "nombre": "Chorrillos",
+    "comuna": "Caldera",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "caldera-las-salinas",
+    "nombre": "Las Salinas",
+    "comuna": "Caldera",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "caldera-la-virgen",
+    "nombre": "La Virgen",
+    "comuna": "Caldera",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "caldera-caleta-barranquilla",
+    "nombre": "Caleta Barranquilla",
+    "comuna": "Caldera",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "caldera-maldonado",
+    "nombre": "Maldonado",
+    "comuna": "Caldera",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "caldera-caleta-del-medio",
+    "nombre": "Caleta del Medio",
+    "comuna": "Caldera",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "caldera-los-patos",
+    "nombre": "Los Patos",
+    "comuna": "Caldera",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "caldera-el-pulpo",
+    "nombre": "El Pulpo",
+    "comuna": "Caldera",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "caldera-loreto",
+    "nombre": "Loreto",
+    "comuna": "Caldera",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "caldera-blanca-bahia-inglesa",
+    "nombre": "Blanca (Bahía Inglesa)",
+    "comuna": "Caldera",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "caldera-rocas-negras",
+    "nombre": "Rocas Negras",
+    "comuna": "Caldera",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "caldera-las-lozas",
+    "nombre": "Las Lozas",
+    "comuna": "Caldera",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "caldera-el-morro",
+    "nombre": "El Morro",
+    "comuna": "Caldera",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "caldera-el-cisne",
+    "nombre": "El Cisne",
+    "comuna": "Caldera",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "caldera-blanca-caldera",
+    "nombre": "Blanca (Caldera)",
+    "comuna": "Caldera",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "caldera-las-machas",
+    "nombre": "Las Machas",
+    "comuna": "Caldera",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "caldera-pajonales",
+    "nombre": "Pajonales",
+    "comuna": "Caldera",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "caldera-obispito",
+    "nombre": "Obispito",
+    "comuna": "Caldera",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "caldera-zenteno",
+    "nombre": "Zenteno",
+    "comuna": "Caldera",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "caldera-negra",
+    "nombre": "Negra",
+    "comuna": "Caldera",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "caldera-blanca-calderilla",
+    "nombre": "Blanca (Calderilla)",
+    "comuna": "Caldera",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "caldera-las-agatas",
+    "nombre": "Las Ágatas",
+    "comuna": "Caldera",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "caldera-de-los-profesores",
+    "nombre": "De los Profesores",
+    "comuna": "Caldera",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "caldera-de-los-turcos",
+    "nombre": "De los Turcos",
+    "comuna": "Caldera",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "caldera-ramada",
+    "nombre": "Ramada",
+    "comuna": "Caldera",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "caldera-blanca-puerto-viejo",
+    "nombre": "Blanca (Puerto Viejo)",
+    "comuna": "Caldera",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "caldera-brava",
+    "nombre": "Brava",
+    "comuna": "Caldera",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "caldera-caleta-puerto-viejo",
+    "nombre": "Caleta Puerto Viejo",
+    "comuna": "Caldera",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "caldera-chascos",
+    "nombre": "Chascos",
+    "comuna": "Caldera",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "caldera-totoral",
+    "nombre": "Totoral",
+    "comuna": "Caldera",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "caldera-las-piscinas-norte",
+    "nombre": "Las Piscinas Norte",
+    "comuna": "Caldera",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "caldera-las-piscinas-sur",
+    "nombre": "Las Piscinas Sur",
+    "comuna": "Caldera",
+    "apta": false,
+    "salvavidas": null
+   }
+  ]
+ },
+ {
+  "numero": "C.P. Huasco Ord. N° 12250/1188",
+  "capitania": "Huasco",
+  "fecha": "2026-12-18",
+  "desde": "2026-12-15",
+  "hasta": "2027-03-15",
+  "region": "Atacama",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20261221/20261221110004/resol_playas20262027c_p_huasco.pdf",
+  "nota": "La resolución no indica la comuna de cada playa: la asignamos nosotros.",
+  "playas": [
+   {
+    "id": "huasco-playa-grande-de-huasco",
+    "nombre": "Playa Grande de Huasco",
+    "comuna": "Huasco",
+    "apta": true,
+    "salvavidas": 6
+   },
+   {
+    "id": "huasco-tres-playitas-sector-1",
+    "nombre": "Tres Playitas (sector 1)",
+    "comuna": "Huasco",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "huasco-tres-playitas-sector-2",
+    "nombre": "Tres Playitas (sector 2)",
+    "comuna": "Huasco",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "huasco-tres-playitas-sector-3",
+    "nombre": "Tres Playitas (sector 3)",
+    "comuna": "Huasco",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "huasco-los-toyos",
+    "nombre": "Los Toyos",
+    "comuna": "Huasco",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "huasco-baratillo",
+    "nombre": "Baratillo",
+    "comuna": "Huasco",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "huasco-agua-de-luna",
+    "nombre": "Agua de Luna",
+    "comuna": "Huasco",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "huasco-punta-lobos",
+    "nombre": "Punta Lobos",
+    "comuna": "Huasco",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "huasco-caleta-angosta",
+    "nombre": "Caleta Angosta",
+    "comuna": "Huasco",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "huasco-las-hualtatas",
+    "nombre": "Las Hualtatas",
+    "comuna": "Huasco",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "huasco-caleta-los-pozos",
+    "nombre": "Caleta Los Pozos",
+    "comuna": "Huasco",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "huasco-la-herradura",
+    "nombre": "La Herradura",
+    "comuna": "Huasco",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "huasco-carrizal-bajo",
+    "nombre": "Carrizal Bajo",
+    "comuna": "Huasco",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "huasco-brava",
+    "nombre": "Brava",
+    "comuna": "Huasco",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "huasco-blanca",
+    "nombre": "Blanca",
+    "comuna": "Huasco",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "huasco-matamoros",
+    "nombre": "Matamoros",
+    "comuna": "Huasco",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "freirina-chanaral-de-aceituno",
+    "nombre": "Chañaral de Aceituno",
+    "comuna": "Freirina",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "freirina-la-garay",
+    "nombre": "La Garay",
+    "comuna": "Freirina",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "freirina-el-apolillado",
+    "nombre": "El Apolillado",
+    "comuna": "Freirina",
+    "apta": false,
+    "salvavidas": 0
+   }
+  ]
+ },
+ {
+  "numero": "C.P. (HARO) Ord. N° 12250/142",
+  "capitania": "Hanga Roa",
+  "fecha": "2026-12-11",
+  "desde": "2026-12-11",
+  "hasta": "2027-03-15",
+  "region": "Valparaíso",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20251223/20251223093234/clasificaciondeplayascphangaroa.pdf",
+  "playas": [
+   {
+    "id": "isla-de-pascua-anakena",
+    "nombre": "Anakena",
+    "comuna": "Isla de Pascua",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "isla-de-pascua-pea",
+    "nombre": "Pea",
+    "comuna": "Isla de Pascua",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "isla-de-pascua-hanga-rio-rio",
+    "nombre": "Hanga Rio Rio",
+    "comuna": "Isla de Pascua",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "isla-de-pascua-poko-poko",
+    "nombre": "Poko Poko",
+    "comuna": "Isla de Pascua",
+    "apta": false,
+    "salvavidas": 0
+   }
+  ]
+ },
+ {
+  "numero": "C.P. Pichilemu Ord. N° 12.250/1003",
+  "capitania": "Pichilemu",
+  "fecha": "2026-12-18",
+  "desde": "2026-12-18",
+  "hasta": "2027-03-15",
+  "region": "O'Higgins",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20261221/20261221085110/122501003181226c_p_emu.pdf",
+  "nota": "La resolución no indica fechas exactas: usamos la temporada nacional.",
+  "playas": [
+   {
+    "id": "navidad-matanzas",
+    "nombre": "Matanzas",
+    "comuna": "Navidad",
+    "apta": true,
+    "salvavidas": 4
+   },
+   {
+    "id": "pichilemu-playa-principal",
+    "nombre": "Playa Principal",
+    "comuna": "Pichilemu",
+    "apta": true,
+    "salvavidas": 12
+   },
+   {
+    "id": "paredones-playa-grande-bucalemu",
+    "nombre": "Playa Grande Bucalemu",
+    "comuna": "Paredones",
+    "apta": true,
+    "salvavidas": 4
+   },
+   {
+    "id": "navidad-las-brisas",
+    "nombre": "Las Brisas",
+    "comuna": "Navidad",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "navidad-la-boca",
+    "nombre": "La Boca",
+    "comuna": "Navidad",
+    "apta": false,
+    "salvavidas": 2
+   },
+   {
+    "id": "navidad-vega-de-pupuya",
+    "nombre": "Vega de Pupuya",
+    "comuna": "Navidad",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "navidad-puertecillo-norte",
+    "nombre": "Puertecillo Norte",
+    "comuna": "Navidad",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "litueche-puertecillo-sur",
+    "nombre": "Puertecillo Sur",
+    "comuna": "Litueche",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "litueche-topocalma",
+    "nombre": "Topocalma",
+    "comuna": "Litueche",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "pichilemu-chorrillos",
+    "nombre": "Chorrillos",
+    "comuna": "Pichilemu",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "pichilemu-infiernillo",
+    "nombre": "Infiernillo",
+    "comuna": "Pichilemu",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "pichilemu-vista-hermosa",
+    "nombre": "Vista Hermosa",
+    "comuna": "Pichilemu",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "pichilemu-punta-de-lobos",
+    "nombre": "Punta de Lobos",
+    "comuna": "Pichilemu",
+    "apta": false,
+    "salvavidas": 4
+   },
+   {
+    "id": "pichilemu-laguna-de-cahuil-sector-7",
+    "nombre": "Laguna de Cáhuil (sector 7)",
+    "comuna": "Pichilemu",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "pichilemu-panilonco",
+    "nombre": "Panilonco",
+    "comuna": "Pichilemu",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "pichilemu-la-ballena",
+    "nombre": "La Ballena",
+    "comuna": "Pichilemu",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "pichilemu-la-sirena",
+    "nombre": "La Sirena",
+    "comuna": "Pichilemu",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "paredones-las-cruces",
+    "nombre": "Las Cruces",
+    "comuna": "Paredones",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "paredones-playa-chica-bucalemu",
+    "nombre": "Playa Chica Bucalemu",
+    "comuna": "Paredones",
+    "apta": false,
+    "salvavidas": 0
+   }
+  ]
+ },
+ {
+  "numero": "C.P. CON. Ord. N° 12250/1",
+  "capitania": "Constitución",
+  "fecha": "2026-11-30",
+  "desde": "2026-12-15",
+  "hasta": "2027-03-15",
+  "region": "Maule",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20261202/20261202113400/122501301126c_p_con.pdf",
+  "nota": "La resolución no indica fechas exactas: usamos la temporada nacional.",
+  "playas": [
+   {
+    "id": "vichuquen-aquelarre",
+    "nombre": "Aquelarre",
+    "comuna": "Vichuquén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "vichuquen-paula",
+    "nombre": "Paula",
+    "comuna": "Vichuquén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "vichuquen-boyeruca",
+    "nombre": "Boyeruca",
+    "comuna": "Vichuquén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "vichuquen-lipimavida",
+    "nombre": "Lipimávida",
+    "comuna": "Vichuquén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "vichuquen-llico",
+    "nombre": "Llico",
+    "comuna": "Vichuquén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "san-clemente-embalse-colbun",
+    "nombre": "Embalse Colbún",
+    "comuna": "San Clemente",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "licanten-duao",
+    "nombre": "Duao",
+    "comuna": "Licantén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "licanten-iloca",
+    "nombre": "Iloca",
+    "comuna": "Licantén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "licanten-la-pesca",
+    "nombre": "La Pesca",
+    "comuna": "Licantén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "curepto-la-trinchera",
+    "nombre": "La Trinchera",
+    "comuna": "Curepto",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chanco-loanco",
+    "nombre": "Loanco",
+    "comuna": "Chanco",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chanco-monolito",
+    "nombre": "Monolito",
+    "comuna": "Chanco",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "constitucion-bahia-las-canas",
+    "nombre": "Bahía Las Cañas",
+    "comuna": "Constitución",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "constitucion-desembocadura-rio-huenchullami",
+    "nombre": "Desembocadura Río Huenchullami",
+    "comuna": "Constitución",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "constitucion-calabocillos",
+    "nombre": "Calabocillos",
+    "comuna": "Constitución",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "constitucion-costa-blanca",
+    "nombre": "Costa Blanca",
+    "comuna": "Constitución",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "constitucion-el-cable",
+    "nombre": "El Cable",
+    "comuna": "Constitución",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "constitucion-los-gringos",
+    "nombre": "Los Gringos",
+    "comuna": "Constitución",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "constitucion-maguellines",
+    "nombre": "Maguellines",
+    "comuna": "Constitución",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "constitucion-pellines",
+    "nombre": "Pellines",
+    "comuna": "Constitución",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "constitucion-piedra-de-la-iglesia",
+    "nombre": "Piedra de la Iglesia",
+    "comuna": "Constitución",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "constitucion-potrerillos",
+    "nombre": "Potrerillos",
+    "comuna": "Constitución",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "constitucion-pullaullao",
+    "nombre": "Pullaullao",
+    "comuna": "Constitución",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "constitucion-punta-carranza",
+    "nombre": "Punta Carranza",
+    "comuna": "Constitución",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "constitucion-sector-la-campana",
+    "nombre": "Sector La Campana",
+    "comuna": "Constitución",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "constitucion-vega-de-los-patos",
+    "nombre": "Vega de los Patos",
+    "comuna": "Constitución",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "constitucion-sector-el-dique",
+    "nombre": "Sector El Dique",
+    "comuna": "Constitución",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "constitucion-sector-isla-orrego",
+    "nombre": "Sector Isla Orrego",
+    "comuna": "Constitución",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "constitucion-rio-maule",
+    "nombre": "Río Maule",
+    "comuna": "Constitución",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "pelluhue-lovel-van",
+    "nombre": "Lovel Van",
+    "comuna": "Pelluhue",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "pelluhue-cardonal",
+    "nombre": "Cardonal",
+    "comuna": "Pelluhue",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "pelluhue-la-greda",
+    "nombre": "La Greda",
+    "comuna": "Pelluhue",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "pelluhue-la-sirena",
+    "nombre": "La Sirena",
+    "comuna": "Pelluhue",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "pelluhue-las-vegas",
+    "nombre": "Las Vegas",
+    "comuna": "Pelluhue",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "pelluhue-los-botes",
+    "nombre": "Los Botes",
+    "comuna": "Pelluhue",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "pelluhue-mariscadero",
+    "nombre": "Mariscadero",
+    "comuna": "Pelluhue",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "pelluhue-piedra-amarilla",
+    "nombre": "Piedra Amarilla",
+    "comuna": "Pelluhue",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "pelluhue-piedra-rota",
+    "nombre": "Piedra Rota",
+    "comuna": "Pelluhue",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "pelluhue-san-pedro",
+    "nombre": "San Pedro",
+    "comuna": "Pelluhue",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "pelluhue-sombrero",
+    "nombre": "Sombrero",
+    "comuna": "Pelluhue",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "pelluhue-tregualemu",
+    "nombre": "Tregualemu",
+    "comuna": "Pelluhue",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "pelluhue-tres-penas",
+    "nombre": "Tres Peñas",
+    "comuna": "Pelluhue",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "pelluhue-viaducto",
+    "nombre": "Viaducto",
+    "comuna": "Pelluhue",
+    "apta": false,
+    "salvavidas": null
+   }
+  ]
+ },
+ {
+  "numero": "C.P. (T.) Ord. N° 12.250/07",
+  "capitania": "Talcahuano",
+  "fecha": "2026-12-10",
+  "desde": "2026-12-15",
+  "hasta": "2027-03-15",
+  "region": "Biobío",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20261211/20261211142534/1225007101226cptalc.pdf",
+  "nota": "La resolución no indica la comuna de cada playa: la asignamos nosotros. La resolución no indica fechas exactas: usamos la temporada nacional.",
+  "playas": [
+   {
+    "id": "talcahuano-caleta-tumbes",
+    "nombre": "Caleta Tumbes",
+    "comuna": "Talcahuano",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "talcahuano-isla-rocuant",
+    "nombre": "Isla Rocuant",
+    "comuna": "Talcahuano",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "talcahuano-el-morro",
+    "nombre": "El Morro",
+    "comuna": "Talcahuano",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "talcahuano-los-reyes",
+    "nombre": "Los Reyes",
+    "comuna": "Talcahuano",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "talcahuano-blanca",
+    "nombre": "Blanca",
+    "comuna": "Talcahuano",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "talcahuano-caleta-el-soldado",
+    "nombre": "Caleta El Soldado",
+    "comuna": "Talcahuano",
+    "apta": false,
+    "salvavidas": null
+   }
+  ]
+ },
+ {
+  "numero": "C.P. VIC. Ord. N° 12.250/07",
+  "capitania": "San Vicente",
+  "fecha": "2026-12-15",
+  "desde": "2026-12-15",
+  "hasta": "2027-03-15",
+  "region": "Biobío",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20261215/20261215095959/1225007151226cpvic.pdf",
+  "playas": [
+   {
+    "id": "hualpen-lenga",
+    "nombre": "Lenga",
+    "comuna": "Hualpén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "hualpen-los-cuervos",
+    "nombre": "Los Cuervos",
+    "comuna": "Hualpén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "hualpen-ramuntcho",
+    "nombre": "Ramuntcho",
+    "comuna": "Hualpén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "hualpen-chome",
+    "nombre": "Chome",
+    "comuna": "Hualpén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "hualpen-perone",
+    "nombre": "Perone",
+    "comuna": "Hualpén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "hualpen-rocoto",
+    "nombre": "Rocoto",
+    "comuna": "Hualpén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "hualpen-los-burros",
+    "nombre": "Los Burros",
+    "comuna": "Hualpén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "hualpen-playa-de-rio-desembocadura-rio-biobio",
+    "nombre": "Playa de río, desembocadura Río Biobío",
+    "comuna": "Hualpén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "hualpen-playa-de-mar-desembocadura-rio-biobio",
+    "nombre": "Playa de mar, desembocadura Río Biobío",
+    "comuna": "Hualpén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "talcahuano-punta-lobos-parque-tumbes",
+    "nombre": "Punta Lobos (Parque Tumbes)",
+    "comuna": "Talcahuano",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "talcahuano-la-ballena-parque-tumbes",
+    "nombre": "La Ballena (Parque Tumbes)",
+    "comuna": "Talcahuano",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "talcahuano-infiernillo",
+    "nombre": "Infiernillo",
+    "comuna": "Talcahuano",
+    "apta": false,
+    "salvavidas": null
+   }
+  ]
+ },
+ {
+  "numero": "C.P. CRN. Ord. N° 12.250/04",
+  "capitania": "Coronel",
+  "fecha": "2026-12-16",
+  "desde": "2026-12-16",
+  "hasta": "2027-03-15",
+  "region": "Biobío",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20261217/20261217091801/c_p_crn_12_25004vrs.pdf",
+  "nota": "La resolución no indica la comuna de cada playa: la asignamos nosotros.",
+  "playas": [
+   {
+    "id": "coronel-playa-blanca-norte",
+    "nombre": "Playa Blanca (Norte)",
+    "comuna": "Coronel",
+    "apta": true,
+    "salvavidas": 10
+   },
+   {
+    "id": "coronel-maule",
+    "nombre": "Maule",
+    "comuna": "Coronel",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "coronel-playa-negra",
+    "nombre": "Playa Negra",
+    "comuna": "Coronel",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "coronel-escuadron",
+    "nombre": "Escuadrón",
+    "comuna": "Coronel",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "san-pedro-de-la-paz-boca-sur",
+    "nombre": "Boca Sur",
+    "comuna": "San Pedro de la Paz",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "san-pedro-de-la-paz-lomas-coloradas",
+    "nombre": "Lomas Coloradas",
+    "comuna": "San Pedro de la Paz",
+    "apta": false,
+    "salvavidas": null
+   }
+  ]
+ },
+ {
+  "numero": "C.P. LOT. Ord. N° 12250/110",
+  "capitania": "Lota",
+  "fecha": "2026-12-15",
+  "desde": "2026-12-15",
+  "hasta": "2027-03-15",
+  "region": "Biobío",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20260324/20260324160831/documentocapuertolot.pdf",
+  "playas": [
+   {
+    "id": "arauco-arauco",
+    "nombre": "Arauco",
+    "comuna": "Arauco",
+    "apta": true,
+    "salvavidas": 6
+   },
+   {
+    "id": "arauco-laraquete",
+    "nombre": "Laraquete",
+    "comuna": "Arauco",
+    "apta": true,
+    "salvavidas": 6
+   },
+   {
+    "id": "arauco-llico",
+    "nombre": "Llico",
+    "comuna": "Arauco",
+    "apta": true,
+    "salvavidas": 3
+   },
+   {
+    "id": "arauco-el-piure",
+    "nombre": "El Piure",
+    "comuna": "Arauco",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "arauco-rumena",
+    "nombre": "Rumena",
+    "comuna": "Arauco",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "arauco-tubul",
+    "nombre": "Tubul",
+    "comuna": "Arauco",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "arauco-punta-lavapie",
+    "nombre": "Punta Lavapié",
+    "comuna": "Arauco",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "arauco-trana",
+    "nombre": "Trana",
+    "comuna": "Arauco",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "arauco-caleta-yani",
+    "nombre": "Caleta Yani",
+    "comuna": "Arauco",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "lota-playa-blanca-sur",
+    "nombre": "Playa Blanca Sur",
+    "comuna": "Lota",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "lota-el-morro",
+    "nombre": "El Morro",
+    "comuna": "Lota",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "lota-el-blanco",
+    "nombre": "El Blanco",
+    "comuna": "Lota",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "lota-lota-bajo",
+    "nombre": "Lota Bajo",
+    "comuna": "Lota",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "lota-chivilingo",
+    "nombre": "Chivilingo",
+    "comuna": "Lota",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "lota-colcura",
+    "nombre": "Colcura",
+    "comuna": "Lota",
+    "apta": false,
+    "salvavidas": null
+   }
+  ]
+ },
+ {
+  "numero": "C.P. LEB. Ord. N° 12.250/01",
+  "capitania": "Lebu",
+  "fecha": "2026-10-30",
+  "desde": "2026-12-15",
+  "hasta": "2027-03-15",
+  "region": "Biobío",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20261102/20261102105216/resolucion_habilitacion_de_playas_capuertoleb_2026_2027.pdf",
+  "nota": "La resolución no indica fechas exactas: usamos la temporada nacional.",
+  "playas": [
+   {
+    "id": "canete-balneario-municipal-lago-lanalhue",
+    "nombre": "Balneario Municipal (lago Lanalhue)",
+    "comuna": "Cañete",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "canete-camping-valle-la-luna-lago-lanalhue",
+    "nombre": "Camping Valle La Luna (lago Lanalhue)",
+    "comuna": "Cañete",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "canete-balneario-puerto-peleco-lago-lanalhue",
+    "nombre": "Balneario Puerto Peleco (lago Lanalhue)",
+    "comuna": "Cañete",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "canete-camping-la-pasion-lago-lanalhue",
+    "nombre": "Camping La Pasión (lago Lanalhue)",
+    "comuna": "Cañete",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "canete-balneario-huilquehue-lago-lanalhue",
+    "nombre": "Balneario Huilquehue (lago Lanalhue)",
+    "comuna": "Cañete",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "canete-camping-inaltu-leubu-lago-lleu-lleu",
+    "nombre": "Camping Inaltu Leubu (lago Lleu Lleu)",
+    "comuna": "Cañete",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "contulmo-camping-el-castor-lago-lanalhue",
+    "nombre": "Camping El Castor (lago Lanalhue)",
+    "comuna": "Contulmo",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "contulmo-camping-playa-blanca-lago-lanalhue",
+    "nombre": "Camping Playa Blanca (lago Lanalhue)",
+    "comuna": "Contulmo",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "contulmo-camping-piedra-lisa-lago-lanalhue",
+    "nombre": "Camping Piedra Lisa (lago Lanalhue)",
+    "comuna": "Contulmo",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "contulmo-camping-san-ignacio-lago-lanalhue",
+    "nombre": "Camping San Ignacio (lago Lanalhue)",
+    "comuna": "Contulmo",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "contulmo-camping-murre-lago-lanalhue",
+    "nombre": "Camping Murre (lago Lanalhue)",
+    "comuna": "Contulmo",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "contulmo-camping-san-pascual-lago-lanalhue",
+    "nombre": "Camping San Pascual (lago Lanalhue)",
+    "comuna": "Contulmo",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "contulmo-huillinco-lago-lleu-lleu",
+    "nombre": "Huillinco (lago Lleu Lleu)",
+    "comuna": "Contulmo",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "lebu-boca-lebu",
+    "nombre": "Boca Lebu",
+    "comuna": "Lebu",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "lebu-millaneco",
+    "nombre": "Millaneco",
+    "comuna": "Lebu",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "lebu-millonhue",
+    "nombre": "Millonhue",
+    "comuna": "Lebu",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "lebu-morguilla",
+    "nombre": "Morguilla",
+    "comuna": "Lebu",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "lebu-ranquil",
+    "nombre": "Ranquil",
+    "comuna": "Lebu",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "lebu-quiapo",
+    "nombre": "Quiapo",
+    "comuna": "Lebu",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "lebu-boca-mina",
+    "nombre": "Boca Mina",
+    "comuna": "Lebu",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "lebu-chimpe",
+    "nombre": "Chimpe",
+    "comuna": "Lebu",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "lebu-larga",
+    "nombre": "Larga",
+    "comuna": "Lebu",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "lebu-la-puntilla",
+    "nombre": "La Puntilla",
+    "comuna": "Lebu",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "tirua-tirua",
+    "nombre": "Tirúa",
+    "comuna": "Tirúa",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "tirua-sector-barra",
+    "nombre": "Sector Barra",
+    "comuna": "Tirúa",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "tirua-quidico",
+    "nombre": "Quidico",
+    "comuna": "Tirúa",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "tirua-san-ramon-lago-lleu-lleu",
+    "nombre": "San Ramón (lago Lleu Lleu)",
+    "comuna": "Tirúa",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "tirua-lago-lleu-lleu",
+    "nombre": "Lago Lleu Lleu",
+    "comuna": "Tirúa",
+    "apta": false,
+    "salvavidas": null
+   }
+  ]
+ },
+ {
+  "numero": "C.P. (CRH) Ord. N° 12250/2",
+  "capitania": "Carahue",
+  "fecha": "2026-12-15",
+  "desde": "2026-12-15",
+  "hasta": "2027-03-15",
+  "region": "La Araucanía",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20261221/20261221075748/resolucinplayas.pdf",
+  "nota": "La resolución no indica fechas exactas: usamos la temporada nacional.",
+  "playas": [
+   {
+    "id": "carahue-casa-piedra",
+    "nombre": "Casa Piedra",
+    "comuna": "Carahue",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "carahue-coi-coi",
+    "nombre": "Coi-Coi",
+    "comuna": "Carahue",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "carahue-huenalihuen",
+    "nombre": "Hueñalihuén",
+    "comuna": "Carahue",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "carahue-lo-obispo",
+    "nombre": "Lo Obispo",
+    "comuna": "Carahue",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "carahue-loberia",
+    "nombre": "Lobería",
+    "comuna": "Carahue",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "carahue-moncul",
+    "nombre": "Moncul",
+    "comuna": "Carahue",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "carahue-pilolcura",
+    "nombre": "Pilolcura",
+    "comuna": "Carahue",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "carahue-puente-eduardo-frei",
+    "nombre": "Puente Eduardo Frei",
+    "comuna": "Carahue",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "carahue-quillem",
+    "nombre": "Quillem",
+    "comuna": "Carahue",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "saavedra-boca-budi",
+    "nombre": "Boca Budi",
+    "comuna": "Saavedra",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "saavedra-costanera",
+    "nombre": "Costanera",
+    "comuna": "Saavedra",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "saavedra-deume",
+    "nombre": "Deume",
+    "comuna": "Saavedra",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "saavedra-el-arayan",
+    "nombre": "El Arayán",
+    "comuna": "Saavedra",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "saavedra-la-barra",
+    "nombre": "La Barra",
+    "comuna": "Saavedra",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "saavedra-las-chasquilla",
+    "nombre": "Las Chasquilla",
+    "comuna": "Saavedra",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "saavedra-la-culebra",
+    "nombre": "La Culebra",
+    "comuna": "Saavedra",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "saavedra-las-ruinas",
+    "nombre": "Las Ruinas",
+    "comuna": "Saavedra",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "saavedra-los-pinos",
+    "nombre": "Los Pinos",
+    "comuna": "Saavedra",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "saavedra-maule",
+    "nombre": "Maule",
+    "comuna": "Saavedra",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "saavedra-piureo",
+    "nombre": "Piureo",
+    "comuna": "Saavedra",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "saavedra-puaucho",
+    "nombre": "Puaucho",
+    "comuna": "Saavedra",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "saavedra-rayen-lafken",
+    "nombre": "Rayen Lafkén",
+    "comuna": "Saavedra",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "teodoro-schmidt-chelle",
+    "nombre": "Chelle",
+    "comuna": "Teodoro Schmidt",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "teodoro-schmidt-yenehue",
+    "nombre": "Yenehue",
+    "comuna": "Teodoro Schmidt",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "teodoro-schmidt-peleco",
+    "nombre": "Peleco",
+    "comuna": "Teodoro Schmidt",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "teodoro-schmidt-porma",
+    "nombre": "Porma",
+    "comuna": "Teodoro Schmidt",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "teodoro-schmidt-rucacura",
+    "nombre": "Rucacura",
+    "comuna": "Teodoro Schmidt",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "tolten-agua-las-ninas",
+    "nombre": "Agua Las Niñas",
+    "comuna": "Toltén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "tolten-nigue-norte",
+    "nombre": "Nigue Norte",
+    "comuna": "Toltén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "tolten-nigue-sur",
+    "nombre": "Nigue Sur",
+    "comuna": "Toltén",
+    "apta": false,
+    "salvavidas": null
+   }
+  ]
+ },
+ {
+  "numero": "C.P. VLC. Ord. N° 12250/8",
+  "capitania": "Lago Villarrica",
+  "fecha": "2026-12-24",
+  "desde": "2026-12-24",
+  "hasta": "2027-03-15",
+  "region": "La Araucanía",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20261218/20261218102551/resolucionestadodeplayasperiodoestival20262027capitaniadepuertolagovillarricacambio11.pdf",
+  "nota": "La resolución no indica fechas exactas: usamos la temporada nacional.",
+  "playas": [
+   {
+    "id": "pucon-grande-sector-verde-1",
+    "nombre": "Grande (sector verde 1)",
+    "comuna": "Pucón",
+    "apta": true,
+    "salvavidas": 2
+   },
+   {
+    "id": "pucon-grande-sector-verde-2",
+    "nombre": "Grande (sector verde 2)",
+    "comuna": "Pucón",
+    "apta": true,
+    "salvavidas": 2
+   },
+   {
+    "id": "pucon-grande-sector-verde-3",
+    "nombre": "Grande (sector verde 3)",
+    "comuna": "Pucón",
+    "apta": true,
+    "salvavidas": 2
+   },
+   {
+    "id": "pucon-grande-sector-verde-4",
+    "nombre": "Grande (sector verde 4)",
+    "comuna": "Pucón",
+    "apta": true,
+    "salvavidas": 1
+   },
+   {
+    "id": "pucon-grande-sector-verde-5",
+    "nombre": "Grande (sector verde 5)",
+    "comuna": "Pucón",
+    "apta": true,
+    "salvavidas": 1
+   },
+   {
+    "id": "pucon-grande-sector-verde-6",
+    "nombre": "Grande (sector verde 6)",
+    "comuna": "Pucón",
+    "apta": true,
+    "salvavidas": 1
+   },
+   {
+    "id": "pucon-negra-caburgua-sector-verde-1",
+    "nombre": "Negra (Caburgua, sector verde 1)",
+    "comuna": "Pucón",
+    "apta": true,
+    "salvavidas": 1
+   },
+   {
+    "id": "pucon-negra-caburgua-sector-verde-2",
+    "nombre": "Negra (Caburgua, sector verde 2)",
+    "comuna": "Pucón",
+    "apta": true,
+    "salvavidas": 2
+   },
+   {
+    "id": "pucon-negra-caburgua-sector-verde-3",
+    "nombre": "Negra (Caburgua, sector verde 3)",
+    "comuna": "Pucón",
+    "apta": true,
+    "salvavidas": 1
+   },
+   {
+    "id": "pucon-negra-caburgua-sector-verde-4",
+    "nombre": "Negra (Caburgua, sector verde 4)",
+    "comuna": "Pucón",
+    "apta": true,
+    "salvavidas": 1
+   },
+   {
+    "id": "pucon-blanca-caburgua-sector-verde-1",
+    "nombre": "Blanca (Caburgua, sector verde 1)",
+    "comuna": "Pucón",
+    "apta": true,
+    "salvavidas": 1
+   },
+   {
+    "id": "pucon-blanca-caburgua-sector-verde-2",
+    "nombre": "Blanca (Caburgua, sector verde 2)",
+    "comuna": "Pucón",
+    "apta": true,
+    "salvavidas": 1
+   },
+   {
+    "id": "pucon-blanca-caburgua-sector-verde-3",
+    "nombre": "Blanca (Caburgua, sector verde 3)",
+    "comuna": "Pucón",
+    "apta": true,
+    "salvavidas": 1
+   },
+   {
+    "id": "pucon-blanca-caburgua-sector-verde-5",
+    "nombre": "Blanca (Caburgua, sector verde 5)",
+    "comuna": "Pucón",
+    "apta": true,
+    "salvavidas": 1
+   },
+   {
+    "id": "pucon-los-pilos-caburgua",
+    "nombre": "Los Pilos (Caburgua)",
+    "comuna": "Pucón",
+    "apta": true,
+    "salvavidas": 1
+   },
+   {
+    "id": "villarrica-pucara",
+    "nombre": "Pucará",
+    "comuna": "Villarrica",
+    "apta": true,
+    "salvavidas": 2
+   },
+   {
+    "id": "villarrica-blanca",
+    "nombre": "Blanca",
+    "comuna": "Villarrica",
+    "apta": true,
+    "salvavidas": 2
+   },
+   {
+    "id": "villarrica-los-chilcos",
+    "nombre": "Los Chilcos",
+    "comuna": "Villarrica",
+    "apta": true,
+    "salvavidas": 2
+   },
+   {
+    "id": "villarrica-calfurray",
+    "nombre": "Calfurray",
+    "comuna": "Villarrica",
+    "apta": true,
+    "salvavidas": 2
+   },
+   {
+    "id": "villarrica-calfurray-sector-2",
+    "nombre": "Calfurray (sector 2)",
+    "comuna": "Villarrica",
+    "apta": true,
+    "salvavidas": 2
+   },
+   {
+    "id": "villarrica-molco",
+    "nombre": "Molco",
+    "comuna": "Villarrica",
+    "apta": true,
+    "salvavidas": 2
+   },
+   {
+    "id": "cunco-rincon-de-las-hadas-lago-colico",
+    "nombre": "Rincón de las Hadas (lago Colico)",
+    "comuna": "Cunco",
+    "apta": true,
+    "salvavidas": 2
+   },
+   {
+    "id": "pucon-carmelito",
+    "nombre": "Carmelito",
+    "comuna": "Pucón",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "villarrica-linda",
+    "nombre": "Linda",
+    "comuna": "Villarrica",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "villarrica-huiney",
+    "nombre": "Huiney",
+    "comuna": "Villarrica",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "villarrica-loncotraro",
+    "nombre": "Loncotraro",
+    "comuna": "Villarrica",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "cunco-trafanpulli-lago-colico",
+    "nombre": "Trafanpulli (lago Colico)",
+    "comuna": "Cunco",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "cunco-bajo-hondo-lago-colico",
+    "nombre": "Bajo Hondo (lago Colico)",
+    "comuna": "Cunco",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "cunco-ponciano-castro-lago-colico",
+    "nombre": "Ponciano Castro (lago Colico)",
+    "comuna": "Cunco",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "cunco-puerto-puma-lago-colico",
+    "nombre": "Puerto Puma (lago Colico)",
+    "comuna": "Cunco",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "cunco-conguillio",
+    "nombre": "Conguillío",
+    "comuna": "Cunco",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "lonquimay-villa-icalma",
+    "nombre": "Villa Icalma",
+    "comuna": "Lonquimay",
+    "apta": false,
+    "salvavidas": 0
+   }
+  ],
+  "lago": true
+ },
+ {
+  "numero": "C.P. VLD. Ord. N° 12.250/5",
+  "capitania": "Valdivia",
+  "fecha": "2026-12-15",
+  "desde": "2026-12-15",
+  "hasta": "2027-03-15",
+  "region": "Los Ríos",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20260120/20260120141244/122505151226cpvld.pdf",
+  "nota": "La resolución no indica fechas exactas: usamos la temporada nacional.",
+  "playas": [
+   {
+    "id": "valdivia-los-molinos",
+    "nombre": "Los Molinos",
+    "comuna": "Valdivia",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "valdivia-collico",
+    "nombre": "Collico",
+    "comuna": "Valdivia",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "valdivia-de-los-enamorados",
+    "nombre": "De los Enamorados",
+    "comuna": "Valdivia",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "valdivia-la-mision",
+    "nombre": "La Misión",
+    "comuna": "Valdivia",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "valdivia-pilolcura",
+    "nombre": "Pilolcura",
+    "comuna": "Valdivia",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "valdivia-san-ignacio",
+    "nombre": "San Ignacio",
+    "comuna": "Valdivia",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "valdivia-calfuco-de-niebla",
+    "nombre": "Calfuco de Niebla",
+    "comuna": "Valdivia",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "valdivia-rosada",
+    "nombre": "Rosada",
+    "comuna": "Valdivia",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "valdivia-curinanco",
+    "nombre": "Curiñanco",
+    "comuna": "Valdivia",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "valdivia-playa-grande-de-niebla",
+    "nombre": "Playa Grande de Niebla",
+    "comuna": "Valdivia",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "valdivia-playa-chica-de-niebla",
+    "nombre": "Playa Chica de Niebla",
+    "comuna": "Valdivia",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "valdivia-rio-cruces",
+    "nombre": "Río Cruces",
+    "comuna": "Valdivia",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "valdivia-costanera-valdivia",
+    "nombre": "Costanera Valdivia",
+    "comuna": "Valdivia",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "mariquina-universitaria-de-mehuin",
+    "nombre": "Universitaria de Mehuín",
+    "comuna": "Mariquina",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "mariquina-pichicullin-de-mehuin",
+    "nombre": "Pichicullín de Mehuín",
+    "comuna": "Mariquina",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "mariquina-cheuque-de-mehuin",
+    "nombre": "Cheuque de Mehuín",
+    "comuna": "Mariquina",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "mariquina-alepue",
+    "nombre": "Alepúe",
+    "comuna": "Mariquina",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "mariquina-maiquillahue",
+    "nombre": "Maiquillahue",
+    "comuna": "Mariquina",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "mariquina-chan-chan",
+    "nombre": "Chan Chan",
+    "comuna": "Mariquina",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "mariquina-playa-grande-de-mehuin",
+    "nombre": "Playa Grande de Mehuín",
+    "comuna": "Mariquina",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "mariquina-lingue-norte",
+    "nombre": "Lingue Norte",
+    "comuna": "Mariquina",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "mariquina-lingue-sur",
+    "nombre": "Lingue Sur",
+    "comuna": "Mariquina",
+    "apta": false,
+    "salvavidas": null
+   }
+  ]
+ },
+ {
+  "numero": "C.P. VAR. Ord. N° 12250/323",
+  "capitania": "Puerto Varas",
+  "fecha": "2026-12-11",
+  "desde": "2026-12-15",
+  "hasta": "2027-03-15",
+  "region": "Los Lagos",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20261204/20261204132906/12250323111226cpvar.pdf",
+  "playas": [
+   {
+    "id": "frutillar-frutillar-bajo",
+    "nombre": "Frutillar Bajo",
+    "comuna": "Frutillar",
+    "apta": true,
+    "salvavidas": 3
+   },
+   {
+    "id": "frutillar-maqui",
+    "nombre": "Maqui",
+    "comuna": "Frutillar",
+    "apta": true,
+    "salvavidas": 1
+   },
+   {
+    "id": "puerto-varas-club-rodeo-puerto-varas",
+    "nombre": "Club Rodeo Puerto Varas",
+    "comuna": "Puerto Varas",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "puerto-varas-la-puntilla",
+    "nombre": "La Puntilla",
+    "comuna": "Puerto Varas",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "puerto-varas-centro",
+    "nombre": "Centro",
+    "comuna": "Puerto Varas",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "puerto-varas-ensenada",
+    "nombre": "Ensenada",
+    "comuna": "Puerto Varas",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "puerto-varas-hermosa",
+    "nombre": "Hermosa",
+    "comuna": "Puerto Varas",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "puerto-varas-niklitschek",
+    "nombre": "Niklitschek",
+    "comuna": "Puerto Varas",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "puerto-varas-petrohue",
+    "nombre": "Petrohué",
+    "comuna": "Puerto Varas",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "puerto-varas-puerto-chico",
+    "nombre": "Puerto Chico",
+    "comuna": "Puerto Varas",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "puerto-varas-venado",
+    "nombre": "Venado",
+    "comuna": "Puerto Varas",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "puerto-varas-puerto-rosales",
+    "nombre": "Puerto Rosales",
+    "comuna": "Puerto Varas",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "puerto-varas-rampa-rollizo",
+    "nombre": "Rampa Rollizo",
+    "comuna": "Puerto Varas",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "puerto-varas-rio-pescado",
+    "nombre": "Río Pescado",
+    "comuna": "Puerto Varas",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "frutillar-club-pesca-y-caza",
+    "nombre": "Club Pesca y Caza",
+    "comuna": "Frutillar",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "frutillar-los-bajos",
+    "nombre": "Los Bajos",
+    "comuna": "Frutillar",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "frutillar-winkler",
+    "nombre": "Winkler",
+    "comuna": "Frutillar",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "llanquihue-costanera",
+    "nombre": "Costanera",
+    "comuna": "Llanquihue",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "llanquihue-werner",
+    "nombre": "Werner",
+    "comuna": "Llanquihue",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "llanquihue-wiehoff",
+    "nombre": "Wiehoff",
+    "comuna": "Llanquihue",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "llanquihue-totoral",
+    "nombre": "Totoral",
+    "comuna": "Llanquihue",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "puerto-octay-cascadas",
+    "nombre": "Cascadas",
+    "comuna": "Puerto Octay",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "puerto-octay-club-pesca-y-caza-osorno",
+    "nombre": "Club Pesca y Caza Osorno",
+    "comuna": "Puerto Octay",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "puerto-octay-gaviota",
+    "nombre": "Gaviota",
+    "comuna": "Puerto Octay",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "puerto-octay-la-baja-sur",
+    "nombre": "La Baja Sur",
+    "comuna": "Puerto Octay",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "puerto-octay-piedras-negras",
+    "nombre": "Piedras Negras",
+    "comuna": "Puerto Octay",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "puerto-octay-centinela",
+    "nombre": "Centinela",
+    "comuna": "Puerto Octay",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "puerto-octay-club-de-pesca-puerto-octay",
+    "nombre": "Club de Pesca Puerto Octay",
+    "comuna": "Puerto Octay",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "puerto-octay-maiten",
+    "nombre": "Maitén",
+    "comuna": "Puerto Octay",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "puerto-octay-puerto-fonk",
+    "nombre": "Puerto Fonk",
+    "comuna": "Puerto Octay",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "puerto-octay-puerto-mancilla",
+    "nombre": "Puerto Mancilla",
+    "comuna": "Puerto Octay",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "puyehue-club-campo-las-salinas",
+    "nombre": "Club Campo Las Salinas",
+    "comuna": "Puyehue",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "puyehue-la-valenciana",
+    "nombre": "La Valenciana",
+    "comuna": "Puyehue",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "puyehue-marina-rupanco",
+    "nombre": "Marina Rupanco",
+    "comuna": "Puyehue",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "puyehue-el-encanto",
+    "nombre": "El Encanto",
+    "comuna": "Puyehue",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "puyehue-entre-lagos",
+    "nombre": "Entre Lagos",
+    "comuna": "Puyehue",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "puyehue-puerto-chalupa",
+    "nombre": "Puerto Chalupa",
+    "comuna": "Puyehue",
+    "apta": false,
+    "salvavidas": null
+   }
+  ],
+  "lago": true
+ },
+ {
+  "numero": "C.P. AMO. Ord. N° 12000/166",
+  "capitania": "Cochamó",
+  "fecha": "2026-12-14",
+  "desde": "2026-12-15",
+  "hasta": "2027-03-15",
+  "region": "Los Lagos",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20250102/20250102143956/resolucionplayas2026_2027.pdf",
+  "playas": [
+   {
+    "id": "cochamo-rampa-cochamo",
+    "nombre": "Rampa Cochamó",
+    "comuna": "Cochamó",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "cochamo-gimnasio",
+    "nombre": "Gimnasio",
+    "comuna": "Cochamó",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "cochamo-pueblo-hundido",
+    "nombre": "Pueblo Hundido",
+    "comuna": "Cochamó",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "cochamo-pucheguin",
+    "nombre": "Pucheguín",
+    "comuna": "Cochamó",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "cochamo-costa-canelo",
+    "nombre": "Costa Canelo",
+    "comuna": "Cochamó",
+    "apta": false,
+    "salvavidas": null
+   }
+  ]
+ },
+ {
+  "numero": "C.P. MAU. Ord. N° 12.250/2",
+  "capitania": "Maullín",
+  "fecha": "2026-12-14",
+  "desde": "2026-12-15",
+  "hasta": "2027-03-15",
+  "region": "Los Lagos",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20261214/20261214154956/122502141226c_p_mau.pdf",
+  "playas": [
+   {
+    "id": "maullin-amortajado",
+    "nombre": "Amortajado",
+    "comuna": "Maullín",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "maullin-pangal",
+    "nombre": "Pangal",
+    "comuna": "Maullín",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "maullin-ahinco",
+    "nombre": "Ahinco",
+    "comuna": "Maullín",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "maullin-astillero",
+    "nombre": "Astillero",
+    "comuna": "Maullín",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "maullin-lenqui",
+    "nombre": "Lenqui",
+    "comuna": "Maullín",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "maullin-carelmapu",
+    "nombre": "Carelmapu",
+    "comuna": "Maullín",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "maullin-san-pedro",
+    "nombre": "San Pedro",
+    "comuna": "Maullín",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "maullin-la-ventana",
+    "nombre": "La Ventana",
+    "comuna": "Maullín",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "maullin-de-los-quetros",
+    "nombre": "De los Quetros",
+    "comuna": "Maullín",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "maullin-balchamo",
+    "nombre": "Balchamo",
+    "comuna": "Maullín",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "maullin-mar-brava",
+    "nombre": "Mar Brava",
+    "comuna": "Maullín",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "maullin-peninsula-amortajado",
+    "nombre": "Península Amortajado",
+    "comuna": "Maullín",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "maullin-peninsula-amortajado-norte",
+    "nombre": "Península Amortajado Norte",
+    "comuna": "Maullín",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "maullin-changue",
+    "nombre": "Changüe",
+    "comuna": "Maullín",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "maullin-pumalil",
+    "nombre": "Pumalil",
+    "comuna": "Maullín",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "maullin-quenuir-bajo",
+    "nombre": "Quenuir Bajo",
+    "comuna": "Maullín",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "maullin-pichicuyen",
+    "nombre": "Pichicuyén",
+    "comuna": "Maullín",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "maullin-puerto-godoy",
+    "nombre": "Puerto Godoy",
+    "comuna": "Maullín",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "maullin-quillahua",
+    "nombre": "Quillahua",
+    "comuna": "Maullín",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "maullin-pin-uno",
+    "nombre": "Pin Uno",
+    "comuna": "Maullín",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "maullin-tordillo",
+    "nombre": "Tordillo",
+    "comuna": "Maullín",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "maullin-cullinco",
+    "nombre": "Cullinco",
+    "comuna": "Maullín",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "los-muermos-parga",
+    "nombre": "Parga",
+    "comuna": "Los Muermos",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "los-muermos-punta-estaquilla",
+    "nombre": "Punta Estaquilla",
+    "comuna": "Los Muermos",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "los-muermos-la-ortiga",
+    "nombre": "La Ortiga",
+    "comuna": "Los Muermos",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "los-muermos-juancho",
+    "nombre": "Juancho",
+    "comuna": "Los Muermos",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "los-muermos-la-ballena",
+    "nombre": "La Ballena",
+    "comuna": "Los Muermos",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "los-muermos-las-lajas",
+    "nombre": "Las Lajas",
+    "comuna": "Los Muermos",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "los-muermos-estaquilla-norte",
+    "nombre": "Estaquilla Norte",
+    "comuna": "Los Muermos",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "los-muermos-el-barco",
+    "nombre": "El Barco",
+    "comuna": "Los Muermos",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "los-muermos-barquito",
+    "nombre": "Barquito",
+    "comuna": "Los Muermos",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "los-muermos-estaquilla-beach",
+    "nombre": "Estaquilla Beach",
+    "comuna": "Los Muermos",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "los-muermos-cascada",
+    "nombre": "Cascada",
+    "comuna": "Los Muermos",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "los-muermos-el-jote",
+    "nombre": "El Jote",
+    "comuna": "Los Muermos",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "los-muermos-pampina-sur",
+    "nombre": "Pampina Sur",
+    "comuna": "Los Muermos",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "los-muermos-pampina-norte",
+    "nombre": "Pampina Norte",
+    "comuna": "Los Muermos",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "los-muermos-rio-pescado",
+    "nombre": "Río Pescado",
+    "comuna": "Los Muermos",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "los-muermos-putratrau",
+    "nombre": "Putratrau",
+    "comuna": "Los Muermos",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "los-muermos-hua-huar",
+    "nombre": "Hua Huar",
+    "comuna": "Los Muermos",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "los-muermos-las-agatas",
+    "nombre": "Las Ágatas",
+    "comuna": "Los Muermos",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "los-muermos-caballo-mateo",
+    "nombre": "Caballo Mateo",
+    "comuna": "Los Muermos",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "los-muermos-llico-bajo",
+    "nombre": "Llico Bajo",
+    "comuna": "Los Muermos",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "los-muermos-balneario-llico-bajo",
+    "nombre": "Balneario Llico Bajo",
+    "comuna": "Los Muermos",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "fresia-llico",
+    "nombre": "Llico",
+    "comuna": "Fresia",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "fresia-las-iglesias",
+    "nombre": "Las Iglesias",
+    "comuna": "Fresia",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "fresia-hoyos",
+    "nombre": "Hoyos",
+    "comuna": "Fresia",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "fresia-ensenada",
+    "nombre": "Ensenada",
+    "comuna": "Fresia",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "fresia-caballito",
+    "nombre": "Caballito",
+    "comuna": "Fresia",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "fresia-parga",
+    "nombre": "Parga",
+    "comuna": "Fresia",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "fresia-san-juan",
+    "nombre": "San Juan",
+    "comuna": "Fresia",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "fresia-pescado",
+    "nombre": "Pescado",
+    "comuna": "Fresia",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "fresia-capitanes",
+    "nombre": "Capitanes",
+    "comuna": "Fresia",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "purranque-san-luis",
+    "nombre": "San Luis",
+    "comuna": "Purranque",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "purranque-quedal",
+    "nombre": "Quedal",
+    "comuna": "Purranque",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "purranque-manzano",
+    "nombre": "Manzano",
+    "comuna": "Purranque",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "purranque-bahia-san-pedro",
+    "nombre": "Bahía San Pedro",
+    "comuna": "Purranque",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "purranque-san-carlos",
+    "nombre": "San Carlos",
+    "comuna": "Purranque",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "purranque-pangui-ruca",
+    "nombre": "Pangui Ruca",
+    "comuna": "Purranque",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "purranque-san-pedro-de-manquemapu",
+    "nombre": "San Pedro de Manquemapu",
+    "comuna": "Purranque",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "purranque-manquemapu",
+    "nombre": "Manquemapu",
+    "comuna": "Purranque",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "rio-negro-caleta-condor",
+    "nombre": "Caleta Cóndor",
+    "comuna": "Río Negro",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "rio-negro-cholguaco",
+    "nombre": "Cholguaco",
+    "comuna": "Río Negro",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "rio-negro-rada-ranu",
+    "nombre": "Rada Ranu",
+    "comuna": "Río Negro",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "rio-negro-la-barra-de-huellelhue",
+    "nombre": "La Barra de Huellelhue",
+    "comuna": "Río Negro",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "san-juan-de-la-costa-tril-tril",
+    "nombre": "Tril Tril",
+    "comuna": "San Juan de la Costa",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "san-juan-de-la-costa-maicolpue-rio-sur",
+    "nombre": "Maicolpué Río Sur",
+    "comuna": "San Juan de la Costa",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "san-juan-de-la-costa-maicolpue-central",
+    "nombre": "Maicolpué Central",
+    "comuna": "San Juan de la Costa",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "san-juan-de-la-costa-tarapaca",
+    "nombre": "Tarapacá",
+    "comuna": "San Juan de la Costa",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "san-juan-de-la-costa-bahia-mansa",
+    "nombre": "Bahía Mansa",
+    "comuna": "San Juan de la Costa",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "san-juan-de-la-costa-contaco",
+    "nombre": "Contaco",
+    "comuna": "San Juan de la Costa",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "san-juan-de-la-costa-pucatrihue",
+    "nombre": "Pucatrihue",
+    "comuna": "San Juan de la Costa",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "san-juan-de-la-costa-choroy-traiguen",
+    "nombre": "Choroy Traiguén",
+    "comuna": "San Juan de la Costa",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "san-juan-de-la-costa-el-manzano",
+    "nombre": "El Manzano",
+    "comuna": "San Juan de la Costa",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "san-juan-de-la-costa-dia",
+    "nombre": "Día",
+    "comuna": "San Juan de la Costa",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "san-juan-de-la-costa-huillin",
+    "nombre": "Huillín",
+    "comuna": "San Juan de la Costa",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "san-juan-de-la-costa-milagros",
+    "nombre": "Milagros",
+    "comuna": "San Juan de la Costa",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "san-juan-de-la-costa-milagros-norte",
+    "nombre": "Milagros Norte",
+    "comuna": "San Juan de la Costa",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "san-juan-de-la-costa-la-barra",
+    "nombre": "La Barra",
+    "comuna": "San Juan de la Costa",
+    "apta": false,
+    "salvavidas": 0
+   }
+  ]
+ },
+ {
+  "numero": "C.P. CAB. Ord. N° 12.250/05",
+  "capitania": "Calbuco",
+  "fecha": "2026-12-11",
+  "desde": "2026-12-15",
+  "hasta": "2027-03-15",
+  "region": "Los Lagos",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20251210/20251210121056/1225005111226cpcalbuco.pdf",
+  "nota": "La resolución no indica la comuna de cada playa: la asignamos nosotros.",
+  "playas": [
+   {
+    "id": "calbuco-pargua",
+    "nombre": "Pargua",
+    "comuna": "Calbuco",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "calbuco-colaco",
+    "nombre": "Colaco",
+    "comuna": "Calbuco",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "calbuco-rulo",
+    "nombre": "Rulo",
+    "comuna": "Calbuco",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "calbuco-caracolito",
+    "nombre": "Caracolito",
+    "comuna": "Calbuco",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "calbuco-san-antonio",
+    "nombre": "San Antonio",
+    "comuna": "Calbuco",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "calbuco-costa-sur-caicaen",
+    "nombre": "Costa Sur Caicaén",
+    "comuna": "Calbuco",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "calbuco-calisos",
+    "nombre": "Calisos",
+    "comuna": "Calbuco",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "calbuco-la-vega",
+    "nombre": "La Vega",
+    "comuna": "Calbuco",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "calbuco-punta-lilecura-isla-quenu",
+    "nombre": "Punta Lilecura (isla Quenu)",
+    "comuna": "Calbuco",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "calbuco-punta-pedregal-isla-guar",
+    "nombre": "Punta Pedregal (isla Guar)",
+    "comuna": "Calbuco",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "calbuco-punta-chucahua-isla-guar",
+    "nombre": "Punta Chucahua (isla Guar)",
+    "comuna": "Calbuco",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "calbuco-canal-caicaen",
+    "nombre": "Canal Caicaén",
+    "comuna": "Calbuco",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "calbuco-playa-municipal-la-arena",
+    "nombre": "Playa Municipal La Arena",
+    "comuna": "Calbuco",
+    "apta": false,
+    "salvavidas": null
+   }
+  ]
+ },
+ {
+  "numero": "C.P. GRO. Ord. N° 12250/02",
+  "capitania": "Río Negro Hornopirén",
+  "fecha": "2026-12-11",
+  "desde": "2026-12-15",
+  "hasta": "2027-03-15",
+  "region": "Los Lagos",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20261201/20261201154541/1225002111226cpgro.pdf",
+  "playas": [
+   {
+    "id": "hualaihue-el-cobre",
+    "nombre": "El Cobre",
+    "comuna": "Hualaihué",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "hualaihue-la-arena",
+    "nombre": "La Arena",
+    "comuna": "Hualaihué",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "hualaihue-el-manzano",
+    "nombre": "El Manzano",
+    "comuna": "Hualaihué",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "hualaihue-lleguiman",
+    "nombre": "Lleguimán",
+    "comuna": "Hualaihué",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chaiten-punta-ayacara",
+    "nombre": "Punta Ayacara",
+    "comuna": "Chaitén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chaiten-punta-chulao",
+    "nombre": "Punta Chulao",
+    "comuna": "Chaitén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chaiten-buill",
+    "nombre": "Buill",
+    "comuna": "Chaitén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chaiten-poyo",
+    "nombre": "Poyo",
+    "comuna": "Chaitén",
+    "apta": false,
+    "salvavidas": null
+   }
+  ]
+ },
+ {
+  "numero": "C.P. ANC. Ord. N° 12.250/17",
+  "capitania": "Ancud",
+  "fecha": "2026-12-14",
+  "desde": "2026-12-15",
+  "hasta": "2027-03-15",
+  "region": "Los Lagos",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20240401/20240401101335/1225017141226c_p_ancud.pdf",
+  "playas": [
+   {
+    "id": "ancud-lechagua",
+    "nombre": "Lechagua",
+    "comuna": "Ancud",
+    "apta": true,
+    "salvavidas": 6
+   },
+   {
+    "id": "ancud-mutrico",
+    "nombre": "Mutrico",
+    "comuna": "Ancud",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "ancud-fatima",
+    "nombre": "Fátima",
+    "comuna": "Ancud",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "ancud-san-antonio",
+    "nombre": "San Antonio",
+    "comuna": "Ancud",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "ancud-caulin",
+    "nombre": "Caulín",
+    "comuna": "Ancud",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "ancud-pudeto",
+    "nombre": "Pudeto",
+    "comuna": "Ancud",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "ancud-arena-gruesa",
+    "nombre": "Arena Gruesa",
+    "comuna": "Ancud",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "ancud-guabun",
+    "nombre": "Guabún",
+    "comuna": "Ancud",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "ancud-rosaura",
+    "nombre": "Rosaura",
+    "comuna": "Ancud",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "ancud-chacao",
+    "nombre": "Chacao",
+    "comuna": "Ancud",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "ancud-pumillahue",
+    "nombre": "Pumillahue",
+    "comuna": "Ancud",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "ancud-chauman",
+    "nombre": "Chaumán",
+    "comuna": "Ancud",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "ancud-yuste",
+    "nombre": "Yuste",
+    "comuna": "Ancud",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "ancud-huicha",
+    "nombre": "Huicha",
+    "comuna": "Ancud",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "ancud-mar-brava",
+    "nombre": "Mar Brava",
+    "comuna": "Ancud",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "ancud-duhatao",
+    "nombre": "Duhatao",
+    "comuna": "Ancud",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "ancud-punihuil",
+    "nombre": "Puñihuil",
+    "comuna": "Ancud",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "ancud-quetalmahue",
+    "nombre": "Quetalmahue",
+    "comuna": "Ancud",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "ancud-ahui",
+    "nombre": "Ahui",
+    "comuna": "Ancud",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "ancud-manao",
+    "nombre": "Manao",
+    "comuna": "Ancud",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "ancud-linao",
+    "nombre": "Linao",
+    "comuna": "Ancud",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "ancud-chaicura",
+    "nombre": "Chaicura",
+    "comuna": "Ancud",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "ancud-costanera",
+    "nombre": "Costanera",
+    "comuna": "Ancud",
+    "apta": false,
+    "salvavidas": null
+   }
+  ]
+ },
+ {
+  "numero": "C.P. QUE. Ord. N° 12.250/12",
+  "capitania": "Quemchi",
+  "fecha": "2026-12-14",
+  "desde": "2026-12-15",
+  "hasta": "2027-03-15",
+  "region": "Los Lagos",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20261215/20261215130113/122512141226c_p_que.pdf",
+  "nota": "La resolución no indica comunas: algunas de estas playas pueden pertenecer a Ancud o Dalcahue. La resolución no indica fechas exactas: usamos la temporada nacional.",
+  "numeroListado": "12600/21",
+  "playas": [
+   {
+    "id": "quemchi-chepu",
+    "nombre": "Chepu",
+    "comuna": "Quemchi",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "quemchi-tenaun",
+    "nombre": "Tenaún",
+    "comuna": "Quemchi",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "quemchi-calen",
+    "nombre": "Calen",
+    "comuna": "Quemchi",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "quemchi-choen",
+    "nombre": "Choen",
+    "comuna": "Quemchi",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "quemchi-pinquen",
+    "nombre": "Pinquén",
+    "comuna": "Quemchi",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "quemchi-queler",
+    "nombre": "Queler",
+    "comuna": "Quemchi",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "quemchi-quicavi",
+    "nombre": "Quicaví",
+    "comuna": "Quemchi",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "quemchi-aucho",
+    "nombre": "Aucho",
+    "comuna": "Quemchi",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "quemchi-lliuco",
+    "nombre": "Lliuco",
+    "comuna": "Quemchi",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "quemchi-caleta-butachauques",
+    "nombre": "Caleta Butachauques",
+    "comuna": "Quemchi",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "quemchi-isla-aucar",
+    "nombre": "Isla Aucar",
+    "comuna": "Quemchi",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "quemchi-isla-aulin",
+    "nombre": "Isla Aulín",
+    "comuna": "Quemchi",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "quemchi-isla-mechuque",
+    "nombre": "Isla Mechuque",
+    "comuna": "Quemchi",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "quemchi-isla-tac",
+    "nombre": "Isla Tac",
+    "comuna": "Quemchi",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "quemchi-popetan",
+    "nombre": "Popetán",
+    "comuna": "Quemchi",
+    "apta": false,
+    "salvavidas": null
+   }
+  ]
+ },
+ {
+  "numero": "C.P. ACH. Ord. N° 12.600/552",
+  "capitania": "Achao",
+  "fecha": "2026-11-18",
+  "desde": "2026-12-15",
+  "hasta": "2027-03-15",
+  "region": "Los Lagos",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20261125/20261125110647/12600552181126c_p_achao.pdf",
+  "nota": "La resolución no indica la comuna de cada playa: la asignamos nosotros. La resolución no indica fechas exactas: usamos la temporada nacional.",
+  "playas": [
+   {
+    "id": "quinchao-achao",
+    "nombre": "Achao",
+    "comuna": "Quinchao",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "quinchao-chequian",
+    "nombre": "Chequián",
+    "comuna": "Quinchao",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "quinchao-matao",
+    "nombre": "Matao",
+    "comuna": "Quinchao",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "quinchao-traiguen",
+    "nombre": "Traiguén",
+    "comuna": "Quinchao",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "quinchao-mallil",
+    "nombre": "Mallil",
+    "comuna": "Quinchao",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "curaco-de-velez-el-pasaje",
+    "nombre": "El Pasaje",
+    "comuna": "Curaco de Vélez",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "curaco-de-velez-curaco-de-velez",
+    "nombre": "Curaco de Vélez",
+    "comuna": "Curaco de Vélez",
+    "apta": false,
+    "salvavidas": null
+   }
+  ]
+ },
+ {
+  "numero": "C.P. CHO. Ord. N° 12250/24",
+  "capitania": "Chonchi",
+  "fecha": "2026-12-09",
+  "desde": "2026-12-15",
+  "hasta": "2027-03-15",
+  "region": "Los Lagos",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20261215/20261215083259/1225024091226c_p_chonchi.pdf",
+  "nota": "La resolución no indica fechas exactas: usamos la temporada nacional.",
+  "playas": [
+   {
+    "id": "chonchi-sector-norte-muelle-fiscal",
+    "nombre": "Sector Norte Muelle Fiscal",
+    "comuna": "Chonchi",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chonchi-costanera-sur-mercado-municipal",
+    "nombre": "Costanera Sur Mercado Municipal",
+    "comuna": "Chonchi",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chonchi-vilupulli",
+    "nombre": "Vilupulli",
+    "comuna": "Chonchi",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chonchi-huitauque",
+    "nombre": "Huitauque",
+    "comuna": "Chonchi",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chonchi-teupa",
+    "nombre": "Teupa",
+    "comuna": "Chonchi",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chonchi-terao",
+    "nombre": "Terao",
+    "comuna": "Chonchi",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chonchi-lago-huillinco",
+    "nombre": "Lago Huillinco",
+    "comuna": "Chonchi",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chonchi-lago-natri",
+    "nombre": "Lago Natri",
+    "comuna": "Chonchi",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chonchi-lago-tarahuin",
+    "nombre": "Lago Tarahuín",
+    "comuna": "Chonchi",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chonchi-rahue",
+    "nombre": "Rahue",
+    "comuna": "Chonchi",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chonchi-cucao",
+    "nombre": "Cucao",
+    "comuna": "Chonchi",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chonchi-lago-tepuhueico",
+    "nombre": "Lago Tepuhueico",
+    "comuna": "Chonchi",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "puqueldon-aldachildo",
+    "nombre": "Aldachildo",
+    "comuna": "Puqueldón",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "puqueldon-detif",
+    "nombre": "Detif",
+    "comuna": "Puqueldón",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "puqueldon-yaotal",
+    "nombre": "Yaotal",
+    "comuna": "Puqueldón",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "puqueldon-estero-ichuac",
+    "nombre": "Estero Ichuac",
+    "comuna": "Puqueldón",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "puqueldon-liucura",
+    "nombre": "Liucura",
+    "comuna": "Puqueldón",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "puqueldon-puchilco",
+    "nombre": "Puchilco",
+    "comuna": "Puqueldón",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "puqueldon-puqueldon",
+    "nombre": "Puqueldón",
+    "comuna": "Puqueldón",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "queilen-lelbun",
+    "nombre": "Lelbún",
+    "comuna": "Queilén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "queilen-detico",
+    "nombre": "Detico",
+    "comuna": "Queilén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "queilen-aituy",
+    "nombre": "Aituy",
+    "comuna": "Queilén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "queilen-queilen",
+    "nombre": "Queilén",
+    "comuna": "Queilén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "queilen-emisario-queilen",
+    "nombre": "Emisario Queilén",
+    "comuna": "Queilén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "queilen-estero-compu",
+    "nombre": "Estero Compu",
+    "comuna": "Queilén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "queilen-estero-pailad",
+    "nombre": "Estero Pailad",
+    "comuna": "Queilén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "queilen-sector-norte-isla-tranqui",
+    "nombre": "Sector Norte Isla Tranqui",
+    "comuna": "Queilén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "queilen-lago-pio-pio",
+    "nombre": "Lago Pio Pio",
+    "comuna": "Queilén",
+    "apta": false,
+    "salvavidas": null
+   }
+  ]
+ },
+ {
+  "numero": "C.P. QLL. Ord. N° 12.000/1085",
+  "capitania": "Quellón",
+  "fecha": "2026-12-14",
+  "desde": "2026-12-15",
+  "hasta": "2027-03-15",
+  "region": "Los Lagos",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20261217/20261217153515/resolucionplayas202620267.pdf",
+  "playas": [
+   {
+    "id": "quellon-punta-de-lapas",
+    "nombre": "Punta de Lapas",
+    "comuna": "Quellón",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "quellon-chaiguao",
+    "nombre": "Chaiguao",
+    "comuna": "Quellón",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "quellon-compu",
+    "nombre": "Compu",
+    "comuna": "Quellón",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "quellon-yetehua",
+    "nombre": "Yetehua",
+    "comuna": "Quellón",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "quellon-quilen",
+    "nombre": "Quilén",
+    "comuna": "Quellón",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "quellon-san-juan-de-chadmo",
+    "nombre": "San Juan de Chadmo",
+    "comuna": "Quellón",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "quellon-chanco",
+    "nombre": "Chanco",
+    "comuna": "Quellón",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "quellon-estero-huildad",
+    "nombre": "Estero Huildad",
+    "comuna": "Quellón",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "quellon-quellon-viejo",
+    "nombre": "Quellón Viejo",
+    "comuna": "Quellón",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "quellon-auchac",
+    "nombre": "Auchac",
+    "comuna": "Quellón",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "quellon-yaldad",
+    "nombre": "Yaldad",
+    "comuna": "Quellón",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "quellon-isla-coldita",
+    "nombre": "Isla Coldita",
+    "comuna": "Quellón",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "quellon-isla-laitec",
+    "nombre": "Isla Laitec",
+    "comuna": "Quellón",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "quellon-isla-laitec-lille-1",
+    "nombre": "Isla Laitec Lille 1",
+    "comuna": "Quellón",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "quellon-isla-laitec-lille-2",
+    "nombre": "Isla Laitec Lille 2",
+    "comuna": "Quellón",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "quellon-isla-cailin",
+    "nombre": "Isla Cailín",
+    "comuna": "Quellón",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "quellon-rio-inio",
+    "nombre": "Río Inío",
+    "comuna": "Quellón",
+    "apta": false,
+    "salvavidas": null
+   }
+  ]
+ },
+ {
+  "numero": "C.P. Chaitén Ord. N° 12.250/02",
+  "capitania": "Chaitén",
+  "fecha": "2026-12-18",
+  "desde": "2026-12-15",
+  "hasta": "2027-03-15",
+  "region": "Los Lagos",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20261221/20261221082136/1225002181226c_p_chn.pdf",
+  "playas": [
+   {
+    "id": "chaiten-santa-barbara",
+    "nombre": "Santa Bárbara",
+    "comuna": "Chaitén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chaiten-las-toninas",
+    "nombre": "Las Toninas",
+    "comuna": "Chaitén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chaiten-camahueto",
+    "nombre": "Camahueto",
+    "comuna": "Chaitén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chaiten-chana",
+    "nombre": "Chana",
+    "comuna": "Chaitén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chaiten-la-puntilla",
+    "nombre": "La Puntilla",
+    "comuna": "Chaitén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chaiten-lago-yelcho-toda-su-extension",
+    "nombre": "Lago Yelcho (toda su extensión)",
+    "comuna": "Chaitén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "futaleufu-rio-futaleufu-toda-su-extension",
+    "nombre": "Río Futaleufú (toda su extensión)",
+    "comuna": "Futaleufú",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "palena-lago-palena-toda-su-extension",
+    "nombre": "Lago Palena (toda su extensión)",
+    "comuna": "Palena",
+    "apta": false,
+    "salvavidas": null
+   }
+  ]
+ },
+ {
+  "numero": "C.P. MEL. Ord. N° 12250/02",
+  "capitania": "Melinka",
+  "fecha": "2026-10-05",
+  "desde": "2026-12-15",
+  "hasta": "2027-03-15",
+  "region": "Aysén",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20261006/20261006141748/12250_02___051026__cp_mel.pdf",
+  "nota": "La resolución no nombra playas: declara que ninguna de su jurisdicción está habilitada.",
+  "playas": [
+   {
+    "id": "guaitecas-todas-las-playas-de-la-zona-de-melinka",
+    "nombre": "Todas las playas de la zona de Melinka",
+    "comuna": "Guaitecas",
+    "apta": false,
+    "salvavidas": null
+   }
+  ]
+ },
+ {
+  "numero": "C.P. AGU. Ord. N° 12250/744",
+  "capitania": "Puerto Aguirre",
+  "fecha": "2026-12-03",
+  "desde": "2026-12-15",
+  "hasta": "2027-03-15",
+  "region": "Aysén",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20261207/20261207080131/resolucioncpaguord12250744.pdf",
+  "nota": "La resolución no indica la comuna de cada playa: la asignamos nosotros.",
+  "playas": [
+   {
+    "id": "aysen-caleta-andrade",
+    "nombre": "Caleta Andrade",
+    "comuna": "Aysén",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "aysen-caleta-andrade-norte",
+    "nombre": "Caleta Andrade Norte",
+    "comuna": "Aysén",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "aysen-la-poza",
+    "nombre": "La Poza",
+    "comuna": "Aysén",
+    "apta": false,
+    "salvavidas": 0
+   },
+   {
+    "id": "aysen-estero-copa",
+    "nombre": "Estero Copa",
+    "comuna": "Aysén",
+    "apta": false,
+    "salvavidas": 0
+   }
+  ]
+ },
+ {
+  "numero": "C.P. CHB. Ord. N° 12250/1168",
+  "capitania": "Puerto Chacabuco",
+  "fecha": "2026-12-10",
+  "desde": "2026-12-15",
+  "hasta": "2027-03-15",
+  "region": "Aysén",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20261210/20261210130438/resclasificaciondeplayasjurisdiccioncapitaniadepuertodepuertochacabuco.pdf",
+  "nota": "La resolución no indica fechas exactas: usamos la temporada nacional.",
+  "playas": [
+   {
+    "id": "aysen-bahia-acantilada",
+    "nombre": "Bahía Acantilada",
+    "comuna": "Aysén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "aysen-ensenada-baja",
+    "nombre": "Ensenada Baja",
+    "comuna": "Aysén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "aysen-lago-portales",
+    "nombre": "Lago Portales",
+    "comuna": "Aysén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "aysen-lago-riesco",
+    "nombre": "Lago Riesco",
+    "comuna": "Aysén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "aysen-lago-de-los-palos",
+    "nombre": "Lago de los Palos",
+    "comuna": "Aysén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "aysen-lago-zenteno",
+    "nombre": "Lago Zenteno",
+    "comuna": "Aysén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "aysen-lago-condor",
+    "nombre": "Lago Cóndor",
+    "comuna": "Aysén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "aysen-rio-aysen",
+    "nombre": "Río Aysén",
+    "comuna": "Aysén",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "coyhaique-lago-atravesado",
+    "nombre": "Lago Atravesado",
+    "comuna": "Coyhaique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "coyhaique-lago-caro",
+    "nombre": "Lago Caro",
+    "comuna": "Coyhaique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "coyhaique-lago-castor",
+    "nombre": "Lago Castor",
+    "comuna": "Coyhaique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "coyhaique-lago-elizalde",
+    "nombre": "Lago Elizalde",
+    "comuna": "Coyhaique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "coyhaique-lago-frio",
+    "nombre": "Lago Frío",
+    "comuna": "Coyhaique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "coyhaique-lago-la-paloma",
+    "nombre": "Lago La Paloma",
+    "comuna": "Coyhaique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "coyhaique-lago-monreal",
+    "nombre": "Lago Monreal",
+    "comuna": "Coyhaique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "coyhaique-lago-negro",
+    "nombre": "Lago Negro",
+    "comuna": "Coyhaique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "coyhaique-lago-pollux",
+    "nombre": "Lago Póllux",
+    "comuna": "Coyhaique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "coyhaique-lago-thompson",
+    "nombre": "Lago Thompson",
+    "comuna": "Coyhaique",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chile-chico-lago-bertrand",
+    "nombre": "Lago Bertrand",
+    "comuna": "Chile Chico",
+    "apta": false,
+    "salvavidas": null
+   }
+  ]
+ },
+ {
+  "numero": "C.P. LGC. Ord. N° 12.250/1",
+  "capitania": "Lago General Carrera",
+  "fecha": "2026-12-09",
+  "desde": "2026-12-15",
+  "hasta": "2027-03-15",
+  "region": "Aysén",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20261209/20261209160258/122501091226c_p_lgc.pdf",
+  "nota": "La resolución no indica fechas exactas: usamos la temporada nacional.",
+  "playas": [
+   {
+    "id": "chile-chico-arroyo-burgos",
+    "nombre": "Arroyo Burgos",
+    "comuna": "Chile Chico",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chile-chico-bahia-jara",
+    "nombre": "Bahía Jara",
+    "comuna": "Chile Chico",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chile-chico-bahia-jara-2",
+    "nombre": "Bahía Jara 2",
+    "comuna": "Chile Chico",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chile-chico-playa-grande-chile-chico",
+    "nombre": "Playa Grande Chile Chico",
+    "comuna": "Chile Chico",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chile-chico-puerto-manolo",
+    "nombre": "Puerto Manolo",
+    "comuna": "Chile Chico",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "chile-chico-puerto-guadal",
+    "nombre": "Puerto Guadal",
+    "comuna": "Chile Chico",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "rio-ibanez-bahia-murta",
+    "nombre": "Bahía Murta",
+    "comuna": "Río Ibáñez",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "rio-ibanez-puerto-sanchez",
+    "nombre": "Puerto Sánchez",
+    "comuna": "Río Ibáñez",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "rio-ibanez-rio-tranquilo",
+    "nombre": "Río Tranquilo",
+    "comuna": "Río Ibáñez",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "cochrane-vidal",
+    "nombre": "Vidal",
+    "comuna": "Cochrane",
+    "apta": false,
+    "salvavidas": null
+   }
+  ]
+ },
+ {
+  "numero": "C.P. BAK. Ord. N° 12250/04",
+  "capitania": "Baker",
+  "fecha": "2026-12-14",
+  "desde": "2026-12-15",
+  "hasta": "2027-03-15",
+  "region": "Aysén",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20261203/20261203123552/resolucionnohabilitaplayas2026.pdf",
+  "playas": [
+   {
+    "id": "tortel-playa-ancha",
+    "nombre": "Playa Ancha",
+    "comuna": "Tortel",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "tortel-rincon-bajo",
+    "nombre": "Rincón Bajo",
+    "comuna": "Tortel",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "tortel-puerto-yungay",
+    "nombre": "Puerto Yungay",
+    "comuna": "Tortel",
+    "apta": false,
+    "salvavidas": null
+   }
+  ]
+ },
+ {
+  "numero": "C.P. T.F. Ord. N° 12250/4",
+  "capitania": "Tierra del Fuego",
+  "fecha": "2026-11-16",
+  "desde": "2026-12-15",
+  "hasta": "2027-03-15",
+  "region": "Magallanes",
+  "revisado": false,
+  "url": "https://www.directemar.cl/directemar/site/docs/20261126/20261126112414/122504161126c_p_t_fue.pdf",
+  "nota": "La resolución no indica comunas: las agrupamos por provincia. La resolución no indica fechas exactas: usamos la temporada nacional.",
+  "playas": [
+   {
+    "id": "tierra-del-fuego-caleta-maria",
+    "nombre": "Caleta María",
+    "comuna": "Tierra del Fuego",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "tierra-del-fuego-cameron",
+    "nombre": "Cameron",
+    "comuna": "Tierra del Fuego",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "tierra-del-fuego-caleta-josefina",
+    "nombre": "Caleta Josefina",
+    "comuna": "Tierra del Fuego",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "tierra-del-fuego-fortuna",
+    "nombre": "Fortuna",
+    "comuna": "Tierra del Fuego",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "tierra-del-fuego-dalmacia",
+    "nombre": "Dalmacia",
+    "comuna": "Tierra del Fuego",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "tierra-del-fuego-santa-maria",
+    "nombre": "Santa María",
+    "comuna": "Tierra del Fuego",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "tierra-del-fuego-bahia-porvenir",
+    "nombre": "Bahía Porvenir",
+    "comuna": "Tierra del Fuego",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "tierra-del-fuego-lengua-de-vaca",
+    "nombre": "Lengua de Vaca",
+    "comuna": "Tierra del Fuego",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "tierra-del-fuego-bahia-chilota",
+    "nombre": "Bahía Chilota",
+    "comuna": "Tierra del Fuego",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "tierra-del-fuego-chatones",
+    "nombre": "Chatones",
+    "comuna": "Tierra del Fuego",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "tierra-del-fuego-gente-grande",
+    "nombre": "Gente Grande",
+    "comuna": "Tierra del Fuego",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "tierra-del-fuego-caleta-clarencia",
+    "nombre": "Caleta Clarencia",
+    "comuna": "Tierra del Fuego",
+    "apta": false,
+    "salvavidas": null
+   },
+   {
+    "id": "tierra-del-fuego-percy",
+    "nombre": "Percy",
+    "comuna": "Tierra del Fuego",
+    "apta": false,
+    "salvavidas": null
+   }
+  ]
  }
 ]
